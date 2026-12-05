@@ -1,8 +1,8 @@
 window.ANALYSIS_META = {
-  "updatedAt": "2026-12-05T16:27:08.272Z",
+  "updatedAt": "2026-12-05T16:34:08.371Z",
   "runDate": "2026-12-05",
   "source": "openfootball-worldcup-json",
-  "externalFetchedAt": "2026-12-05T16:27:08.272Z",
+  "externalFetchedAt": "2026-12-05T16:34:08.371Z",
   "externalMatchCount": 104,
   "model": "six-factor-dixon-coles-v6",
   "modelVersion": "v3",
@@ -22,7 +22,7 @@ window.ANALYSIS_META = {
   "oddsEventCount": 0,
   "expertProvider": "public-rss+gdelt-doc+google-news-rss",
   "expertArticleCount": 20,
-  "expertArticleBodyCount": 1,
+  "expertArticleBodyCount": 2,
   "weatherProvider": "Open-Meteo",
   "weatherForecastCount": 0,
   "liveTeamNewsProvider": "API-Football",
@@ -32,8 +32,8 @@ window.ANALYSIS_META = {
   "dataQualitySummary": {
     "policy": "daily-verified-or-report-gap",
     "totals": {
-      "verified": 208,
-      "inferred": 207,
+      "verified": 216,
+      "inferred": 199,
       "missing": 313
     },
     "topGaps": [
@@ -360,7 +360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-11",
       "rawTime": "13:00 UTC-6",
       "homeName": "Mexico",
@@ -1051,9 +1051,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -1450,7 +1450,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-11",
       "rawTime": "20:00 UTC-6",
       "homeName": "South Korea",
@@ -2042,9 +2042,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -2452,7 +2452,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-12",
       "rawTime": "15:00 UTC-4",
       "homeName": "Canada",
@@ -3142,9 +3142,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -3552,7 +3552,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-12",
       "rawTime": "18:00 UTC-7",
       "homeName": "USA",
@@ -4240,9 +4240,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -4650,7 +4650,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-13",
       "rawTime": "12:00 UTC-7",
       "homeName": "Qatar",
@@ -5337,9 +5337,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -5747,7 +5747,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-13",
       "rawTime": "18:00 UTC-4",
       "homeName": "Brazil",
@@ -5959,7 +5959,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -6212,19 +6212,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
         {
           "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
           "source": "feeds.bbci.co.uk",
           "link": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Sat, 05 Dec 2026 10:09:37 GMT"
-        },
-        {
-          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
         },
         {
           "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
@@ -6239,7 +6233,7 @@ window.MATCHES = [
           "pubDate": "Fri, 04 Dec 2026 18:52:35 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -6462,9 +6456,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6567,7 +6561,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -6872,7 +6866,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-4",
       "homeName": "Haiti",
@@ -7559,9 +7553,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -7958,7 +7952,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-7",
       "homeName": "Australia",
@@ -8584,9 +8578,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -8983,7 +8977,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-14",
       "rawTime": "12:00 UTC-5",
       "homeName": "Germany",
@@ -9579,9 +9573,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -9989,7 +9983,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-14",
       "rawTime": "15:00 UTC-5",
       "homeName": "Netherlands",
@@ -10677,9 +10671,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11076,7 +11070,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-14",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ivory Coast",
@@ -11672,9 +11666,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -12083,7 +12077,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-14",
       "rawTime": "20:00 UTC-6",
       "homeName": "Sweden",
@@ -12770,9 +12764,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13172,7 +13166,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -13768,9 +13762,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -14178,7 +14172,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -14869,9 +14863,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -15279,7 +15273,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-4",
       "homeName": "Saudi Arabia",
@@ -15966,9 +15960,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -16376,7 +16370,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-7",
       "homeName": "Iran",
@@ -17064,9 +17058,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -17474,7 +17468,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-16",
       "rawTime": "15:00 UTC-4",
       "homeName": "France",
@@ -18171,9 +18165,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -18581,7 +18575,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-16",
       "rawTime": "18:00 UTC-4",
       "homeName": "Iraq",
@@ -19277,9 +19271,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -19687,7 +19681,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-16",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -20378,9 +20372,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20788,7 +20782,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-16",
       "rawTime": "21:00 UTC-7",
       "homeName": "Austria",
@@ -21476,9 +21470,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -21888,7 +21882,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-17",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -22578,9 +22572,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -22991,7 +22985,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-17",
       "rawTime": "15:00 UTC-5",
       "homeName": "England",
@@ -23004,7 +22998,7 @@ window.MATCHES = [
       43,
       20
     ],
-    "confidence": 62,
+    "confidence": 66,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 4-2。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -23194,7 +23188,7 @@ window.MATCHES = [
         "homeScore": 43,
         "awayScore": 50,
         "contribution": -0.42,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -23441,8 +23435,8 @@ window.MATCHES = [
         "homeScore": 43,
         "awayScore": 50,
         "goalLift": 0.08,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "confidenceDelta": 1,
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -23467,7 +23461,7 @@ window.MATCHES = [
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -23495,102 +23489,113 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "news-derived",
+          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
+          "source": "public-news-lineup",
           "teams": [
             {
               "team": "英格兰",
-              "formation": "4-3-3",
-              "source": "squad-projection",
+              "formation": "news-projected",
+              "source": "news-predicted-lineup",
               "starters": [
                 {
-                  "name": "Dean Henderson",
-                  "position": "GK",
-                  "club": "Crystal Palace",
-                  "age": 29,
-                  "value": 16200000,
-                  "rating": 6.78
+                  "name": "Hampton",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Tino Livramento",
-                  "position": "DF",
-                  "club": "Newcastle United",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.7
+                  "name": "Bronze",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarell Quansah",
-                  "position": "DF",
-                  "club": "Bayer 04 Leverkusen",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.91
+                  "name": "Williamson",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Marc Guéhi",
-                  "position": "DF",
-                  "club": "Manchester City",
-                  "age": 25,
-                  "value": 14490000,
-                  "rating": 7.04
+                  "name": "Le Tissier",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Harry Maguire",
-                  "position": "DF",
-                  "club": "Manchester United",
-                  "age": 33,
-                  "value": 13392000,
-                  "rating": 6.82
+                  "name": "Fisk",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "James Garner",
-                  "position": "MF",
-                  "club": "Everton",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 7.32
+                  "name": "Walsh",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Morgan Rogers",
-                  "position": "MF",
-                  "club": "Aston Villa",
-                  "age": 23,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Stanway",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Adam Wharton",
-                  "position": "MF",
-                  "club": "Crystal Palace",
-                  "age": 22,
-                  "value": 19530000,
-                  "rating": 6.97
+                  "name": "Blindkilde Brown",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Anthony Gordon",
-                  "position": "FW",
-                  "club": "Newcastle United",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Russo",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Noni Madueke",
-                  "position": "FW",
-                  "club": "Arsenal",
-                  "age": 24,
-                  "value": 19530000,
-                  "rating": 6.77
+                  "name": "Toone",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarrod Bowen",
-                  "position": "FW",
-                  "club": "West Ham United",
-                  "age": 29,
-                  "value": 18600000,
-                  "rating": 7.01
+                  "name": "Godfrey. Continue reading...",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 }
               ]
             },
@@ -23697,7 +23702,16 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyError": ""
+            },
+            {
+              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
+              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
+              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
               "bodyError": ""
             }
           ]
@@ -23714,7 +23728,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -23738,7 +23752,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -23762,15 +23776,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
+        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
         "counts": {
-          "verified": 2,
+          "verified": 3,
           "missing": 3,
-          "inferred": 2
+          "inferred": 1
         },
         "gaps": [
           "赔率",
@@ -23809,9 +23823,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "inferred",
-            "source": "public-news-unparsed",
-            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
+            "status": "verified",
+            "source": "public-news-lineup",
+            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
           },
           {
             "key": "injuries",
@@ -23867,7 +23881,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -24172,7 +24186,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-17",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ghana",
@@ -24862,9 +24876,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -25273,7 +25287,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-17",
       "rawTime": "20:00 UTC-6",
       "homeName": "Uzbekistan",
@@ -25972,9 +25986,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -26382,7 +26396,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-4",
       "homeName": "Czech Republic",
@@ -27072,9 +27086,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27482,7 +27496,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -28170,9 +28184,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -28580,7 +28594,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-18",
       "rawTime": "15:00 UTC-7",
       "homeName": "Canada",
@@ -29270,9 +29284,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -29669,7 +29683,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-18",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -30261,9 +30275,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -30672,7 +30686,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-19",
       "rawTime": "12:00 UTC-7",
       "homeName": "USA",
@@ -31393,9 +31407,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -31804,7 +31818,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-19",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -32501,9 +32515,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32911,7 +32925,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:30 UTC-4",
       "homeName": "Brazil",
@@ -33123,7 +33137,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -33376,7 +33390,7 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
         {
           "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
@@ -33385,19 +33399,13 @@ window.MATCHES = [
           "pubDate": "Sat, 05 Dec 2026 10:09:37 GMT"
         },
         {
-          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
-        },
-        {
           "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
           "pubDate": "Sat, 05 Dec 2026 06:00:21 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -33623,9 +33631,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -33728,7 +33736,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -34022,7 +34030,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:00 UTC-7",
       "homeName": "Turkey",
@@ -34614,9 +34622,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -35024,7 +35032,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-20",
       "rawTime": "12:00 UTC-5",
       "homeName": "Netherlands",
@@ -35737,9 +35745,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -36144,7 +36152,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-20",
       "rawTime": "16:00 UTC-4",
       "homeName": "Germany",
@@ -36762,9 +36770,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -37169,7 +37177,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-20",
       "rawTime": "19:00 UTC-5",
       "homeName": "Ecuador",
@@ -37786,9 +37794,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -38204,7 +38212,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-20",
       "rawTime": "22:00 UTC-6",
       "homeName": "Tunisia",
@@ -38913,9 +38921,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -39333,7 +39341,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -40047,9 +40055,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -40465,7 +40473,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -41176,9 +41184,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -41583,7 +41591,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-4",
       "homeName": "Uruguay",
@@ -42199,9 +42207,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -42617,7 +42625,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-7",
       "homeName": "New Zealand",
@@ -43331,9 +43339,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -43749,7 +43757,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-22",
       "rawTime": "12:00 UTC-5",
       "homeName": "Argentina",
@@ -44461,9 +44469,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -44880,7 +44888,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-22",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -45595,9 +45603,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -46013,7 +46021,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-4",
       "homeName": "Norway",
@@ -46739,9 +46747,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -47158,7 +47166,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-7",
       "homeName": "Jordan",
@@ -47869,9 +47877,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -48289,7 +48297,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-23",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -49003,9 +49011,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -49424,7 +49432,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-23",
       "rawTime": "16:00 UTC-4",
       "homeName": "England",
@@ -49637,7 +49645,7 @@ window.MATCHES = [
         "homeScore": 43,
         "awayScore": 50,
         "contribution": -0.42,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -49884,8 +49892,8 @@ window.MATCHES = [
         "homeScore": 43,
         "awayScore": 50,
         "goalLift": 0.08,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "confidenceDelta": 1,
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -49925,7 +49933,7 @@ window.MATCHES = [
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -49953,102 +49961,113 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "news-derived",
+          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
+          "source": "public-news-lineup",
           "teams": [
             {
               "team": "英格兰",
-              "formation": "4-3-3",
-              "source": "squad-projection",
+              "formation": "news-projected",
+              "source": "news-predicted-lineup",
               "starters": [
                 {
-                  "name": "Dean Henderson",
-                  "position": "GK",
-                  "club": "Crystal Palace",
-                  "age": 29,
-                  "value": 16200000,
-                  "rating": 6.78
+                  "name": "Hampton",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Tino Livramento",
-                  "position": "DF",
-                  "club": "Newcastle United",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.7
+                  "name": "Bronze",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarell Quansah",
-                  "position": "DF",
-                  "club": "Bayer 04 Leverkusen",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.91
+                  "name": "Williamson",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Marc Guéhi",
-                  "position": "DF",
-                  "club": "Manchester City",
-                  "age": 25,
-                  "value": 14490000,
-                  "rating": 7.04
+                  "name": "Le Tissier",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Harry Maguire",
-                  "position": "DF",
-                  "club": "Manchester United",
-                  "age": 33,
-                  "value": 13392000,
-                  "rating": 6.82
+                  "name": "Fisk",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "James Garner",
-                  "position": "MF",
-                  "club": "Everton",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 7.32
+                  "name": "Walsh",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Morgan Rogers",
-                  "position": "MF",
-                  "club": "Aston Villa",
-                  "age": 23,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Stanway",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Adam Wharton",
-                  "position": "MF",
-                  "club": "Crystal Palace",
-                  "age": 22,
-                  "value": 19530000,
-                  "rating": 6.97
+                  "name": "Blindkilde Brown",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Anthony Gordon",
-                  "position": "FW",
-                  "club": "Newcastle United",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Russo",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Noni Madueke",
-                  "position": "FW",
-                  "club": "Arsenal",
-                  "age": 24,
-                  "value": 19530000,
-                  "rating": 6.77
+                  "name": "Toone",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarrod Bowen",
-                  "position": "FW",
-                  "club": "West Ham United",
-                  "age": 29,
-                  "value": 18600000,
-                  "rating": 7.01
+                  "name": "Godfrey. Continue reading...",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 }
               ]
             },
@@ -50155,7 +50174,16 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyError": ""
+            },
+            {
+              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
+              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
+              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
               "bodyError": ""
             }
           ]
@@ -50172,7 +50200,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -50196,7 +50224,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -50220,15 +50248,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
+        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
         "counts": {
-          "verified": 2,
+          "verified": 3,
           "missing": 3,
-          "inferred": 2
+          "inferred": 1
         },
         "gaps": [
           "赔率",
@@ -50267,9 +50295,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "inferred",
-            "source": "public-news-unparsed",
-            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
+            "status": "verified",
+            "source": "public-news-lineup",
+            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
           },
           {
             "key": "injuries",
@@ -50333,7 +50361,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -50638,7 +50666,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-23",
       "rawTime": "19:00 UTC-4",
       "homeName": "Panama",
@@ -51351,9 +51379,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -51769,7 +51797,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-23",
       "rawTime": "20:00 UTC-6",
       "homeName": "Colombia",
@@ -52489,9 +52517,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -52907,7 +52935,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -53621,9 +53649,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -54039,7 +54067,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Bosnia & Herzegovina",
@@ -54752,9 +54780,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55171,7 +55199,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -55391,7 +55419,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -55659,7 +55687,7 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
         {
           "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
@@ -55668,19 +55696,13 @@ window.MATCHES = [
           "pubDate": "Sat, 05 Dec 2026 10:09:37 GMT"
         },
         {
-          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
-        },
-        {
           "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
           "pubDate": "Sat, 05 Dec 2026 06:00:21 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -55903,9 +55925,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -56016,7 +56038,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -56321,7 +56343,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Morocco",
@@ -57044,9 +57066,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -57462,7 +57484,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "Czech Republic",
@@ -58176,9 +58198,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -58583,7 +58605,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "South Africa",
@@ -59199,9 +59221,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59595,7 +59617,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Curaçao",
@@ -60114,9 +60136,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 1 项，缺口 4 项。",
         "counts": {
@@ -60533,7 +60555,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Ecuador",
@@ -61245,9 +61267,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -61663,7 +61685,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Japan",
@@ -62374,9 +62396,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -62792,7 +62814,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Tunisia",
@@ -63506,9 +63528,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -63913,7 +63935,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Turkey",
@@ -64529,9 +64551,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -64947,7 +64969,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Paraguay",
@@ -65689,9 +65711,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -66107,7 +66129,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Norway",
@@ -66828,9 +66850,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -67246,7 +67268,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Senegal",
@@ -67969,9 +67991,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68376,7 +68398,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-26",
       "rawTime": "19:00 UTC-5",
       "homeName": "Cape Verde",
@@ -68994,9 +69016,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -69414,7 +69436,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-26",
       "rawTime": "18:00 UTC-6",
       "homeName": "Uruguay",
@@ -70124,9 +70146,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -70542,7 +70564,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "Egypt",
@@ -71256,9 +71278,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -71674,7 +71696,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "New Zealand",
@@ -72388,9 +72410,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -72809,7 +72831,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Panama",
@@ -73022,7 +73044,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 43,
         "contribution": 0.42,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -73269,8 +73291,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 43,
         "goalLift": 0.08,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "confidenceDelta": 1,
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -73310,7 +73332,7 @@ window.MATCHES = [
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -73338,9 +73360,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "news-derived",
+          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
+          "source": "public-news-lineup",
           "teams": [
             {
               "team": "巴拿马",
@@ -73439,96 +73461,107 @@ window.MATCHES = [
             },
             {
               "team": "英格兰",
-              "formation": "4-3-3",
-              "source": "squad-projection",
+              "formation": "news-projected",
+              "source": "news-predicted-lineup",
               "starters": [
                 {
-                  "name": "Dean Henderson",
-                  "position": "GK",
-                  "club": "Crystal Palace",
-                  "age": 29,
-                  "value": 16200000,
-                  "rating": 6.78
+                  "name": "Hampton",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Tino Livramento",
-                  "position": "DF",
-                  "club": "Newcastle United",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.7
+                  "name": "Bronze",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarell Quansah",
-                  "position": "DF",
-                  "club": "Bayer 04 Leverkusen",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.91
+                  "name": "Williamson",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Marc Guéhi",
-                  "position": "DF",
-                  "club": "Manchester City",
-                  "age": 25,
-                  "value": 14490000,
-                  "rating": 7.04
+                  "name": "Le Tissier",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Harry Maguire",
-                  "position": "DF",
-                  "club": "Manchester United",
-                  "age": 33,
-                  "value": 13392000,
-                  "rating": 6.82
+                  "name": "Fisk",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "James Garner",
-                  "position": "MF",
-                  "club": "Everton",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 7.32
+                  "name": "Walsh",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Morgan Rogers",
-                  "position": "MF",
-                  "club": "Aston Villa",
-                  "age": 23,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Stanway",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Adam Wharton",
-                  "position": "MF",
-                  "club": "Crystal Palace",
-                  "age": 22,
-                  "value": 19530000,
-                  "rating": 6.97
+                  "name": "Blindkilde Brown",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Anthony Gordon",
-                  "position": "FW",
-                  "club": "Newcastle United",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Russo",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Noni Madueke",
-                  "position": "FW",
-                  "club": "Arsenal",
-                  "age": 24,
-                  "value": 19530000,
-                  "rating": 6.77
+                  "name": "Toone",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarrod Bowen",
-                  "position": "FW",
-                  "club": "West Ham United",
-                  "age": 29,
-                  "value": 18600000,
-                  "rating": 7.01
+                  "name": "Godfrey. Continue reading...",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 }
               ]
             }
@@ -73540,7 +73573,16 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyError": ""
+            },
+            {
+              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
+              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
+              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
               "bodyError": ""
             }
           ]
@@ -73557,7 +73599,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -73581,7 +73623,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -73605,15 +73647,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
+        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
         "counts": {
-          "verified": 2,
+          "verified": 3,
           "missing": 3,
-          "inferred": 2
+          "inferred": 1
         },
         "gaps": [
           "赔率",
@@ -73652,9 +73694,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "inferred",
-            "source": "public-news-unparsed",
-            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
+            "status": "verified",
+            "source": "public-news-lineup",
+            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
           },
           {
             "key": "injuries",
@@ -73718,7 +73760,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -74023,7 +74065,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Croatia",
@@ -74737,9 +74779,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -75157,7 +75199,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "Colombia",
@@ -75877,9 +75919,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -76295,7 +76337,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "DR Congo",
@@ -77008,9 +77050,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -77426,7 +77468,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Algeria",
@@ -78140,9 +78182,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -78558,7 +78600,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Jordan",
@@ -79270,9 +79312,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79688,7 +79730,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-28",
       "rawTime": "12:00 UTC-7",
       "homeName": "South Africa",
@@ -80399,9 +80441,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -80817,7 +80859,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-29",
       "rawTime": "12:00 UTC-5",
       "homeName": "Brazil",
@@ -81038,7 +81080,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -81306,7 +81348,7 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
         {
           "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
@@ -81315,19 +81357,13 @@ window.MATCHES = [
           "pubDate": "Sat, 05 Dec 2026 10:09:37 GMT"
         },
         {
-          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
-        },
-        {
           "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
           "pubDate": "Sat, 05 Dec 2026 06:00:21 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -81553,9 +81589,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -81666,7 +81702,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -81971,7 +82007,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-29",
       "rawTime": "16:30 UTC-4",
       "homeName": "Germany",
@@ -82683,9 +82719,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -83101,7 +83137,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-29",
       "rawTime": "19:00 UTC-6",
       "homeName": "Netherlands",
@@ -83822,9 +83858,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -84229,7 +84265,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-30",
       "rawTime": "12:00 UTC-5",
       "homeName": "Ivory Coast",
@@ -84854,9 +84890,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -85272,7 +85308,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-30",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -85984,9 +86020,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -86402,7 +86438,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-06-30",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -87116,9 +87152,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -87537,7 +87573,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-01",
       "rawTime": "12:00 UTC-4",
       "homeName": "England",
@@ -87749,7 +87785,7 @@ window.MATCHES = [
         "homeScore": 43,
         "awayScore": 50,
         "contribution": -0.42,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -87996,8 +88032,8 @@ window.MATCHES = [
         "homeScore": 43,
         "awayScore": 50,
         "goalLift": 0.08,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "confidenceDelta": 1,
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -88037,7 +88073,7 @@ window.MATCHES = [
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -88068,102 +88104,113 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "news-derived",
+          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
+          "source": "public-news-lineup",
           "teams": [
             {
               "team": "英格兰",
-              "formation": "4-3-3",
-              "source": "squad-projection",
+              "formation": "news-projected",
+              "source": "news-predicted-lineup",
               "starters": [
                 {
-                  "name": "Dean Henderson",
-                  "position": "GK",
-                  "club": "Crystal Palace",
-                  "age": 29,
-                  "value": 16200000,
-                  "rating": 6.78
+                  "name": "Hampton",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Tino Livramento",
-                  "position": "DF",
-                  "club": "Newcastle United",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.7
+                  "name": "Bronze",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarell Quansah",
-                  "position": "DF",
-                  "club": "Bayer 04 Leverkusen",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.91
+                  "name": "Williamson",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Marc Guéhi",
-                  "position": "DF",
-                  "club": "Manchester City",
-                  "age": 25,
-                  "value": 14490000,
-                  "rating": 7.04
+                  "name": "Le Tissier",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Harry Maguire",
-                  "position": "DF",
-                  "club": "Manchester United",
-                  "age": 33,
-                  "value": 13392000,
-                  "rating": 6.82
+                  "name": "Fisk",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "James Garner",
-                  "position": "MF",
-                  "club": "Everton",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 7.32
+                  "name": "Walsh",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Morgan Rogers",
-                  "position": "MF",
-                  "club": "Aston Villa",
-                  "age": 23,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Stanway",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Adam Wharton",
-                  "position": "MF",
-                  "club": "Crystal Palace",
-                  "age": 22,
-                  "value": 19530000,
-                  "rating": 6.97
+                  "name": "Blindkilde Brown",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Anthony Gordon",
-                  "position": "FW",
-                  "club": "Newcastle United",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Russo",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Noni Madueke",
-                  "position": "FW",
-                  "club": "Arsenal",
-                  "age": 24,
-                  "value": 19530000,
-                  "rating": 6.77
+                  "name": "Toone",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarrod Bowen",
-                  "position": "FW",
-                  "club": "West Ham United",
-                  "age": 29,
-                  "value": 18600000,
-                  "rating": 7.01
+                  "name": "Godfrey. Continue reading...",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 }
               ]
             },
@@ -88270,7 +88317,16 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyError": ""
+            },
+            {
+              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
+              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
+              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
               "bodyError": ""
             }
           ]
@@ -88287,7 +88343,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -88311,7 +88367,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -88335,15 +88391,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
+        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
         "counts": {
-          "verified": 2,
+          "verified": 3,
           "missing": 3,
-          "inferred": 2
+          "inferred": 1
         },
         "gaps": [
           "赔率",
@@ -88382,9 +88438,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "inferred",
-            "source": "public-news-unparsed",
-            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
+            "status": "verified",
+            "source": "public-news-lineup",
+            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
           },
           {
             "key": "injuries",
@@ -88448,7 +88504,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -88753,7 +88809,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-01",
       "rawTime": "13:00 UTC-7",
       "homeName": "Belgium",
@@ -89477,9 +89533,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -89895,7 +89951,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-01",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -90607,9 +90663,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -91027,7 +91083,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-02",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -91739,9 +91795,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -92160,7 +92216,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-02",
       "rawTime": "19:00 UTC-4",
       "homeName": "Portugal",
@@ -92874,9 +92930,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -93292,7 +93348,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-02",
       "rawTime": "20:00 UTC-7",
       "homeName": "Switzerland",
@@ -94006,9 +94062,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -94424,7 +94480,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-03",
       "rawTime": "13:00 UTC-5",
       "homeName": "Australia",
@@ -95167,9 +95223,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -95574,7 +95630,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-03",
       "rawTime": "18:00 UTC-4",
       "homeName": "Argentina",
@@ -96191,9 +96247,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96609,7 +96665,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-03",
       "rawTime": "20:30 UTC-5",
       "homeName": "Colombia",
@@ -97332,9 +97388,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -97750,7 +97806,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-04",
       "rawTime": "12:00 UTC-5",
       "homeName": "Canada",
@@ -98474,9 +98530,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -98892,7 +98948,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-04",
       "rawTime": "17:00 UTC-4",
       "homeName": "Paraguay",
@@ -99607,9 +99663,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100025,7 +100081,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-05",
       "rawTime": "16:00 UTC-4",
       "homeName": "Brazil",
@@ -100246,7 +100302,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -100514,7 +100570,7 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
         {
           "title": "Wales eyeing history again in World Cup bid",
@@ -100529,19 +100585,13 @@ window.MATCHES = [
           "pubDate": "Sat, 05 Dec 2026 10:09:37 GMT"
         },
         {
-          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
-        },
-        {
           "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
           "pubDate": "Sat, 05 Dec 2026 06:00:21 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -100764,9 +100814,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100877,7 +100927,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -101185,7 +101235,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-05",
       "rawTime": "18:00 UTC-6",
       "homeName": "Mexico",
@@ -101398,7 +101448,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 43,
         "contribution": 0.42,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -101645,8 +101695,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 43,
         "goalLift": 0.08,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "confidenceDelta": 1,
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -101686,7 +101736,7 @@ window.MATCHES = [
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -101717,9 +101767,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "news-derived",
+          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
+          "source": "public-news-lineup",
           "teams": [
             {
               "team": "墨西哥",
@@ -101818,96 +101868,107 @@ window.MATCHES = [
             },
             {
               "team": "英格兰",
-              "formation": "4-3-3",
-              "source": "squad-projection",
+              "formation": "news-projected",
+              "source": "news-predicted-lineup",
               "starters": [
                 {
-                  "name": "Dean Henderson",
-                  "position": "GK",
-                  "club": "Crystal Palace",
-                  "age": 29,
-                  "value": 16200000,
-                  "rating": 6.78
+                  "name": "Hampton",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Tino Livramento",
-                  "position": "DF",
-                  "club": "Newcastle United",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.7
+                  "name": "Bronze",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarell Quansah",
-                  "position": "DF",
-                  "club": "Bayer 04 Leverkusen",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.91
+                  "name": "Williamson",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Marc Guéhi",
-                  "position": "DF",
-                  "club": "Manchester City",
-                  "age": 25,
-                  "value": 14490000,
-                  "rating": 7.04
+                  "name": "Le Tissier",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Harry Maguire",
-                  "position": "DF",
-                  "club": "Manchester United",
-                  "age": 33,
-                  "value": 13392000,
-                  "rating": 6.82
+                  "name": "Fisk",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "James Garner",
-                  "position": "MF",
-                  "club": "Everton",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 7.32
+                  "name": "Walsh",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Morgan Rogers",
-                  "position": "MF",
-                  "club": "Aston Villa",
-                  "age": 23,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Stanway",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Adam Wharton",
-                  "position": "MF",
-                  "club": "Crystal Palace",
-                  "age": 22,
-                  "value": 19530000,
-                  "rating": 6.97
+                  "name": "Blindkilde Brown",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Anthony Gordon",
-                  "position": "FW",
-                  "club": "Newcastle United",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Russo",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Noni Madueke",
-                  "position": "FW",
-                  "club": "Arsenal",
-                  "age": 24,
-                  "value": 19530000,
-                  "rating": 6.77
+                  "name": "Toone",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarrod Bowen",
-                  "position": "FW",
-                  "club": "West Ham United",
-                  "age": 29,
-                  "value": 18600000,
-                  "rating": 7.01
+                  "name": "Godfrey. Continue reading...",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 }
               ]
             }
@@ -101919,7 +101980,16 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyError": ""
+            },
+            {
+              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
+              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
+              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
               "bodyError": ""
             }
           ]
@@ -101936,7 +102006,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -101960,7 +102030,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -101984,15 +102054,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
+        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
         "counts": {
-          "verified": 2,
+          "verified": 3,
           "missing": 3,
-          "inferred": 2
+          "inferred": 1
         },
         "gaps": [
           "赔率",
@@ -102031,9 +102101,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "inferred",
-            "source": "public-news-unparsed",
-            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
+            "status": "verified",
+            "source": "public-news-lineup",
+            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
           },
           {
             "key": "injuries",
@@ -102098,7 +102168,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -102407,7 +102477,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-06",
       "rawTime": "14:00 UTC-5",
       "homeName": "Portugal",
@@ -103118,9 +103188,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -103537,7 +103607,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-06",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -104252,9 +104322,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -104670,7 +104740,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-07",
       "rawTime": "12:00 UTC-4",
       "homeName": "Argentina",
@@ -105385,9 +105455,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105803,7 +105873,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-07",
       "rawTime": "13:00 UTC-7",
       "homeName": "Switzerland",
@@ -106526,9 +106596,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -106944,7 +107014,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-09",
       "rawTime": "16:00 UTC-4",
       "homeName": "France",
@@ -107665,9 +107735,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -108085,7 +108155,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-10",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -108796,9 +108866,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -109218,7 +109288,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-11",
       "rawTime": "17:00 UTC-4",
       "homeName": "Norway",
@@ -109431,7 +109501,7 @@ window.MATCHES = [
         "homeScore": 45,
         "awayScore": 43,
         "contribution": 0.12,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -109678,8 +109748,8 @@ window.MATCHES = [
         "homeScore": 45,
         "awayScore": 43,
         "goalLift": 0.05,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "confidenceDelta": 1,
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -109725,7 +109795,7 @@ window.MATCHES = [
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -109747,9 +109817,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "news-derived",
+          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
+          "source": "public-news-lineup",
           "teams": [
             {
               "team": "挪威",
@@ -109848,96 +109918,107 @@ window.MATCHES = [
             },
             {
               "team": "英格兰",
-              "formation": "4-3-3",
-              "source": "squad-projection",
+              "formation": "news-projected",
+              "source": "news-predicted-lineup",
               "starters": [
                 {
-                  "name": "Dean Henderson",
-                  "position": "GK",
-                  "club": "Crystal Palace",
-                  "age": 29,
-                  "value": 16200000,
-                  "rating": 6.78
+                  "name": "Hampton",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Tino Livramento",
-                  "position": "DF",
-                  "club": "Newcastle United",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.7
+                  "name": "Bronze",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarell Quansah",
-                  "position": "DF",
-                  "club": "Bayer 04 Leverkusen",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.91
+                  "name": "Williamson",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Marc Guéhi",
-                  "position": "DF",
-                  "club": "Manchester City",
-                  "age": 25,
-                  "value": 14490000,
-                  "rating": 7.04
+                  "name": "Le Tissier",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Harry Maguire",
-                  "position": "DF",
-                  "club": "Manchester United",
-                  "age": 33,
-                  "value": 13392000,
-                  "rating": 6.82
+                  "name": "Fisk",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "James Garner",
-                  "position": "MF",
-                  "club": "Everton",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 7.32
+                  "name": "Walsh",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Morgan Rogers",
-                  "position": "MF",
-                  "club": "Aston Villa",
-                  "age": 23,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Stanway",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Adam Wharton",
-                  "position": "MF",
-                  "club": "Crystal Palace",
-                  "age": 22,
-                  "value": 19530000,
-                  "rating": 6.97
+                  "name": "Blindkilde Brown",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Anthony Gordon",
-                  "position": "FW",
-                  "club": "Newcastle United",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Russo",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Noni Madueke",
-                  "position": "FW",
-                  "club": "Arsenal",
-                  "age": 24,
-                  "value": 19530000,
-                  "rating": 6.77
+                  "name": "Toone",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarrod Bowen",
-                  "position": "FW",
-                  "club": "West Ham United",
-                  "age": 29,
-                  "value": 18600000,
-                  "rating": 7.01
+                  "name": "Godfrey. Continue reading...",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 }
               ]
             }
@@ -109949,7 +110030,16 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyError": ""
+            },
+            {
+              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
+              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
+              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
               "bodyError": ""
             }
           ]
@@ -109966,7 +110056,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -109990,7 +110080,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -110014,15 +110104,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
+        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
         "counts": {
-          "verified": 2,
+          "verified": 3,
           "missing": 3,
-          "inferred": 2
+          "inferred": 1
         },
         "gaps": [
           "赔率",
@@ -110061,9 +110151,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "inferred",
-            "source": "public-news-unparsed",
-            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
+            "status": "verified",
+            "source": "public-news-lineup",
+            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
           },
           {
             "key": "injuries",
@@ -110432,7 +110522,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-11",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -111148,9 +111238,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111568,7 +111658,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-14",
       "rawTime": "14:00 UTC-5",
       "homeName": "France",
@@ -112279,9 +112369,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -112700,7 +112790,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-15",
       "rawTime": "15:00 UTC-4",
       "homeName": "England",
@@ -112913,7 +113003,7 @@ window.MATCHES = [
         "homeScore": 43,
         "awayScore": 50,
         "contribution": -0.42,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -113160,8 +113250,8 @@ window.MATCHES = [
         "homeScore": 43,
         "awayScore": 50,
         "goalLift": 0.08,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "confidenceDelta": 1,
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -113201,7 +113291,7 @@ window.MATCHES = [
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -113232,102 +113322,113 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "news-derived",
+          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
+          "source": "public-news-lineup",
           "teams": [
             {
               "team": "英格兰",
-              "formation": "4-3-3",
-              "source": "squad-projection",
+              "formation": "news-projected",
+              "source": "news-predicted-lineup",
               "starters": [
                 {
-                  "name": "Dean Henderson",
-                  "position": "GK",
-                  "club": "Crystal Palace",
-                  "age": 29,
-                  "value": 16200000,
-                  "rating": 6.78
+                  "name": "Hampton",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Tino Livramento",
-                  "position": "DF",
-                  "club": "Newcastle United",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.7
+                  "name": "Bronze",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarell Quansah",
-                  "position": "DF",
-                  "club": "Bayer 04 Leverkusen",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.91
+                  "name": "Williamson",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Marc Guéhi",
-                  "position": "DF",
-                  "club": "Manchester City",
-                  "age": 25,
-                  "value": 14490000,
-                  "rating": 7.04
+                  "name": "Le Tissier",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Harry Maguire",
-                  "position": "DF",
-                  "club": "Manchester United",
-                  "age": 33,
-                  "value": 13392000,
-                  "rating": 6.82
+                  "name": "Fisk",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "James Garner",
-                  "position": "MF",
-                  "club": "Everton",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 7.32
+                  "name": "Walsh",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Morgan Rogers",
-                  "position": "MF",
-                  "club": "Aston Villa",
-                  "age": 23,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Stanway",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Adam Wharton",
-                  "position": "MF",
-                  "club": "Crystal Palace",
-                  "age": 22,
-                  "value": 19530000,
-                  "rating": 6.97
+                  "name": "Blindkilde Brown",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Anthony Gordon",
-                  "position": "FW",
-                  "club": "Newcastle United",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Russo",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Noni Madueke",
-                  "position": "FW",
-                  "club": "Arsenal",
-                  "age": 24,
-                  "value": 19530000,
-                  "rating": 6.77
+                  "name": "Toone",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarrod Bowen",
-                  "position": "FW",
-                  "club": "West Ham United",
-                  "age": 29,
-                  "value": 18600000,
-                  "rating": 7.01
+                  "name": "Godfrey. Continue reading...",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 }
               ]
             },
@@ -113434,7 +113535,16 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyError": ""
+            },
+            {
+              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
+              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
+              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
               "bodyError": ""
             }
           ]
@@ -113451,7 +113561,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -113475,7 +113585,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -113499,15 +113609,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
+        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
         "counts": {
-          "verified": 2,
+          "verified": 3,
           "missing": 3,
-          "inferred": 2
+          "inferred": 1
         },
         "gaps": [
           "赔率",
@@ -113546,9 +113656,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "inferred",
-            "source": "public-news-unparsed",
-            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
+            "status": "verified",
+            "source": "public-news-lineup",
+            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
           },
           {
             "key": "injuries",
@@ -113613,7 +113723,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -113921,7 +114031,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-18",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -114133,7 +114243,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 43,
         "contribution": 0.42,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -114380,8 +114490,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 43,
         "goalLift": 0.08,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "confidenceDelta": 1,
+        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -114421,7 +114531,7 @@ window.MATCHES = [
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:15:30 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -114449,9 +114559,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "news-derived",
+          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
+          "source": "public-news-lineup",
           "teams": [
             {
               "team": "法国",
@@ -114550,96 +114660,107 @@ window.MATCHES = [
             },
             {
               "team": "英格兰",
-              "formation": "4-3-3",
-              "source": "squad-projection",
+              "formation": "news-projected",
+              "source": "news-predicted-lineup",
               "starters": [
                 {
-                  "name": "Dean Henderson",
-                  "position": "GK",
-                  "club": "Crystal Palace",
-                  "age": 29,
-                  "value": 16200000,
-                  "rating": 6.78
+                  "name": "Hampton",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Tino Livramento",
-                  "position": "DF",
-                  "club": "Newcastle United",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.7
+                  "name": "Bronze",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarell Quansah",
-                  "position": "DF",
-                  "club": "Bayer 04 Leverkusen",
-                  "age": 23,
-                  "value": 17010000,
-                  "rating": 6.91
+                  "name": "Williamson",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Marc Guéhi",
-                  "position": "DF",
-                  "club": "Manchester City",
-                  "age": 25,
-                  "value": 14490000,
-                  "rating": 7.04
+                  "name": "Le Tissier",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Harry Maguire",
-                  "position": "DF",
-                  "club": "Manchester United",
-                  "age": 33,
-                  "value": 13392000,
-                  "rating": 6.82
+                  "name": "Fisk",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "James Garner",
-                  "position": "MF",
-                  "club": "Everton",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 7.32
+                  "name": "Walsh",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Morgan Rogers",
-                  "position": "MF",
-                  "club": "Aston Villa",
-                  "age": 23,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Stanway",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Adam Wharton",
-                  "position": "MF",
-                  "club": "Crystal Palace",
-                  "age": 22,
-                  "value": 19530000,
-                  "rating": 6.97
+                  "name": "Blindkilde Brown",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Anthony Gordon",
-                  "position": "FW",
-                  "club": "Newcastle United",
-                  "age": 25,
-                  "value": 19530000,
-                  "rating": 6.92
+                  "name": "Russo",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Noni Madueke",
-                  "position": "FW",
-                  "club": "Arsenal",
-                  "age": 24,
-                  "value": 19530000,
-                  "rating": 6.77
+                  "name": "Toone",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 },
                 {
-                  "name": "Jarrod Bowen",
-                  "position": "FW",
-                  "club": "West Ham United",
-                  "age": 29,
-                  "value": 18600000,
-                  "rating": 7.01
+                  "name": "Godfrey. Continue reading...",
+                  "position": "",
+                  "club": "",
+                  "age": null,
+                  "value": 0,
+                  "rating": null,
+                  "source": "news-text"
                 }
               ]
             }
@@ -114651,7 +114772,16 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyError": ""
+            },
+            {
+              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
+              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
+              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
               "bodyError": ""
             }
           ]
@@ -114668,7 +114798,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -114692,7 +114822,7 @@ window.MATCHES = [
               "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
               "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
               "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 7 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
+              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
               "bodyError": ""
             },
             {
@@ -114716,15 +114846,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
+        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
         "counts": {
-          "verified": 2,
+          "verified": 3,
           "missing": 3,
-          "inferred": 2
+          "inferred": 1
         },
         "gaps": [
           "赔率",
@@ -114763,9 +114893,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "inferred",
-            "source": "public-news-unparsed",
-            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
+            "status": "verified",
+            "source": "public-news-lineup",
+            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
           },
           {
             "key": "injuries",
@@ -114830,7 +114960,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -115137,7 +115267,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:27:08.272Z",
+      "fetchedAt": "2026-12-05T16:34:08.371Z",
       "rawDate": "2026-07-19",
       "rawTime": "15:00 UTC-4",
       "homeName": "Spain",
@@ -115849,9 +115979,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:27:08.272Z",
+      "updatedAt": "2026-12-05T16:34:08.371Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:27:08.272Z",
+        "updatedAt": "2026-12-05T16:34:08.371Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -115972,7 +116102,7 @@ window.MATCHES = [
 ];
 
 window.ANALYSIS_BACKTEST = {
-  "updatedAt": "2026-12-05T16:27:08.272Z",
+  "updatedAt": "2026-12-05T16:34:08.371Z",
   "completedCount": 104,
   "outcomeHitRate": 56,
   "highConfidenceCount": 1,
@@ -123559,7 +123689,7 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": false,
           "scoreBandHit": false,
           "scoreScenarioHit": false,
-          "confidence": 62,
+          "confidence": 66,
           "brier": 0.6218,
           "logLoss": 0.9943,
           "marketOutcome": "",
@@ -125512,15 +125642,15 @@ window.ANALYSIS_BACKTEST = {
   "confidenceBuckets": [
     {
       "label": "低信心",
-      "count": 18,
-      "hitRate": 39,
-      "averageBrier": 0.6304
+      "count": 17,
+      "hitRate": 41,
+      "averageBrier": 0.631
     },
     {
       "label": "中信心",
-      "count": 85,
-      "hitRate": 60,
-      "averageBrier": 0.4925
+      "count": 86,
+      "hitRate": 59,
+      "averageBrier": 0.494
     },
     {
       "label": "高信心",
