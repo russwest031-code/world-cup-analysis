@@ -1,8 +1,8 @@
 window.ANALYSIS_META = {
-  "updatedAt": "2026-12-05T16:34:08.371Z",
+  "updatedAt": "2026-12-05T17:00:46.484Z",
   "runDate": "2026-12-05",
   "source": "openfootball-worldcup-json",
-  "externalFetchedAt": "2026-12-05T16:34:08.371Z",
+  "externalFetchedAt": "2026-12-05T17:00:46.484Z",
   "externalMatchCount": 104,
   "model": "six-factor-dixon-coles-v6",
   "modelVersion": "v3",
@@ -21,8 +21,8 @@ window.ANALYSIS_META = {
   "oddsSportKey": "soccer_fifa_world_cup",
   "oddsEventCount": 0,
   "expertProvider": "public-rss+gdelt-doc+google-news-rss",
-  "expertArticleCount": 20,
-  "expertArticleBodyCount": 2,
+  "expertArticleCount": 19,
+  "expertArticleBodyCount": 1,
   "weatherProvider": "Open-Meteo",
   "weatherForecastCount": 0,
   "liveTeamNewsProvider": "API-Football",
@@ -32,8 +32,8 @@ window.ANALYSIS_META = {
   "dataQualitySummary": {
     "policy": "daily-verified-or-report-gap",
     "totals": {
-      "verified": 216,
-      "inferred": 199,
+      "verified": 208,
+      "inferred": 207,
       "missing": 313
     },
     "topGaps": [
@@ -360,7 +360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-11",
       "rawTime": "13:00 UTC-6",
       "homeName": "Mexico",
@@ -1051,9 +1051,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -1450,7 +1450,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-11",
       "rawTime": "20:00 UTC-6",
       "homeName": "South Korea",
@@ -2042,9 +2042,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -2452,7 +2452,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-12",
       "rawTime": "15:00 UTC-4",
       "homeName": "Canada",
@@ -3142,9 +3142,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -3552,7 +3552,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-12",
       "rawTime": "18:00 UTC-7",
       "homeName": "USA",
@@ -4240,9 +4240,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -4650,7 +4650,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-13",
       "rawTime": "12:00 UTC-7",
       "homeName": "Qatar",
@@ -4861,7 +4861,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -5092,9 +5092,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -5111,10 +5111,19 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -5337,9 +5346,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -5747,7 +5756,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-13",
       "rawTime": "18:00 UTC-4",
       "homeName": "Brazil",
@@ -5756,35 +5765,35 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      31,
-      38,
+      32,
+      37,
       31
     ],
-    "confidence": 64,
+    "confidence": 59,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "1-1",
-        "chance": 18
-      },
-      {
-        "score": "0-0",
-        "chance": 9
+        "chance": 17
       },
       {
         "score": "2-2",
         "chance": 9
       },
       {
-        "score": "1-2",
+        "score": "0-0",
         "chance": 8
+      },
+      {
+        "score": "1-2",
+        "chance": 7
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 26,
+        "chance": 25,
         "examples": [
           "1-1",
           "0-0"
@@ -5792,16 +5801,16 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 17,
+        "chance": 16,
         "examples": [
           "1-2",
-          "0-1",
-          "0-2"
+          "0-2",
+          "0-1"
         ]
       },
       {
         "label": "主队小胜",
-        "chance": 16,
+        "chance": 15,
         "examples": [
           "2-1",
           "2-0",
@@ -5812,7 +5821,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "客队不败低比分",
-        "chance": 46,
+        "chance": 43,
         "examples": [
           "1-1",
           "0-0",
@@ -5821,7 +5830,7 @@ window.MATCHES = [
       },
       {
         "label": "主队不败低比分",
-        "chance": 45,
+        "chance": 43,
         "examples": [
           "1-1",
           "0-0",
@@ -5830,7 +5839,7 @@ window.MATCHES = [
       },
       {
         "label": "开放对攻",
-        "chance": 33,
+        "chance": 36,
         "examples": [
           "2-2",
           "3-1",
@@ -5839,14 +5848,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 55,
-      "under25": 45,
-      "bttsYes": 65,
-      "bttsNo": 35,
+      "over25": 58,
+      "under25": 42,
+      "bttsYes": 67,
+      "bttsNo": 33,
       "homeWinBy2Plus": 17,
       "awayWinBy2Plus": 15,
-      "lowScoreDraw": 26,
-      "expectedTotalGoals": 3.07,
+      "lowScoreDraw": 25,
+      "expectedTotalGoals": 3.21,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
@@ -5854,14 +5863,14 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        31,
-        38,
+        32,
+        37,
         31
       ],
       "market": null,
       "blended": [
-        31,
-        38,
+        32,
+        37,
         31
       ],
       "blendWeight": 0,
@@ -5948,10 +5957,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 50,
-        "awayScore": 50,
+        "homeScore": 47,
+        "awayScore": 47,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -5959,7 +5968,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -6195,11 +6204,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 50,
-        "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "homeScore": 47,
+        "awayScore": 47,
+        "goalLift": 0.14,
+        "confidenceDelta": -3,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -6212,7 +6221,7 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 4,
       "articles": [
         {
           "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
@@ -6231,9 +6240,15 @@ window.MATCHES = [
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/04/senegal-protest-morocco-africa-awards-ceremony-caf-afcon",
           "pubDate": "Fri, 04 Dec 2026 18:52:35 GMT"
+        },
+        {
+          "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+          "pubDate": "Sat, 5 Dec 2026 07:46:40 EST"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -6246,9 +6261,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "巴西",
@@ -6441,7 +6456,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+              "source": "www.espn.com",
+              "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+              "pubDate": "Sat, 5 Dec 2026 07:46:40 EST",
+              "description": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+              "bodyText": "Brazil's Neymar \"much more at ease\" after World Cup - ESPN Neymar \"much more at ease\" after World Cup without Brazil selection tension --> sources inert (media=\"not all\" + data-media) so the preload scanner never fetches dark assets; bucketed users get media restored from data-media here (and for nodes added later) --> Skip to main content Skip to navigation Menu ESPN scores NFL NBA NCAAF NHL Soccer MLB Golf More Sports Boxing NCAA Cricket F1 FIBA Gaming Horse LLWS MMA NASCAR NLL NBA G League NBA Summer League NCAAM NCAAW NWSL Olympics PLL PWHL Racing RN BB RN FB Rugby Bananas Sports Betting Tennis TGL UFL WNBA WWE WTGL Professional Wrestling Editions Where to Watch Fantasy Watch Soccer Home Scores Schedule Transfers Leagues & Cups Tables Teams USMNT USWNT Men's World Cup Tickets Neymar \"much more at ease\" after World Cup without Brazil selection tension 19h ESPN Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest 7h ESPN Grading Premier League summer transfers: Which clubs, players have been hits? 2d Bill Connelly Man United's January transfer targets assessed: Who could help avoid relegation? 1d Tor-Kristian Karlsen Pochettino's Manchester United nightmare is only getting worse 3d Mark Ogden Every Premier League team ranked by how much they run: Does it predict the best teams? 1d Ryan O'Hanlon Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright MLS conference semifinals predictions: Who will make the playoffs' final four? 1d Jeff Carlisle and Joseph Lowery MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open 2d Lizzy Becherano and Cesar Hernandez From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford? 1d Matt Morlidge How losing to Jamaica has radically ",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -6453,12 +6478,22 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": []
+          "articles": [
+            {
+              "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+              "source": "www.espn.com",
+              "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+              "pubDate": "Sat, 5 Dec 2026 07:46:40 EST",
+              "description": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+              "bodyText": "Brazil's Neymar \"much more at ease\" after World Cup - ESPN Neymar \"much more at ease\" after World Cup without Brazil selection tension --> sources inert (media=\"not all\" + data-media) so the preload scanner never fetches dark assets; bucketed users get media restored from data-media here (and for nodes added later) --> Skip to main content Skip to navigation Menu ESPN scores NFL NBA NCAAF NHL Soccer MLB Golf More Sports Boxing NCAA Cricket F1 FIBA Gaming Horse LLWS MMA NASCAR NLL NBA G League NBA Summer League NCAAM NCAAW NWSL Olympics PLL PWHL Racing RN BB RN FB Rugby Bananas Sports Betting Tennis TGL UFL WNBA WWE WTGL Professional Wrestling Editions Where to Watch Fantasy Watch Soccer Home Scores Schedule Transfers Leagues & Cups Tables Teams USMNT USWNT Men's World Cup Tickets Neymar \"much more at ease\" after World Cup without Brazil selection tension 19h ESPN Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest 7h ESPN Grading Premier League summer transfers: Which clubs, players have been hits? 2d Bill Connelly Man United's January transfer targets assessed: Who could help avoid relegation? 1d Tor-Kristian Karlsen Pochettino's Manchester United nightmare is only getting worse 3d Mark Ogden Every Premier League team ranked by how much they run: Does it predict the best teams? 1d Ryan O'Hanlon Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright MLS conference semifinals predictions: Who will make the playoffs' final four? 1d Jeff Carlisle and Joseph Lowery MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open 2d Lizzy Becherano and Cesar Hernandez From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford? 1d Matt Morlidge How losing to Jamaica has radically ",
+              "bodyError": ""
+            }
+          ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6504,7 +6539,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -6531,8 +6566,8 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.63,
-      "away": 1.44
+      "home": 1.71,
+      "away": 1.5
     },
     "analysisUpdated": "2026-12-05",
     "matchAutopsy": {
@@ -6561,7 +6596,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -6866,7 +6901,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-4",
       "homeName": "Haiti",
@@ -7077,7 +7112,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -7308,9 +7343,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -7327,10 +7362,19 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -7553,9 +7597,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -7952,7 +7996,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-7",
       "homeName": "Australia",
@@ -8578,9 +8622,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -8977,7 +9021,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-14",
       "rawTime": "12:00 UTC-5",
       "homeName": "Germany",
@@ -9573,9 +9617,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -9983,7 +10027,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-14",
       "rawTime": "15:00 UTC-5",
       "homeName": "Netherlands",
@@ -10671,9 +10715,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11070,7 +11114,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-14",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ivory Coast",
@@ -11666,9 +11710,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -12077,7 +12121,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-14",
       "rawTime": "20:00 UTC-6",
       "homeName": "Sweden",
@@ -12288,7 +12332,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -12519,9 +12563,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -12538,10 +12582,19 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -12764,9 +12817,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13166,7 +13219,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -13762,9 +13815,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -14172,7 +14225,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -14863,9 +14916,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -15273,7 +15326,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-4",
       "homeName": "Saudi Arabia",
@@ -15960,9 +16013,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -16370,7 +16423,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-7",
       "homeName": "Iran",
@@ -17058,9 +17111,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -17468,7 +17521,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-16",
       "rawTime": "15:00 UTC-4",
       "homeName": "France",
@@ -18165,9 +18218,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -18575,7 +18628,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-16",
       "rawTime": "18:00 UTC-4",
       "homeName": "Iraq",
@@ -19042,10 +19095,10 @@ window.MATCHES = [
       "articleCount": 1,
       "articles": [
         {
-          "title": "Wales eyeing history again in World Cup bid",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 10:06:03 GMT"
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         }
       ],
       "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
@@ -19271,9 +19324,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -19681,7 +19734,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-16",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -20372,9 +20425,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20782,7 +20835,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-16",
       "rawTime": "21:00 UTC-7",
       "homeName": "Austria",
@@ -20994,7 +21047,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -21225,9 +21278,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -21244,10 +21297,19 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -21470,9 +21532,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -21882,7 +21944,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-17",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -22572,9 +22634,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -22985,7 +23047,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-17",
       "rawTime": "15:00 UTC-5",
       "homeName": "England",
@@ -22994,11 +23056,11 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      37,
-      43,
+      36,
+      44,
       20
     ],
-    "confidence": 66,
+    "confidence": 64,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 4-2。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -23008,11 +23070,11 @@ window.MATCHES = [
       },
       {
         "score": "0-0",
-        "chance": 15
+        "chance": 16
       },
       {
         "score": "1-0",
-        "chance": 8
+        "chance": 9
       },
       {
         "score": "2-0",
@@ -23022,7 +23084,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 35,
+        "chance": 37,
         "examples": [
           "1-1",
           "0-0"
@@ -23030,7 +23092,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 22,
+        "chance": 23,
         "examples": [
           "1-0",
           "2-0",
@@ -23039,7 +23101,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 14,
+        "chance": 15,
         "examples": [
           "0-1",
           "1-2",
@@ -23050,7 +23112,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 62,
+        "chance": 64,
         "examples": [
           "1-1",
           "0-0",
@@ -23059,7 +23121,7 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 51,
+        "chance": 53,
         "examples": [
           "1-1",
           "0-0",
@@ -23068,7 +23130,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 35,
+        "chance": 37,
         "examples": [
           "1-1",
           "0-0"
@@ -23076,14 +23138,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 40,
-      "under25": 60,
-      "bttsYes": 53,
-      "bttsNo": 47,
-      "homeWinBy2Plus": 20,
-      "awayWinBy2Plus": 8,
-      "lowScoreDraw": 35,
-      "expectedTotalGoals": 2.5,
+      "over25": 37,
+      "under25": 63,
+      "bttsYes": 51,
+      "bttsNo": 49,
+      "homeWinBy2Plus": 19,
+      "awayWinBy2Plus": 7,
+      "lowScoreDraw": 37,
+      "expectedTotalGoals": 2.39,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -23091,14 +23153,14 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        47,
-        33,
+        46,
+        34,
         20
       ],
       "market": null,
       "blended": [
-        37,
-        43,
+        36,
+        44,
         20
       ],
       "blendWeight": 0,
@@ -23185,10 +23247,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 43,
+        "homeScore": 45,
         "awayScore": 50,
-        "contribution": -0.42,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "contribution": -0.3,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -23196,7 +23258,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -23432,11 +23494,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 43,
+        "homeScore": 45,
         "awayScore": 50,
-        "goalLift": 0.08,
-        "confidenceDelta": 1,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "goalLift": -0.03,
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -23449,19 +23511,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
-        {
-          "title": "Toone's England comeback a show of character",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT"
-        },
         {
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -23476,7 +23532,7 @@ window.MATCHES = [
           "pubDate": "Wed, 02 Dec 2026 11:16:15 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -23489,113 +23545,102 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-derived",
-          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
-          "source": "public-news-lineup",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
-              "formation": "news-projected",
-              "source": "news-predicted-lineup",
+              "formation": "4-3-3",
+              "source": "squad-projection",
               "starters": [
                 {
-                  "name": "Hampton",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Dean Henderson",
+                  "position": "GK",
+                  "club": "Crystal Palace",
+                  "age": 29,
+                  "value": 16200000,
+                  "rating": 6.78
                 },
                 {
-                  "name": "Bronze",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Tino Livramento",
+                  "position": "DF",
+                  "club": "Newcastle United",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.7
                 },
                 {
-                  "name": "Williamson",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarell Quansah",
+                  "position": "DF",
+                  "club": "Bayer 04 Leverkusen",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.91
                 },
                 {
-                  "name": "Le Tissier",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Marc Guéhi",
+                  "position": "DF",
+                  "club": "Manchester City",
+                  "age": 25,
+                  "value": 14490000,
+                  "rating": 7.04
                 },
                 {
-                  "name": "Fisk",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Harry Maguire",
+                  "position": "DF",
+                  "club": "Manchester United",
+                  "age": 33,
+                  "value": 13392000,
+                  "rating": 6.82
                 },
                 {
-                  "name": "Walsh",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "James Garner",
+                  "position": "MF",
+                  "club": "Everton",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 7.32
                 },
                 {
-                  "name": "Stanway",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Morgan Rogers",
+                  "position": "MF",
+                  "club": "Aston Villa",
+                  "age": 23,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Blindkilde Brown",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Adam Wharton",
+                  "position": "MF",
+                  "club": "Crystal Palace",
+                  "age": 22,
+                  "value": 19530000,
+                  "rating": 6.97
                 },
                 {
-                  "name": "Russo",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Anthony Gordon",
+                  "position": "FW",
+                  "club": "Newcastle United",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Toone",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Noni Madueke",
+                  "position": "FW",
+                  "club": "Arsenal",
+                  "age": 24,
+                  "value": 19530000,
+                  "rating": 6.77
                 },
                 {
-                  "name": "Godfrey. Continue reading...",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarrod Bowen",
+                  "position": "FW",
+                  "club": "West Ham United",
+                  "age": 29,
+                  "value": 18600000,
+                  "rating": 7.01
                 }
               ]
             },
@@ -23695,26 +23740,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
-            {
-              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
-              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
-              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -23722,15 +23748,6 @@ window.MATCHES = [
           "source": "API-Football",
           "players": [],
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
               "source": "www.theguardian.com",
@@ -23746,15 +23763,6 @@ window.MATCHES = [
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
@@ -23776,15 +23784,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
+        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
-          "verified": 3,
+          "verified": 2,
           "missing": 3,
-          "inferred": 1
+          "inferred": 2
         },
         "gaps": [
           "赔率",
@@ -23823,9 +23831,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "verified",
-            "source": "public-news-lineup",
-            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
+            "status": "inferred",
+            "source": "squad-projection",
+            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
             "key": "injuries",
@@ -23851,8 +23859,8 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.55,
-      "away": 0.95
+      "home": 1.48,
+      "away": 0.9
     },
     "analysisUpdated": "2026-12-05",
     "matchAutopsy": {
@@ -24186,7 +24194,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-17",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ghana",
@@ -24876,9 +24884,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -25287,7 +25295,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-17",
       "rawTime": "20:00 UTC-6",
       "homeName": "Uzbekistan",
@@ -25986,9 +25994,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -26396,7 +26404,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-4",
       "homeName": "Czech Republic",
@@ -27086,9 +27094,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27496,7 +27504,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -27708,7 +27716,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -27939,9 +27947,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -27958,10 +27966,19 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -28184,9 +28201,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -28594,7 +28611,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-18",
       "rawTime": "15:00 UTC-7",
       "homeName": "Canada",
@@ -29284,9 +29301,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -29683,7 +29700,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-18",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -30275,9 +30292,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -30686,7 +30703,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-19",
       "rawTime": "12:00 UTC-7",
       "homeName": "USA",
@@ -31407,9 +31424,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -31818,7 +31835,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-19",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -32030,7 +32047,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -32283,8 +32300,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        },
         {
           "title": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards",
           "source": "www.theguardian.com",
@@ -32292,7 +32315,7 @@ window.MATCHES = [
           "pubDate": "Fri, 04 Dec 2026 18:52:35 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -32515,9 +32538,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32925,7 +32948,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:30 UTC-4",
       "homeName": "Brazil",
@@ -32934,35 +32957,35 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      66,
-      25,
+      68,
+      23,
       9
     ],
-    "confidence": 76,
+    "confidence": 73,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 3-0。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "2-0",
-        "chance": 14
+        "chance": 13
       },
       {
         "score": "1-0",
-        "chance": 12
+        "chance": 11
       },
       {
         "score": "1-1",
-        "chance": 12
+        "chance": 11
       },
       {
-        "score": "0-0",
-        "chance": 9
+        "score": "3-0",
+        "chance": 10
       }
     ],
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 35,
+        "chance": 34,
         "examples": [
           "2-0",
           "1-0",
@@ -32971,7 +32994,7 @@ window.MATCHES = [
       },
       {
         "label": "主队大胜",
-        "chance": 22,
+        "chance": 24,
         "examples": [
           "3-0",
           "4-0",
@@ -32980,7 +33003,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 21,
+        "chance": 19,
         "examples": [
           "1-1",
           "0-0"
@@ -32990,7 +33013,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 65,
+        "chance": 62,
         "examples": [
           "2-0",
           "1-0",
@@ -32999,7 +33022,7 @@ window.MATCHES = [
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 66,
+        "chance": 68,
         "examples": [
           "2-0",
           "1-0",
@@ -33008,7 +33031,7 @@ window.MATCHES = [
       },
       {
         "label": "主队优势胜",
-        "chance": 45,
+        "chance": 48,
         "examples": [
           "2-0",
           "3-0",
@@ -33017,29 +33040,29 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 48,
-      "under25": 52,
-      "bttsYes": 43,
-      "bttsNo": 57,
-      "homeWinBy2Plus": 43,
+      "over25": 52,
+      "under25": 48,
+      "bttsYes": 45,
+      "bttsNo": 55,
+      "homeWinBy2Plus": 45,
       "awayWinBy2Plus": 3,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.66,
+      "lowScoreDraw": 19,
+      "expectedTotalGoals": 2.8,
       "totalGoalsLean": "大小球均衡",
-      "bttsLean": "至少一方零封",
+      "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        66,
-        25,
+        68,
+        23,
         9
       ],
       "market": null,
       "blended": [
-        66,
-        25,
+        68,
+        23,
         9
       ],
       "blendWeight": 0,
@@ -33126,10 +33149,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 50,
+        "homeScore": 47,
         "awayScore": 50,
-        "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "contribution": -0.18,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -33137,7 +33160,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -33373,11 +33396,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 50,
+        "homeScore": 47,
         "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "goalLift": 0.14,
+        "confidenceDelta": -3,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -33390,7 +33413,7 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
         {
           "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
@@ -33403,9 +33426,15 @@ window.MATCHES = [
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
           "pubDate": "Sat, 05 Dec 2026 06:00:21 GMT"
+        },
+        {
+          "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+          "pubDate": "Sat, 5 Dec 2026 07:46:40 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -33421,9 +33450,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "巴西",
@@ -33616,7 +33645,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+              "source": "www.espn.com",
+              "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+              "pubDate": "Sat, 5 Dec 2026 07:46:40 EST",
+              "description": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+              "bodyText": "Brazil's Neymar \"much more at ease\" after World Cup - ESPN Neymar \"much more at ease\" after World Cup without Brazil selection tension --> sources inert (media=\"not all\" + data-media) so the preload scanner never fetches dark assets; bucketed users get media restored from data-media here (and for nodes added later) --> Skip to main content Skip to navigation Menu ESPN scores NFL NBA NCAAF NHL Soccer MLB Golf More Sports Boxing NCAA Cricket F1 FIBA Gaming Horse LLWS MMA NASCAR NLL NBA G League NBA Summer League NCAAM NCAAW NWSL Olympics PLL PWHL Racing RN BB RN FB Rugby Bananas Sports Betting Tennis TGL UFL WNBA WWE WTGL Professional Wrestling Editions Where to Watch Fantasy Watch Soccer Home Scores Schedule Transfers Leagues & Cups Tables Teams USMNT USWNT Men's World Cup Tickets Neymar \"much more at ease\" after World Cup without Brazil selection tension 19h ESPN Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest 7h ESPN Grading Premier League summer transfers: Which clubs, players have been hits? 2d Bill Connelly Man United's January transfer targets assessed: Who could help avoid relegation? 1d Tor-Kristian Karlsen Pochettino's Manchester United nightmare is only getting worse 3d Mark Ogden Every Premier League team ranked by how much they run: Does it predict the best teams? 1d Ryan O'Hanlon Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright MLS conference semifinals predictions: Who will make the playoffs' final four? 1d Jeff Carlisle and Joseph Lowery MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open 2d Lizzy Becherano and Cesar Hernandez From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford? 1d Matt Morlidge How losing to Jamaica has radically ",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -33628,12 +33667,22 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": []
+          "articles": [
+            {
+              "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+              "source": "www.espn.com",
+              "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+              "pubDate": "Sat, 5 Dec 2026 07:46:40 EST",
+              "description": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+              "bodyText": "Brazil's Neymar \"much more at ease\" after World Cup - ESPN Neymar \"much more at ease\" after World Cup without Brazil selection tension --> sources inert (media=\"not all\" + data-media) so the preload scanner never fetches dark assets; bucketed users get media restored from data-media here (and for nodes added later) --> Skip to main content Skip to navigation Menu ESPN scores NFL NBA NCAAF NHL Soccer MLB Golf More Sports Boxing NCAA Cricket F1 FIBA Gaming Horse LLWS MMA NASCAR NLL NBA G League NBA Summer League NCAAM NCAAW NWSL Olympics PLL PWHL Racing RN BB RN FB Rugby Bananas Sports Betting Tennis TGL UFL WNBA WWE WTGL Professional Wrestling Editions Where to Watch Fantasy Watch Soccer Home Scores Schedule Transfers Leagues & Cups Tables Teams USMNT USWNT Men's World Cup Tickets Neymar \"much more at ease\" after World Cup without Brazil selection tension 19h ESPN Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest 7h ESPN Grading Premier League summer transfers: Which clubs, players have been hits? 2d Bill Connelly Man United's January transfer targets assessed: Who could help avoid relegation? 1d Tor-Kristian Karlsen Pochettino's Manchester United nightmare is only getting worse 3d Mark Ogden Every Premier League team ranked by how much they run: Does it predict the best teams? 1d Ryan O'Hanlon Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright MLS conference semifinals predictions: Who will make the playoffs' final four? 1d Jeff Carlisle and Joseph Lowery MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open 2d Lizzy Becherano and Cesar Hernandez From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford? 1d Matt Morlidge How losing to Jamaica has radically ",
+              "bodyError": ""
+            }
+          ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -33679,7 +33728,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -33706,8 +33755,8 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 2.02,
-      "away": 0.64
+      "home": 2.13,
+      "away": 0.67
     },
     "analysisUpdated": "2026-12-05",
     "matchAutopsy": {
@@ -33736,7 +33785,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -34030,7 +34079,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:00 UTC-7",
       "homeName": "Turkey",
@@ -34622,9 +34671,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -35032,7 +35081,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-20",
       "rawTime": "12:00 UTC-5",
       "homeName": "Netherlands",
@@ -35252,7 +35301,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -35483,9 +35532,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -35516,10 +35565,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，47 家公司均值：主 1.7 / 平 4 / 客 4.71。市场倾向 荷兰。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -35745,9 +35803,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -36152,7 +36210,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-20",
       "rawTime": "16:00 UTC-4",
       "homeName": "Germany",
@@ -36770,9 +36828,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -37177,7 +37235,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-20",
       "rawTime": "19:00 UTC-5",
       "homeName": "Ecuador",
@@ -37794,9 +37852,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -38212,7 +38270,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-20",
       "rawTime": "22:00 UTC-6",
       "homeName": "Tunisia",
@@ -38921,9 +38979,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -39341,7 +39399,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -40055,9 +40113,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -40473,7 +40531,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -41184,9 +41242,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -41591,7 +41649,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-4",
       "homeName": "Uruguay",
@@ -42207,9 +42265,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -42625,7 +42683,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-7",
       "homeName": "New Zealand",
@@ -43339,9 +43397,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -43757,7 +43815,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-22",
       "rawTime": "12:00 UTC-5",
       "homeName": "Argentina",
@@ -43978,7 +44036,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -44209,9 +44267,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -44243,10 +44301,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，48 家公司均值：主 1.45 / 平 4.37 / 客 7.72。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -44469,9 +44536,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -44888,7 +44955,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-22",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -45603,9 +45670,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -46021,7 +46088,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-4",
       "homeName": "Norway",
@@ -46512,10 +46579,10 @@ window.MATCHES = [
       "articleCount": 2,
       "articles": [
         {
-          "title": "Wales eyeing history again in World Cup bid",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 10:06:03 GMT"
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         },
         {
           "title": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards",
@@ -46747,9 +46814,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -47166,7 +47233,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-7",
       "homeName": "Jordan",
@@ -47877,9 +47944,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -48297,7 +48364,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-23",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -49011,9 +49078,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -49432,7 +49499,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-23",
       "rawTime": "16:00 UTC-4",
       "homeName": "England",
@@ -49525,14 +49592,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 41,
-      "under25": 59,
-      "bttsYes": 39,
-      "bttsNo": 61,
-      "homeWinBy2Plus": 39,
+      "over25": 38,
+      "under25": 62,
+      "bttsYes": 37,
+      "bttsNo": 63,
+      "homeWinBy2Plus": 37,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 25,
-      "expectedTotalGoals": 2.37,
+      "lowScoreDraw": 26,
+      "expectedTotalGoals": 2.26,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -49642,10 +49709,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 43,
+        "homeScore": 45,
         "awayScore": 50,
-        "contribution": -0.42,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "contribution": -0.3,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -49653,7 +49720,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -49889,11 +49956,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 43,
+        "homeScore": 45,
         "awayScore": 50,
-        "goalLift": 0.08,
-        "confidenceDelta": 1,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "goalLift": -0.03,
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -49921,19 +49988,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
-        {
-          "title": "Toone's England comeback a show of character",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT"
-        },
         {
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -49948,7 +50009,7 @@ window.MATCHES = [
           "pubDate": "Wed, 02 Dec 2026 11:16:15 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -49961,113 +50022,102 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-derived",
-          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
-          "source": "public-news-lineup",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
-              "formation": "news-projected",
-              "source": "news-predicted-lineup",
+              "formation": "4-3-3",
+              "source": "squad-projection",
               "starters": [
                 {
-                  "name": "Hampton",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Dean Henderson",
+                  "position": "GK",
+                  "club": "Crystal Palace",
+                  "age": 29,
+                  "value": 16200000,
+                  "rating": 6.78
                 },
                 {
-                  "name": "Bronze",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Tino Livramento",
+                  "position": "DF",
+                  "club": "Newcastle United",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.7
                 },
                 {
-                  "name": "Williamson",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarell Quansah",
+                  "position": "DF",
+                  "club": "Bayer 04 Leverkusen",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.91
                 },
                 {
-                  "name": "Le Tissier",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Marc Guéhi",
+                  "position": "DF",
+                  "club": "Manchester City",
+                  "age": 25,
+                  "value": 14490000,
+                  "rating": 7.04
                 },
                 {
-                  "name": "Fisk",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Harry Maguire",
+                  "position": "DF",
+                  "club": "Manchester United",
+                  "age": 33,
+                  "value": 13392000,
+                  "rating": 6.82
                 },
                 {
-                  "name": "Walsh",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "James Garner",
+                  "position": "MF",
+                  "club": "Everton",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 7.32
                 },
                 {
-                  "name": "Stanway",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Morgan Rogers",
+                  "position": "MF",
+                  "club": "Aston Villa",
+                  "age": 23,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Blindkilde Brown",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Adam Wharton",
+                  "position": "MF",
+                  "club": "Crystal Palace",
+                  "age": 22,
+                  "value": 19530000,
+                  "rating": 6.97
                 },
                 {
-                  "name": "Russo",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Anthony Gordon",
+                  "position": "FW",
+                  "club": "Newcastle United",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Toone",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Noni Madueke",
+                  "position": "FW",
+                  "club": "Arsenal",
+                  "age": 24,
+                  "value": 19530000,
+                  "rating": 6.77
                 },
                 {
-                  "name": "Godfrey. Continue reading...",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarrod Bowen",
+                  "position": "FW",
+                  "club": "West Ham United",
+                  "age": 29,
+                  "value": 18600000,
+                  "rating": 7.01
                 }
               ]
             },
@@ -50167,26 +50217,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
-            {
-              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
-              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
-              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -50194,15 +50225,6 @@ window.MATCHES = [
           "source": "API-Football",
           "players": [],
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
               "source": "www.theguardian.com",
@@ -50218,15 +50240,6 @@ window.MATCHES = [
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
@@ -50248,15 +50261,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
+        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
-          "verified": 3,
+          "verified": 2,
           "missing": 3,
-          "inferred": 1
+          "inferred": 2
         },
         "gaps": [
           "赔率",
@@ -50295,9 +50308,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "verified",
-            "source": "public-news-lineup",
-            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
+            "status": "inferred",
+            "source": "squad-projection",
+            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
             "key": "injuries",
@@ -50666,7 +50679,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-23",
       "rawTime": "19:00 UTC-4",
       "homeName": "Panama",
@@ -51379,9 +51392,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -51797,7 +51810,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-23",
       "rawTime": "20:00 UTC-6",
       "homeName": "Colombia",
@@ -52517,9 +52530,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -52935,7 +52948,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -53155,7 +53168,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -53386,9 +53399,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -53420,10 +53433,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，48 家公司均值：主 2.43 / 平 3.08 / 客 3.19。市场倾向 瑞士。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -53649,9 +53671,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -54067,7 +54089,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Bosnia & Herzegovina",
@@ -54780,9 +54802,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55199,7 +55221,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -55291,14 +55313,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 50,
-      "under25": 50,
-      "bttsYes": 50,
-      "bttsNo": 50,
-      "homeWinBy2Plus": 4,
-      "awayWinBy2Plus": 36,
-      "lowScoreDraw": 23,
-      "expectedTotalGoals": 2.73,
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 52,
+      "bttsNo": 48,
+      "homeWinBy2Plus": 5,
+      "awayWinBy2Plus": 38,
+      "lowScoreDraw": 20,
+      "expectedTotalGoals": 2.87,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -55408,10 +55430,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 50,
-        "awayScore": 50,
+        "homeScore": 47,
+        "awayScore": 47,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -55419,7 +55441,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -55655,11 +55677,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 50,
-        "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "homeScore": 47,
+        "awayScore": 47,
+        "goalLift": 0.14,
+        "confidenceDelta": -3,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -55687,7 +55709,7 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 4,
       "articles": [
         {
           "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
@@ -55696,13 +55718,25 @@ window.MATCHES = [
           "pubDate": "Sat, 05 Dec 2026 10:09:37 GMT"
         },
         {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        },
+        {
           "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
           "pubDate": "Sat, 05 Dec 2026 06:00:21 GMT"
+        },
+        {
+          "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+          "pubDate": "Sat, 5 Dec 2026 07:46:40 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -55715,9 +55749,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "苏格兰",
@@ -55910,7 +55944,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+              "source": "www.espn.com",
+              "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+              "pubDate": "Sat, 5 Dec 2026 07:46:40 EST",
+              "description": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+              "bodyText": "Brazil's Neymar \"much more at ease\" after World Cup - ESPN Neymar \"much more at ease\" after World Cup without Brazil selection tension --> sources inert (media=\"not all\" + data-media) so the preload scanner never fetches dark assets; bucketed users get media restored from data-media here (and for nodes added later) --> Skip to main content Skip to navigation Menu ESPN scores NFL NBA NCAAF NHL Soccer MLB Golf More Sports Boxing NCAA Cricket F1 FIBA Gaming Horse LLWS MMA NASCAR NLL NBA G League NBA Summer League NCAAM NCAAW NWSL Olympics PLL PWHL Racing RN BB RN FB Rugby Bananas Sports Betting Tennis TGL UFL WNBA WWE WTGL Professional Wrestling Editions Where to Watch Fantasy Watch Soccer Home Scores Schedule Transfers Leagues & Cups Tables Teams USMNT USWNT Men's World Cup Tickets Neymar \"much more at ease\" after World Cup without Brazil selection tension 19h ESPN Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest 7h ESPN Grading Premier League summer transfers: Which clubs, players have been hits? 2d Bill Connelly Man United's January transfer targets assessed: Who could help avoid relegation? 1d Tor-Kristian Karlsen Pochettino's Manchester United nightmare is only getting worse 3d Mark Ogden Every Premier League team ranked by how much they run: Does it predict the best teams? 1d Ryan O'Hanlon Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright MLS conference semifinals predictions: Who will make the playoffs' final four? 1d Jeff Carlisle and Joseph Lowery MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open 2d Lizzy Becherano and Cesar Hernandez From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford? 1d Matt Morlidge How losing to Jamaica has radically ",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -55922,12 +55966,22 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": []
+          "articles": [
+            {
+              "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+              "source": "www.espn.com",
+              "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+              "pubDate": "Sat, 5 Dec 2026 07:46:40 EST",
+              "description": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+              "bodyText": "Brazil's Neymar \"much more at ease\" after World Cup - ESPN Neymar \"much more at ease\" after World Cup without Brazil selection tension --> sources inert (media=\"not all\" + data-media) so the preload scanner never fetches dark assets; bucketed users get media restored from data-media here (and for nodes added later) --> Skip to main content Skip to navigation Menu ESPN scores NFL NBA NCAAF NHL Soccer MLB Golf More Sports Boxing NCAA Cricket F1 FIBA Gaming Horse LLWS MMA NASCAR NLL NBA G League NBA Summer League NCAAM NCAAW NWSL Olympics PLL PWHL Racing RN BB RN FB Rugby Bananas Sports Betting Tennis TGL UFL WNBA WWE WTGL Professional Wrestling Editions Where to Watch Fantasy Watch Soccer Home Scores Schedule Transfers Leagues & Cups Tables Teams USMNT USWNT Men's World Cup Tickets Neymar \"much more at ease\" after World Cup without Brazil selection tension 19h ESPN Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest 7h ESPN Grading Premier League summer transfers: Which clubs, players have been hits? 2d Bill Connelly Man United's January transfer targets assessed: Who could help avoid relegation? 1d Tor-Kristian Karlsen Pochettino's Manchester United nightmare is only getting worse 3d Mark Ogden Every Premier League team ranked by how much they run: Does it predict the best teams? 1d Ryan O'Hanlon Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright MLS conference semifinals predictions: Who will make the playoffs' final four? 1d Jeff Carlisle and Joseph Lowery MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open 2d Lizzy Becherano and Cesar Hernandez From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford? 1d Matt Morlidge How losing to Jamaica has radically ",
+              "bodyError": ""
+            }
+          ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55973,7 +56027,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -56038,7 +56092,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -56343,7 +56397,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Morocco",
@@ -57066,9 +57120,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -57484,7 +57538,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "Czech Republic",
@@ -58198,9 +58252,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -58605,7 +58659,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "South Africa",
@@ -59221,9 +59275,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59617,7 +59671,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Curaçao",
@@ -60136,9 +60190,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 1 项，缺口 4 项。",
         "counts": {
@@ -60555,7 +60609,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Ecuador",
@@ -61267,9 +61321,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -61685,7 +61739,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Japan",
@@ -61905,7 +61959,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -62136,9 +62190,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -62170,10 +62224,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，43 家公司均值：主 2.07 / 平 3.34 / 客 3.67。市场倾向 日本。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -62396,9 +62459,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -62814,7 +62877,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Tunisia",
@@ -63528,9 +63591,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -63935,7 +63998,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Turkey",
@@ -64551,9 +64614,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -64969,7 +65032,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Paraguay",
@@ -65711,9 +65774,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -66129,7 +66192,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Norway",
@@ -66621,10 +66684,10 @@ window.MATCHES = [
       "articleCount": 1,
       "articles": [
         {
-          "title": "Wales eyeing history again in World Cup bid",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 10:06:03 GMT"
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         }
       ],
       "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
@@ -66850,9 +66913,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -67268,7 +67331,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Senegal",
@@ -67991,9 +68054,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68398,7 +68461,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-26",
       "rawTime": "19:00 UTC-5",
       "homeName": "Cape Verde",
@@ -69016,9 +69079,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -69436,7 +69499,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-26",
       "rawTime": "18:00 UTC-6",
       "homeName": "Uruguay",
@@ -70146,9 +70209,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -70564,7 +70627,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "Egypt",
@@ -71278,9 +71341,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -71696,7 +71759,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "New Zealand",
@@ -72410,9 +72473,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -72831,7 +72894,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Panama",
@@ -72924,14 +72987,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 43,
-      "under25": 57,
-      "bttsYes": 43,
-      "bttsNo": 57,
+      "over25": 36,
+      "under25": 64,
+      "bttsYes": 44,
+      "bttsNo": 56,
       "homeWinBy2Plus": 4,
-      "awayWinBy2Plus": 35,
-      "lowScoreDraw": 25,
-      "expectedTotalGoals": 2.45,
+      "awayWinBy2Plus": 28,
+      "lowScoreDraw": 35,
+      "expectedTotalGoals": 2.34,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -73042,9 +73105,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 43,
-        "contribution": 0.42,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "awayScore": 45,
+        "contribution": 0.3,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -73052,7 +73115,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -73289,10 +73352,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 43,
-        "goalLift": 0.08,
-        "confidenceDelta": 1,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "awayScore": 45,
+        "goalLift": -0.03,
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -73320,19 +73383,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
-        {
-          "title": "Toone's England comeback a show of character",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT"
-        },
         {
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -73347,7 +73404,7 @@ window.MATCHES = [
           "pubDate": "Wed, 02 Dec 2026 11:16:15 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -73360,9 +73417,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-derived",
-          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
-          "source": "public-news-lineup",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "巴拿马",
@@ -73461,131 +73518,101 @@ window.MATCHES = [
             },
             {
               "team": "英格兰",
-              "formation": "news-projected",
-              "source": "news-predicted-lineup",
+              "formation": "4-3-3",
+              "source": "squad-projection",
               "starters": [
                 {
-                  "name": "Hampton",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Dean Henderson",
+                  "position": "GK",
+                  "club": "Crystal Palace",
+                  "age": 29,
+                  "value": 16200000,
+                  "rating": 6.78
                 },
                 {
-                  "name": "Bronze",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Tino Livramento",
+                  "position": "DF",
+                  "club": "Newcastle United",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.7
                 },
                 {
-                  "name": "Williamson",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarell Quansah",
+                  "position": "DF",
+                  "club": "Bayer 04 Leverkusen",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.91
                 },
                 {
-                  "name": "Le Tissier",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Marc Guéhi",
+                  "position": "DF",
+                  "club": "Manchester City",
+                  "age": 25,
+                  "value": 14490000,
+                  "rating": 7.04
                 },
                 {
-                  "name": "Fisk",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Harry Maguire",
+                  "position": "DF",
+                  "club": "Manchester United",
+                  "age": 33,
+                  "value": 13392000,
+                  "rating": 6.82
                 },
                 {
-                  "name": "Walsh",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "James Garner",
+                  "position": "MF",
+                  "club": "Everton",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 7.32
                 },
                 {
-                  "name": "Stanway",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Morgan Rogers",
+                  "position": "MF",
+                  "club": "Aston Villa",
+                  "age": 23,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Blindkilde Brown",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Adam Wharton",
+                  "position": "MF",
+                  "club": "Crystal Palace",
+                  "age": 22,
+                  "value": 19530000,
+                  "rating": 6.97
                 },
                 {
-                  "name": "Russo",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Anthony Gordon",
+                  "position": "FW",
+                  "club": "Newcastle United",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Toone",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Noni Madueke",
+                  "position": "FW",
+                  "club": "Arsenal",
+                  "age": 24,
+                  "value": 19530000,
+                  "rating": 6.77
                 },
                 {
-                  "name": "Godfrey. Continue reading...",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarrod Bowen",
+                  "position": "FW",
+                  "club": "West Ham United",
+                  "age": 29,
+                  "value": 18600000,
+                  "rating": 7.01
                 }
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
-            {
-              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
-              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
-              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -73593,15 +73620,6 @@ window.MATCHES = [
           "source": "API-Football",
           "players": [],
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
               "source": "www.theguardian.com",
@@ -73617,15 +73635,6 @@ window.MATCHES = [
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
@@ -73647,15 +73656,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
+        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
-          "verified": 3,
+          "verified": 2,
           "missing": 3,
-          "inferred": 1
+          "inferred": 2
         },
         "gaps": [
           "赔率",
@@ -73694,9 +73703,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "verified",
-            "source": "public-news-lineup",
-            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
+            "status": "inferred",
+            "source": "squad-projection",
+            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
             "key": "injuries",
@@ -74065,7 +74074,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Croatia",
@@ -74779,9 +74788,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -75199,7 +75208,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "Colombia",
@@ -75919,9 +75928,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -76337,7 +76346,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "DR Congo",
@@ -77050,9 +77059,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -77468,7 +77477,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Algeria",
@@ -77688,7 +77697,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -77919,9 +77928,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -77953,10 +77962,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，42 家公司均值：主 3.04 / 平 3.04 / 客 2.47。市场倾向 奥地利。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -78182,9 +78200,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -78600,7 +78618,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Jordan",
@@ -79312,9 +79330,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79730,7 +79748,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-28",
       "rawTime": "12:00 UTC-7",
       "homeName": "South Africa",
@@ -80441,9 +80459,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -80859,7 +80877,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-29",
       "rawTime": "12:00 UTC-5",
       "homeName": "Brazil",
@@ -80952,17 +80970,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 51,
-      "under25": 49,
-      "bttsYes": 62,
-      "bttsNo": 38,
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 64,
+      "bttsNo": 36,
       "homeWinBy2Plus": 17,
       "awayWinBy2Plus": 14,
-      "lowScoreDraw": 29,
-      "expectedTotalGoals": 2.89,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 3.03,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
-      "upsetRisk": "中"
+      "upsetRisk": "高"
     },
     "marketCalibration": {
       "status": "connected",
@@ -81069,10 +81087,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 50,
+        "homeScore": 47,
         "awayScore": 50,
-        "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "contribution": -0.18,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -81080,7 +81098,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -81316,11 +81334,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 50,
+        "homeScore": 47,
         "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "goalLift": 0.14,
+        "confidenceDelta": -3,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -81348,7 +81366,7 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
         {
           "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
@@ -81361,9 +81379,15 @@ window.MATCHES = [
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
           "pubDate": "Sat, 05 Dec 2026 06:00:21 GMT"
+        },
+        {
+          "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+          "pubDate": "Sat, 5 Dec 2026 07:46:40 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -81379,9 +81403,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "巴西",
@@ -81574,7 +81598,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+              "source": "www.espn.com",
+              "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+              "pubDate": "Sat, 5 Dec 2026 07:46:40 EST",
+              "description": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+              "bodyText": "Brazil's Neymar \"much more at ease\" after World Cup - ESPN Neymar \"much more at ease\" after World Cup without Brazil selection tension --> sources inert (media=\"not all\" + data-media) so the preload scanner never fetches dark assets; bucketed users get media restored from data-media here (and for nodes added later) --> Skip to main content Skip to navigation Menu ESPN scores NFL NBA NCAAF NHL Soccer MLB Golf More Sports Boxing NCAA Cricket F1 FIBA Gaming Horse LLWS MMA NASCAR NLL NBA G League NBA Summer League NCAAM NCAAW NWSL Olympics PLL PWHL Racing RN BB RN FB Rugby Bananas Sports Betting Tennis TGL UFL WNBA WWE WTGL Professional Wrestling Editions Where to Watch Fantasy Watch Soccer Home Scores Schedule Transfers Leagues & Cups Tables Teams USMNT USWNT Men's World Cup Tickets Neymar \"much more at ease\" after World Cup without Brazil selection tension 19h ESPN Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest 7h ESPN Grading Premier League summer transfers: Which clubs, players have been hits? 2d Bill Connelly Man United's January transfer targets assessed: Who could help avoid relegation? 1d Tor-Kristian Karlsen Pochettino's Manchester United nightmare is only getting worse 3d Mark Ogden Every Premier League team ranked by how much they run: Does it predict the best teams? 1d Ryan O'Hanlon Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright MLS conference semifinals predictions: Who will make the playoffs' final four? 1d Jeff Carlisle and Joseph Lowery MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open 2d Lizzy Becherano and Cesar Hernandez From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford? 1d Matt Morlidge How losing to Jamaica has radically ",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -81586,12 +81620,22 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": []
+          "articles": [
+            {
+              "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+              "source": "www.espn.com",
+              "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+              "pubDate": "Sat, 5 Dec 2026 07:46:40 EST",
+              "description": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+              "bodyText": "Brazil's Neymar \"much more at ease\" after World Cup - ESPN Neymar \"much more at ease\" after World Cup without Brazil selection tension --> sources inert (media=\"not all\" + data-media) so the preload scanner never fetches dark assets; bucketed users get media restored from data-media here (and for nodes added later) --> Skip to main content Skip to navigation Menu ESPN scores NFL NBA NCAAF NHL Soccer MLB Golf More Sports Boxing NCAA Cricket F1 FIBA Gaming Horse LLWS MMA NASCAR NLL NBA G League NBA Summer League NCAAM NCAAW NWSL Olympics PLL PWHL Racing RN BB RN FB Rugby Bananas Sports Betting Tennis TGL UFL WNBA WWE WTGL Professional Wrestling Editions Where to Watch Fantasy Watch Soccer Home Scores Schedule Transfers Leagues & Cups Tables Teams USMNT USWNT Men's World Cup Tickets Neymar \"much more at ease\" after World Cup without Brazil selection tension 19h ESPN Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest 7h ESPN Grading Premier League summer transfers: Which clubs, players have been hits? 2d Bill Connelly Man United's January transfer targets assessed: Who could help avoid relegation? 1d Tor-Kristian Karlsen Pochettino's Manchester United nightmare is only getting worse 3d Mark Ogden Every Premier League team ranked by how much they run: Does it predict the best teams? 1d Ryan O'Hanlon Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright MLS conference semifinals predictions: Who will make the playoffs' final four? 1d Jeff Carlisle and Joseph Lowery MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open 2d Lizzy Becherano and Cesar Hernandez From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford? 1d Matt Morlidge How losing to Jamaica has radically ",
+              "bodyError": ""
+            }
+          ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -81637,7 +81681,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -81702,7 +81746,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -82007,7 +82051,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-29",
       "rawTime": "16:30 UTC-4",
       "homeName": "Germany",
@@ -82719,9 +82763,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -83137,7 +83181,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-29",
       "rawTime": "19:00 UTC-6",
       "homeName": "Netherlands",
@@ -83858,9 +83902,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -84265,7 +84309,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-30",
       "rawTime": "12:00 UTC-5",
       "homeName": "Ivory Coast",
@@ -84756,10 +84800,10 @@ window.MATCHES = [
       "articleCount": 1,
       "articles": [
         {
-          "title": "Wales eyeing history again in World Cup bid",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 10:06:03 GMT"
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         }
       ],
       "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
@@ -84890,9 +84934,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -85308,7 +85352,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-30",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -85529,7 +85573,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -85760,9 +85804,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -85794,10 +85838,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，48 家公司均值：主 1.27 / 平 5.93 / 客 11。市场倾向 法国。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -86020,9 +86073,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -86438,7 +86491,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-06-30",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -87152,9 +87205,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -87573,7 +87626,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-01",
       "rawTime": "12:00 UTC-4",
       "homeName": "England",
@@ -87665,15 +87718,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 46,
-      "under25": 54,
-      "bttsYes": 41,
-      "bttsNo": 59,
-      "homeWinBy2Plus": 41,
-      "awayWinBy2Plus": 3,
-      "lowScoreDraw": 23,
-      "expectedTotalGoals": 2.55,
-      "totalGoalsLean": "大小球均衡",
+      "over25": 43,
+      "under25": 57,
+      "bttsYes": 40,
+      "bttsNo": 60,
+      "homeWinBy2Plus": 40,
+      "awayWinBy2Plus": 2,
+      "lowScoreDraw": 24,
+      "expectedTotalGoals": 2.44,
+      "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
     },
@@ -87782,10 +87835,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 43,
+        "homeScore": 45,
         "awayScore": 50,
-        "contribution": -0.42,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "contribution": -0.3,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -87793,7 +87846,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -88029,11 +88082,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 43,
+        "homeScore": 45,
         "awayScore": 50,
-        "goalLift": 0.08,
-        "confidenceDelta": 1,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "goalLift": -0.03,
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -88061,19 +88114,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
-        {
-          "title": "Toone's England comeback a show of character",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT"
-        },
         {
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -88088,7 +88135,7 @@ window.MATCHES = [
           "pubDate": "Wed, 02 Dec 2026 11:16:15 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -88104,113 +88151,102 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-derived",
-          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
-          "source": "public-news-lineup",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
-              "formation": "news-projected",
-              "source": "news-predicted-lineup",
+              "formation": "4-3-3",
+              "source": "squad-projection",
               "starters": [
                 {
-                  "name": "Hampton",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Dean Henderson",
+                  "position": "GK",
+                  "club": "Crystal Palace",
+                  "age": 29,
+                  "value": 16200000,
+                  "rating": 6.78
                 },
                 {
-                  "name": "Bronze",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Tino Livramento",
+                  "position": "DF",
+                  "club": "Newcastle United",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.7
                 },
                 {
-                  "name": "Williamson",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarell Quansah",
+                  "position": "DF",
+                  "club": "Bayer 04 Leverkusen",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.91
                 },
                 {
-                  "name": "Le Tissier",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Marc Guéhi",
+                  "position": "DF",
+                  "club": "Manchester City",
+                  "age": 25,
+                  "value": 14490000,
+                  "rating": 7.04
                 },
                 {
-                  "name": "Fisk",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Harry Maguire",
+                  "position": "DF",
+                  "club": "Manchester United",
+                  "age": 33,
+                  "value": 13392000,
+                  "rating": 6.82
                 },
                 {
-                  "name": "Walsh",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "James Garner",
+                  "position": "MF",
+                  "club": "Everton",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 7.32
                 },
                 {
-                  "name": "Stanway",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Morgan Rogers",
+                  "position": "MF",
+                  "club": "Aston Villa",
+                  "age": 23,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Blindkilde Brown",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Adam Wharton",
+                  "position": "MF",
+                  "club": "Crystal Palace",
+                  "age": 22,
+                  "value": 19530000,
+                  "rating": 6.97
                 },
                 {
-                  "name": "Russo",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Anthony Gordon",
+                  "position": "FW",
+                  "club": "Newcastle United",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Toone",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Noni Madueke",
+                  "position": "FW",
+                  "club": "Arsenal",
+                  "age": 24,
+                  "value": 19530000,
+                  "rating": 6.77
                 },
                 {
-                  "name": "Godfrey. Continue reading...",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarrod Bowen",
+                  "position": "FW",
+                  "club": "West Ham United",
+                  "age": 29,
+                  "value": 18600000,
+                  "rating": 7.01
                 }
               ]
             },
@@ -88310,26 +88346,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
-            {
-              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
-              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
-              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -88337,15 +88354,6 @@ window.MATCHES = [
           "source": "API-Football",
           "players": [],
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
               "source": "www.theguardian.com",
@@ -88361,15 +88369,6 @@ window.MATCHES = [
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
@@ -88391,15 +88390,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
+        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
-          "verified": 3,
+          "verified": 2,
           "missing": 3,
-          "inferred": 1
+          "inferred": 2
         },
         "gaps": [
           "赔率",
@@ -88438,9 +88437,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "verified",
-            "source": "public-news-lineup",
-            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
+            "status": "inferred",
+            "source": "squad-projection",
+            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
             "key": "injuries",
@@ -88809,7 +88808,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-01",
       "rawTime": "13:00 UTC-7",
       "homeName": "Belgium",
@@ -89533,9 +89532,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -89951,7 +89950,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-01",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -90663,9 +90662,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -91083,7 +91082,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-02",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -91304,7 +91303,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -91535,9 +91534,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -91569,10 +91568,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，44 家公司均值：主 1.27 / 平 5.37 / 客 13.28。市场倾向 西班牙。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -91795,9 +91803,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -92216,7 +92224,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-02",
       "rawTime": "19:00 UTC-4",
       "homeName": "Portugal",
@@ -92930,9 +92938,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -93348,7 +93356,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-02",
       "rawTime": "20:00 UTC-7",
       "homeName": "Switzerland",
@@ -93568,7 +93576,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -93799,9 +93807,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -93833,10 +93841,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，43 家公司均值：主 1.88 / 平 3.56 / 客 4.18。市场倾向 瑞士。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -94062,9 +94079,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -94480,7 +94497,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-03",
       "rawTime": "13:00 UTC-5",
       "homeName": "Australia",
@@ -95223,9 +95240,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -95630,7 +95647,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-03",
       "rawTime": "18:00 UTC-4",
       "homeName": "Argentina",
@@ -96247,9 +96264,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96665,7 +96682,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-03",
       "rawTime": "20:30 UTC-5",
       "homeName": "Colombia",
@@ -97388,9 +97405,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -97806,7 +97823,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-04",
       "rawTime": "12:00 UTC-5",
       "homeName": "Canada",
@@ -98530,9 +98547,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -98948,7 +98965,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-04",
       "rawTime": "17:00 UTC-4",
       "homeName": "Paraguay",
@@ -99663,9 +99680,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100081,7 +100098,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-05",
       "rawTime": "16:00 UTC-4",
       "homeName": "Brazil",
@@ -100174,14 +100191,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 58,
-      "under25": 42,
-      "bttsYes": 60,
-      "bttsNo": 40,
-      "homeWinBy2Plus": 31,
+      "over25": 61,
+      "under25": 39,
+      "bttsYes": 63,
+      "bttsNo": 37,
+      "homeWinBy2Plus": 33,
       "awayWinBy2Plus": 8,
-      "lowScoreDraw": 20,
-      "expectedTotalGoals": 3.08,
+      "lowScoreDraw": 19,
+      "expectedTotalGoals": 3.22,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -100291,10 +100308,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 50,
-        "awayScore": 50,
+        "homeScore": 47,
+        "awayScore": 47,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       },
       {
         "name": "赔率市场",
@@ -100302,7 +100319,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -100538,11 +100555,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 50,
-        "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "homeScore": 47,
+        "awayScore": 47,
+        "goalLift": 0.14,
+        "confidenceDelta": -3,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
       }
     },
     "marketSignals": {
@@ -100570,14 +100587,8 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 4,
       "articles": [
-        {
-          "title": "Wales eyeing history again in World Cup bid",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 10:06:03 GMT"
-        },
         {
           "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
           "source": "feeds.bbci.co.uk",
@@ -100585,13 +100596,25 @@ window.MATCHES = [
           "pubDate": "Sat, 05 Dec 2026 10:09:37 GMT"
         },
         {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        },
+        {
           "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
           "pubDate": "Sat, 05 Dec 2026 06:00:21 GMT"
+        },
+        {
+          "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+          "pubDate": "Sat, 5 Dec 2026 07:46:40 EST"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -100604,9 +100627,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "巴西",
@@ -100799,7 +100822,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+              "source": "www.espn.com",
+              "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+              "pubDate": "Sat, 5 Dec 2026 07:46:40 EST",
+              "description": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+              "bodyText": "Brazil's Neymar \"much more at ease\" after World Cup - ESPN Neymar \"much more at ease\" after World Cup without Brazil selection tension --> sources inert (media=\"not all\" + data-media) so the preload scanner never fetches dark assets; bucketed users get media restored from data-media here (and for nodes added later) --> Skip to main content Skip to navigation Menu ESPN scores NFL NBA NCAAF NHL Soccer MLB Golf More Sports Boxing NCAA Cricket F1 FIBA Gaming Horse LLWS MMA NASCAR NLL NBA G League NBA Summer League NCAAM NCAAW NWSL Olympics PLL PWHL Racing RN BB RN FB Rugby Bananas Sports Betting Tennis TGL UFL WNBA WWE WTGL Professional Wrestling Editions Where to Watch Fantasy Watch Soccer Home Scores Schedule Transfers Leagues & Cups Tables Teams USMNT USWNT Men's World Cup Tickets Neymar \"much more at ease\" after World Cup without Brazil selection tension 19h ESPN Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest 7h ESPN Grading Premier League summer transfers: Which clubs, players have been hits? 2d Bill Connelly Man United's January transfer targets assessed: Who could help avoid relegation? 1d Tor-Kristian Karlsen Pochettino's Manchester United nightmare is only getting worse 3d Mark Ogden Every Premier League team ranked by how much they run: Does it predict the best teams? 1d Ryan O'Hanlon Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright MLS conference semifinals predictions: Who will make the playoffs' final four? 1d Jeff Carlisle and Joseph Lowery MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open 2d Lizzy Becherano and Cesar Hernandez From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford? 1d Matt Morlidge How losing to Jamaica has radically ",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -100811,12 +100844,22 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": []
+          "articles": [
+            {
+              "title": "Neymar \"much more at ease\" after World Cup without Brazil selection tension",
+              "source": "www.espn.com",
+              "link": "https://www.espn.com/soccer/story/_/id/50687089/neymar-brazil-world-cup-santos",
+              "pubDate": "Sat, 5 Dec 2026 07:46:40 EST",
+              "description": "Neymar has said feels \"much more at ease\" after the World Cup with the anxiety around not being selected for Brazil no longer present.",
+              "bodyText": "Brazil's Neymar \"much more at ease\" after World Cup - ESPN Neymar \"much more at ease\" after World Cup without Brazil selection tension --> sources inert (media=\"not all\" + data-media) so the preload scanner never fetches dark assets; bucketed users get media restored from data-media here (and for nodes added later) --> Skip to main content Skip to navigation Menu ESPN scores NFL NBA NCAAF NHL Soccer MLB Golf More Sports Boxing NCAA Cricket F1 FIBA Gaming Horse LLWS MMA NASCAR NLL NBA G League NBA Summer League NCAAM NCAAW NWSL Olympics PLL PWHL Racing RN BB RN FB Rugby Bananas Sports Betting Tennis TGL UFL WNBA WWE WTGL Professional Wrestling Editions Where to Watch Fantasy Watch Soccer Home Scores Schedule Transfers Leagues & Cups Tables Teams USMNT USWNT Men's World Cup Tickets Neymar \"much more at ease\" after World Cup without Brazil selection tension 19h ESPN Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright Transfer rumors, news: Liverpool under pressure to extend Rio Ngumoha amid Bayern interest 7h ESPN Grading Premier League summer transfers: Which clubs, players have been hits? 2d Bill Connelly Man United's January transfer targets assessed: Who could help avoid relegation? 1d Tor-Kristian Karlsen Pochettino's Manchester United nightmare is only getting worse 3d Mark Ogden Every Premier League team ranked by how much they run: Does it predict the best teams? 1d Ryan O'Hanlon Why the 200th Arsenal vs. Spurs clash is only the 192nd North London derby 1d Chris Wright MLS conference semifinals predictions: Who will make the playoffs' final four? 1d Jeff Carlisle and Joseph Lowery MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open 2d Lizzy Becherano and Cesar Hernandez From Chile to South Korea, inside Wimborne Town's remarkable FA Cup run. Next stop, Old Trafford? 1d Matt Morlidge How losing to Jamaica has radically ",
+              "bodyError": ""
+            }
+          ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100862,7 +100905,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -100927,7 +100970,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -101235,7 +101278,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-05",
       "rawTime": "18:00 UTC-6",
       "homeName": "Mexico",
@@ -101328,15 +101371,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 56,
-      "under25": 44,
-      "bttsYes": 66,
-      "bttsNo": 34,
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 64,
+      "bttsNo": 36,
       "homeWinBy2Plus": 16,
       "awayWinBy2Plus": 16,
-      "lowScoreDraw": 26,
-      "expectedTotalGoals": 3.13,
-      "totalGoalsLean": "大于2.5球",
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 3.02,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
     },
@@ -101446,9 +101489,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 43,
-        "contribution": 0.42,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "awayScore": 45,
+        "contribution": 0.3,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -101456,7 +101499,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -101693,10 +101736,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 43,
-        "goalLift": 0.08,
-        "confidenceDelta": 1,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "awayScore": 45,
+        "goalLift": -0.03,
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -101724,19 +101767,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
-        {
-          "title": "Toone's England comeback a show of character",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT"
-        },
         {
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -101751,7 +101788,7 @@ window.MATCHES = [
           "pubDate": "Wed, 02 Dec 2026 11:16:15 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -101767,9 +101804,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-derived",
-          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
-          "source": "public-news-lineup",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "墨西哥",
@@ -101868,131 +101905,101 @@ window.MATCHES = [
             },
             {
               "team": "英格兰",
-              "formation": "news-projected",
-              "source": "news-predicted-lineup",
+              "formation": "4-3-3",
+              "source": "squad-projection",
               "starters": [
                 {
-                  "name": "Hampton",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Dean Henderson",
+                  "position": "GK",
+                  "club": "Crystal Palace",
+                  "age": 29,
+                  "value": 16200000,
+                  "rating": 6.78
                 },
                 {
-                  "name": "Bronze",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Tino Livramento",
+                  "position": "DF",
+                  "club": "Newcastle United",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.7
                 },
                 {
-                  "name": "Williamson",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarell Quansah",
+                  "position": "DF",
+                  "club": "Bayer 04 Leverkusen",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.91
                 },
                 {
-                  "name": "Le Tissier",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Marc Guéhi",
+                  "position": "DF",
+                  "club": "Manchester City",
+                  "age": 25,
+                  "value": 14490000,
+                  "rating": 7.04
                 },
                 {
-                  "name": "Fisk",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Harry Maguire",
+                  "position": "DF",
+                  "club": "Manchester United",
+                  "age": 33,
+                  "value": 13392000,
+                  "rating": 6.82
                 },
                 {
-                  "name": "Walsh",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "James Garner",
+                  "position": "MF",
+                  "club": "Everton",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 7.32
                 },
                 {
-                  "name": "Stanway",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Morgan Rogers",
+                  "position": "MF",
+                  "club": "Aston Villa",
+                  "age": 23,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Blindkilde Brown",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Adam Wharton",
+                  "position": "MF",
+                  "club": "Crystal Palace",
+                  "age": 22,
+                  "value": 19530000,
+                  "rating": 6.97
                 },
                 {
-                  "name": "Russo",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Anthony Gordon",
+                  "position": "FW",
+                  "club": "Newcastle United",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Toone",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Noni Madueke",
+                  "position": "FW",
+                  "club": "Arsenal",
+                  "age": 24,
+                  "value": 19530000,
+                  "rating": 6.77
                 },
                 {
-                  "name": "Godfrey. Continue reading...",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarrod Bowen",
+                  "position": "FW",
+                  "club": "West Ham United",
+                  "age": 29,
+                  "value": 18600000,
+                  "rating": 7.01
                 }
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
-            {
-              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
-              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
-              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -102000,15 +102007,6 @@ window.MATCHES = [
           "source": "API-Football",
           "players": [],
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
               "source": "www.theguardian.com",
@@ -102024,15 +102022,6 @@ window.MATCHES = [
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
@@ -102054,15 +102043,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
+        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
-          "verified": 3,
+          "verified": 2,
           "missing": 3,
-          "inferred": 1
+          "inferred": 2
         },
         "gaps": [
           "赔率",
@@ -102101,9 +102090,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "verified",
-            "source": "public-news-lineup",
-            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
+            "status": "inferred",
+            "source": "squad-projection",
+            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
             "key": "injuries",
@@ -102477,7 +102466,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-06",
       "rawTime": "14:00 UTC-5",
       "homeName": "Portugal",
@@ -103188,9 +103177,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -103607,7 +103596,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-06",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -104322,9 +104311,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -104740,7 +104729,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-07",
       "rawTime": "12:00 UTC-4",
       "homeName": "Argentina",
@@ -105455,9 +105444,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105873,7 +105862,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-07",
       "rawTime": "13:00 UTC-7",
       "homeName": "Switzerland",
@@ -106093,7 +106082,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -106361,8 +106350,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        },
         {
           "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
           "source": "www.theguardian.com",
@@ -106370,7 +106365,7 @@ window.MATCHES = [
           "pubDate": "Sat, 05 Dec 2026 06:00:21 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -106596,9 +106591,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -107014,7 +107009,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-09",
       "rawTime": "16:00 UTC-4",
       "homeName": "France",
@@ -107735,9 +107730,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -108155,7 +108150,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-10",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -108866,9 +108861,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -109288,7 +109283,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-11",
       "rawTime": "17:00 UTC-4",
       "homeName": "Norway",
@@ -109381,14 +109376,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 53,
-      "under25": 47,
-      "bttsYes": 56,
-      "bttsNo": 44,
+      "over25": 47,
+      "under25": 53,
+      "bttsYes": 57,
+      "bttsNo": 43,
       "homeWinBy2Plus": 7,
-      "awayWinBy2Plus": 31,
-      "lowScoreDraw": 22,
-      "expectedTotalGoals": 2.86,
+      "awayWinBy2Plus": 25,
+      "lowScoreDraw": 31,
+      "expectedTotalGoals": 2.78,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -109498,10 +109493,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 45,
-        "awayScore": 43,
+        "homeScore": 47,
+        "awayScore": 45,
         "contribution": 0.12,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -109509,7 +109504,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -109745,11 +109740,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 45,
-        "awayScore": 43,
-        "goalLift": 0.05,
-        "confidenceDelta": 1,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "homeScore": 47,
+        "awayScore": 45,
+        "goalLift": -0.03,
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -109777,34 +109772,28 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
-        {
-          "title": "Toone's England comeback a show of character",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT"
-        },
-        {
-          "title": "Wales eyeing history again in World Cup bid",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 10:06:03 GMT"
-        },
         {
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
           "pubDate": "Fri, 04 Dec 2026 08:00:39 GMT"
+        },
+        {
+          "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
+          "pubDate": "Wed, 02 Dec 2026 11:16:15 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -109817,9 +109806,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-derived",
-          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
-          "source": "public-news-lineup",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "挪威",
@@ -109918,131 +109907,101 @@ window.MATCHES = [
             },
             {
               "team": "英格兰",
-              "formation": "news-projected",
-              "source": "news-predicted-lineup",
+              "formation": "4-3-3",
+              "source": "squad-projection",
               "starters": [
                 {
-                  "name": "Hampton",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Dean Henderson",
+                  "position": "GK",
+                  "club": "Crystal Palace",
+                  "age": 29,
+                  "value": 16200000,
+                  "rating": 6.78
                 },
                 {
-                  "name": "Bronze",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Tino Livramento",
+                  "position": "DF",
+                  "club": "Newcastle United",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.7
                 },
                 {
-                  "name": "Williamson",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarell Quansah",
+                  "position": "DF",
+                  "club": "Bayer 04 Leverkusen",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.91
                 },
                 {
-                  "name": "Le Tissier",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Marc Guéhi",
+                  "position": "DF",
+                  "club": "Manchester City",
+                  "age": 25,
+                  "value": 14490000,
+                  "rating": 7.04
                 },
                 {
-                  "name": "Fisk",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Harry Maguire",
+                  "position": "DF",
+                  "club": "Manchester United",
+                  "age": 33,
+                  "value": 13392000,
+                  "rating": 6.82
                 },
                 {
-                  "name": "Walsh",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "James Garner",
+                  "position": "MF",
+                  "club": "Everton",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 7.32
                 },
                 {
-                  "name": "Stanway",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Morgan Rogers",
+                  "position": "MF",
+                  "club": "Aston Villa",
+                  "age": 23,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Blindkilde Brown",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Adam Wharton",
+                  "position": "MF",
+                  "club": "Crystal Palace",
+                  "age": 22,
+                  "value": 19530000,
+                  "rating": 6.97
                 },
                 {
-                  "name": "Russo",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Anthony Gordon",
+                  "position": "FW",
+                  "club": "Newcastle United",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Toone",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Noni Madueke",
+                  "position": "FW",
+                  "club": "Arsenal",
+                  "age": 24,
+                  "value": 19530000,
+                  "rating": 6.77
                 },
                 {
-                  "name": "Godfrey. Continue reading...",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarrod Bowen",
+                  "position": "FW",
+                  "club": "West Ham United",
+                  "age": 29,
+                  "value": 18600000,
+                  "rating": 7.01
                 }
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
-            {
-              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
-              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
-              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -110050,15 +110009,6 @@ window.MATCHES = [
           "source": "API-Football",
           "players": [],
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
               "source": "www.theguardian.com",
@@ -110074,15 +110024,6 @@ window.MATCHES = [
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
@@ -110104,15 +110045,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
+        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
-          "verified": 3,
+          "verified": 2,
           "missing": 3,
-          "inferred": 1
+          "inferred": 2
         },
         "gaps": [
           "赔率",
@@ -110151,9 +110092,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "verified",
-            "source": "public-news-lineup",
-            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
+            "status": "inferred",
+            "source": "squad-projection",
+            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
             "key": "injuries",
@@ -110522,7 +110463,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-11",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -110744,7 +110685,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -110975,9 +110916,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -111009,10 +110950,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，47 家公司均值：主 1.7 / 平 3.57 / 客 5.58。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -111238,9 +111188,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111658,7 +111608,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-14",
       "rawTime": "14:00 UTC-5",
       "homeName": "France",
@@ -112369,9 +112319,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -112790,7 +112740,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-15",
       "rawTime": "15:00 UTC-4",
       "homeName": "England",
@@ -112883,14 +112833,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 61,
-      "under25": 39,
-      "bttsYes": 69,
-      "bttsNo": 31,
-      "homeWinBy2Plus": 17,
+      "over25": 59,
+      "under25": 41,
+      "bttsYes": 68,
+      "bttsNo": 32,
+      "homeWinBy2Plus": 16,
       "awayWinBy2Plus": 17,
-      "lowScoreDraw": 23,
-      "expectedTotalGoals": 3.35,
+      "lowScoreDraw": 24,
+      "expectedTotalGoals": 3.24,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
@@ -113000,10 +112950,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 43,
+        "homeScore": 45,
         "awayScore": 50,
-        "contribution": -0.42,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "contribution": -0.3,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -113011,7 +112961,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -113247,11 +113197,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 43,
+        "homeScore": 45,
         "awayScore": 50,
-        "goalLift": 0.08,
-        "confidenceDelta": 1,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 公开新闻伤停线索：主队 2 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "goalLift": -0.03,
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -113279,19 +113229,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
-        {
-          "title": "Toone's England comeback a show of character",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT"
-        },
         {
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -113306,7 +113250,7 @@ window.MATCHES = [
           "pubDate": "Wed, 02 Dec 2026 11:16:15 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -113322,113 +113266,102 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-derived",
-          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
-          "source": "public-news-lineup",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
-              "formation": "news-projected",
-              "source": "news-predicted-lineup",
+              "formation": "4-3-3",
+              "source": "squad-projection",
               "starters": [
                 {
-                  "name": "Hampton",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Dean Henderson",
+                  "position": "GK",
+                  "club": "Crystal Palace",
+                  "age": 29,
+                  "value": 16200000,
+                  "rating": 6.78
                 },
                 {
-                  "name": "Bronze",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Tino Livramento",
+                  "position": "DF",
+                  "club": "Newcastle United",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.7
                 },
                 {
-                  "name": "Williamson",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarell Quansah",
+                  "position": "DF",
+                  "club": "Bayer 04 Leverkusen",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.91
                 },
                 {
-                  "name": "Le Tissier",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Marc Guéhi",
+                  "position": "DF",
+                  "club": "Manchester City",
+                  "age": 25,
+                  "value": 14490000,
+                  "rating": 7.04
                 },
                 {
-                  "name": "Fisk",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Harry Maguire",
+                  "position": "DF",
+                  "club": "Manchester United",
+                  "age": 33,
+                  "value": 13392000,
+                  "rating": 6.82
                 },
                 {
-                  "name": "Walsh",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "James Garner",
+                  "position": "MF",
+                  "club": "Everton",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 7.32
                 },
                 {
-                  "name": "Stanway",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Morgan Rogers",
+                  "position": "MF",
+                  "club": "Aston Villa",
+                  "age": 23,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Blindkilde Brown",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Adam Wharton",
+                  "position": "MF",
+                  "club": "Crystal Palace",
+                  "age": 22,
+                  "value": 19530000,
+                  "rating": 6.97
                 },
                 {
-                  "name": "Russo",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Anthony Gordon",
+                  "position": "FW",
+                  "club": "Newcastle United",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Toone",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Noni Madueke",
+                  "position": "FW",
+                  "club": "Arsenal",
+                  "age": 24,
+                  "value": 19530000,
+                  "rating": 6.77
                 },
                 {
-                  "name": "Godfrey. Continue reading...",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarrod Bowen",
+                  "position": "FW",
+                  "club": "West Ham United",
+                  "age": 29,
+                  "value": 18600000,
+                  "rating": 7.01
                 }
               ]
             },
@@ -113528,26 +113461,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
-            {
-              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
-              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
-              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -113555,15 +113469,6 @@ window.MATCHES = [
           "source": "API-Football",
           "players": [],
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
               "source": "www.theguardian.com",
@@ -113579,15 +113484,6 @@ window.MATCHES = [
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
@@ -113609,15 +113505,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
+        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
-          "verified": 3,
+          "verified": 2,
           "missing": 3,
-          "inferred": 1
+          "inferred": 2
         },
         "gaps": [
           "赔率",
@@ -113656,9 +113552,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "verified",
-            "source": "public-news-lineup",
-            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
+            "status": "inferred",
+            "source": "squad-projection",
+            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
             "key": "injuries",
@@ -114031,7 +113927,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-18",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -114123,14 +114019,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 59,
-      "under25": 41,
-      "bttsYes": 68,
-      "bttsNo": 32,
-      "homeWinBy2Plus": 17,
+      "over25": 57,
+      "under25": 43,
+      "bttsYes": 67,
+      "bttsNo": 33,
+      "homeWinBy2Plus": 16,
       "awayWinBy2Plus": 16,
-      "lowScoreDraw": 24,
-      "expectedTotalGoals": 3.27,
+      "lowScoreDraw": 25,
+      "expectedTotalGoals": 3.16,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
@@ -114241,9 +114137,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 43,
-        "contribution": 0.42,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "awayScore": 45,
+        "contribution": 0.3,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -114251,7 +114147,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -114488,10 +114384,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 43,
-        "goalLift": 0.08,
-        "confidenceDelta": 1,
-        "evidence": "公开新闻正文提供预计首发，阵容信息质量提升。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 2 条。 新闻出现轮换/休息信号，降低对应方稳定性。 战术新闻偏主动，抬高比赛节奏。"
+        "awayScore": 45,
+        "goalLift": -0.03,
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -114519,19 +114415,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
-        {
-          "title": "Toone's England comeback a show of character",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT"
-        },
         {
           "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-          "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT"
+          "pubDate": "Sat, 05 Dec 2026 16:42:59 GMT"
         },
         {
           "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -114546,7 +114436,7 @@ window.MATCHES = [
           "pubDate": "Wed, 02 Dec 2026 11:16:15 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -114559,9 +114449,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-derived",
-          "text": "已从公开新闻正文提取预计首发，并用球员大名单补全位置/俱乐部信息；非官方确认。",
-          "source": "public-news-lineup",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "法国",
@@ -114660,131 +114550,101 @@ window.MATCHES = [
             },
             {
               "team": "英格兰",
-              "formation": "news-projected",
-              "source": "news-predicted-lineup",
+              "formation": "4-3-3",
+              "source": "squad-projection",
               "starters": [
                 {
-                  "name": "Hampton",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Dean Henderson",
+                  "position": "GK",
+                  "club": "Crystal Palace",
+                  "age": 29,
+                  "value": 16200000,
+                  "rating": 6.78
                 },
                 {
-                  "name": "Bronze",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Tino Livramento",
+                  "position": "DF",
+                  "club": "Newcastle United",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.7
                 },
                 {
-                  "name": "Williamson",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarell Quansah",
+                  "position": "DF",
+                  "club": "Bayer 04 Leverkusen",
+                  "age": 23,
+                  "value": 17010000,
+                  "rating": 6.91
                 },
                 {
-                  "name": "Le Tissier",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Marc Guéhi",
+                  "position": "DF",
+                  "club": "Manchester City",
+                  "age": 25,
+                  "value": 14490000,
+                  "rating": 7.04
                 },
                 {
-                  "name": "Fisk",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Harry Maguire",
+                  "position": "DF",
+                  "club": "Manchester United",
+                  "age": 33,
+                  "value": 13392000,
+                  "rating": 6.82
                 },
                 {
-                  "name": "Walsh",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "James Garner",
+                  "position": "MF",
+                  "club": "Everton",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 7.32
                 },
                 {
-                  "name": "Stanway",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Morgan Rogers",
+                  "position": "MF",
+                  "club": "Aston Villa",
+                  "age": 23,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Blindkilde Brown",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Adam Wharton",
+                  "position": "MF",
+                  "club": "Crystal Palace",
+                  "age": 22,
+                  "value": 19530000,
+                  "rating": 6.97
                 },
                 {
-                  "name": "Russo",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Anthony Gordon",
+                  "position": "FW",
+                  "club": "Newcastle United",
+                  "age": 25,
+                  "value": 19530000,
+                  "rating": 6.92
                 },
                 {
-                  "name": "Toone",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Noni Madueke",
+                  "position": "FW",
+                  "club": "Arsenal",
+                  "age": 24,
+                  "value": 19530000,
+                  "rating": 6.77
                 },
                 {
-                  "name": "Godfrey. Continue reading...",
-                  "position": "",
-                  "club": "",
-                  "age": null,
-                  "value": 0,
-                  "rating": null,
-                  "source": "news-text"
+                  "name": "Jarrod Bowen",
+                  "position": "FW",
+                  "club": "West Ham United",
+                  "age": 29,
+                  "value": 18600000,
+                  "rating": 7.01
                 }
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
-            {
-              "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
-              "pubDate": "Sat, 05 Dec 2026 16:24:50 GMT",
-              "description": "Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Continue reading...",
-              "bodyText": "s Search input google-search Search Digital Archive Guardian Licensing Advertise with us Live events About Us Football Live scores Tables Fixtures Results Competitions Clubs Women's World Cup 2027 England v Ukraine: Women’s World Cup qualifying playoff, second leg – live Women’s World Cup playoff updates (first leg: 4-0) Bronze’s gold standard before 150th cap | Mail Sarah LIVE Updated now Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble Wembley is ready for kick-off. Photograph: Nigel French/PA View image in fullscreen Wembley is ready for kick-off. Photograph: Nigel French/PA Sarah Rendell Sat 5 Dec 2026 11.33 EST First published on Sat 5 Dec 2026 11.15 EST Share Key events 8m ago Team news 18m ago Preamble now 11.33 EST Tom Garry Listening to Lucy Bronze discuss her enthusiasm for ice baths , oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap Read more Share 8m ago 11.24 EST Team news Lucy Bronze will captain England in her 150th cap for her country at Wembley. Sarina Wiegman has made no changes from the starting XI in their 4-0 win on Tuesday. England : Hampton, Bronze, Williamson, Le Tissier, Fisk, Walsh, Stanway, Blindkilde Brown, Russo, Toone, Godfrey. Bench: Hinds, Cox, Potter, Morgan, Wubben-Moy, Mead, Clinton, Goodwin, Parkinson, Rendell, Pattinson, Beever-Jones View image in fullscreen Photograph: Bradley Collyer/PA Ukraine, meanwhile, make five changes in this must-win fixture for the team. Ukraine : Samson, Shaynyuk, Kotyk, Shmatko, Korsun, Andrukhiv, Zaborovets, Petryk, Hiryn, Kunina, Kravchuk. Bench: Bondarchuk, Radionova, Semkiv, Ostapiv, Boychuk, Molodiuk, A. Voronina, Khrystiuk, Hlushchenko, Olkhova Share 18m ago 11.15 EST Preamble Hello and welcome to England’s World Cup qualifying play-off second leg against Ukraine . The back-to-back Euros hol",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -114792,15 +114652,6 @@ window.MATCHES = [
           "source": "API-Football",
           "players": [],
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
               "source": "www.theguardian.com",
@@ -114816,15 +114667,6 @@ window.MATCHES = [
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
-            {
-              "title": "Toone's England comeback a show of character",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 08:00:37 GMT",
-              "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-              "bodyText": "t Cycling Darts Disability Sport Football Formula 1 Gaelic Games Golf Gymnastics Horse Racing Mixed Martial Arts Motorsport Netball Rugby League Rugby Union Snooker Swimming Tennis Full Sports A-Z More from Sport England Scotland Wales Northern Ireland Quizzes News Feeds Help & FAQs England Men's Scores & Fixtures Nations League Table Women's Scores & Fixtures World Cup Qualifying Tables Toone's England comeback a show of character Image source, Getty Images Image caption, Ella Toone was in the starting XI for England's 4-0 win over Ukraine on Tuesday By Emma Sanders BBC Sport women’s football news reporter Published 8 hours ago England midfielder Ella Toone's character was tested when she was left out of the squad in October for the Women's World Cup play-offs against Greece. But the 27-year-old has responded perfectly, earning a recall from manager Sarina Wiegman and proving why she remains a player the Dutchwoman can trust. With England's place in the 2027 Women's World Cup almost secure, has Toone been given the fuel she needed to seal her spot in next summer's squad? Women's World Cup praised for not pricing out fans Published 2 days ago Toone and Kelly miss out on Lionesses squad Published 29 September Toone used disappointment as 'fuel' When Toone and fellow England regular Chloe Kelly missed out on selection for the October internationals, Wiegman explained: \"The main reason is that I think the levels weren't what I expect from them on the pitch. \"There is big competition going on and that is basically what it is. We expect a bit more and we know they can bring more. That was the message.\" Toone used the snub as motivation, saying she wanted to use her disappointment as \"fuel\" and vowed to work hard to \"get even better\" for club and country. After playing 67 minutes for Manchester United in their 1-0 win over Liverpool at the start of October, she immediately began personal training while on holiday with family in Spain. That impressed Wiegman and when Lucy Bronze had to withdraw from camp with injury, Toone was the first-choice replacement . Since then, she has been part of a re-energised Manchester United and it was no surprise to see her named in the 25-player England squad in November . It was perhaps a surprise, though, when Toone was handed a sta",
-              "bodyError": ""
-            },
             {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
@@ -114846,15 +114688,15 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
-        "summary": "真实采集 3 项，模型推断 1 项，缺口 3 项。",
+        "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
-          "verified": 3,
+          "verified": 2,
           "missing": 3,
-          "inferred": 1
+          "inferred": 2
         },
         "gaps": [
           "赔率",
@@ -114893,9 +114735,9 @@ window.MATCHES = [
           {
             "key": "lineup",
             "label": "预计首发",
-            "status": "verified",
-            "source": "public-news-lineup",
-            "text": "已找到上一场首发或公开阵容线索，并在页面标注来源。"
+            "status": "inferred",
+            "source": "squad-projection",
+            "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
             "key": "injuries",
@@ -115267,7 +115109,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-05T16:34:08.371Z",
+      "fetchedAt": "2026-12-05T17:00:46.484Z",
       "rawDate": "2026-07-19",
       "rawTime": "15:00 UTC-4",
       "homeName": "Spain",
@@ -115979,9 +115821,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-05T16:34:08.371Z",
+      "updatedAt": "2026-12-05T17:00:46.484Z",
       "dataQuality": {
-        "updatedAt": "2026-12-05T16:34:08.371Z",
+        "updatedAt": "2026-12-05T17:00:46.484Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -116102,16 +115944,16 @@ window.MATCHES = [
 ];
 
 window.ANALYSIS_BACKTEST = {
-  "updatedAt": "2026-12-05T16:34:08.371Z",
+  "updatedAt": "2026-12-05T17:00:46.484Z",
   "completedCount": 104,
   "outcomeHitRate": 56,
   "highConfidenceCount": 1,
   "highConfidenceHitRate": 0,
-  "topScoreCoverage": 41,
+  "topScoreCoverage": 42,
   "scoreBandCoverage": 66,
   "scoreScenarioCoverage": 84,
-  "averageBrier": 0.523,
-  "averageLogLoss": 0.8743,
+  "averageBrier": 0.5231,
+  "averageLogLoss": 0.8745,
   "drawRecall": 21,
   "lockedPredictionCount": 72,
   "versionBreakdown": [
@@ -122790,11 +122632,11 @@ window.ANALYSIS_BACKTEST = {
       "note": "未赛前锁定，按当前模型回放，只用于调参参考",
       "sampleCount": 32,
       "outcomeHitRate": 38,
-      "topScoreCoverage": 50,
+      "topScoreCoverage": 53,
       "scoreBandCoverage": 69,
       "scoreScenarioCoverage": 78,
-      "averageBrier": 0.5566,
-      "averageLogLoss": 0.9074,
+      "averageBrier": 0.5572,
+      "averageLogLoss": 0.9082,
       "lockedCount": 0,
       "rows": [
         {
@@ -122900,23 +122742,23 @@ window.ANALYSIS_BACKTEST = {
           "outcomeHit": true,
           "actualScore": "3-0",
           "actualScoreBand": "主队大胜",
-          "topScoreHit": false,
+          "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 76,
-          "brier": 0.1862,
-          "logLoss": 0.4155,
+          "confidence": 73,
+          "brier": 0.1634,
+          "logLoss": 0.3857,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            66,
-            25,
+            68,
+            23,
             9
           ],
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 35,
+              "chance": 34,
               "examples": [
                 "2-0",
                 "1-0",
@@ -122925,7 +122767,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队大胜",
-              "chance": 22,
+              "chance": 24,
               "examples": [
                 "3-0",
                 "4-0",
@@ -122934,7 +122776,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 21,
+              "chance": 19,
               "examples": [
                 "1-1",
                 "0-0"
@@ -122944,7 +122786,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 65,
+              "chance": 62,
               "examples": [
                 "2-0",
                 "1-0",
@@ -122953,7 +122795,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 66,
+              "chance": 68,
               "examples": [
                 "2-0",
                 "1-0",
@@ -122962,7 +122804,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队优势胜",
-              "chance": 45,
+              "chance": 48,
               "examples": [
                 "2-0",
                 "3-0",
@@ -123689,20 +123531,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": false,
           "scoreBandHit": false,
           "scoreScenarioHit": false,
-          "confidence": 66,
-          "brier": 0.6218,
-          "logLoss": 0.9943,
+          "confidence": 64,
+          "brier": 0.6432,
+          "logLoss": 1.0217,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            37,
-            43,
+            36,
+            44,
             20
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 35,
+              "chance": 37,
               "examples": [
                 "1-1",
                 "0-0"
@@ -123710,7 +123552,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队小胜",
-              "chance": 22,
+              "chance": 23,
               "examples": [
                 "1-0",
                 "2-0",
@@ -123719,7 +123561,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 14,
+              "chance": 15,
               "examples": [
                 "0-1",
                 "1-2",
@@ -123730,7 +123572,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 62,
+              "chance": 64,
               "examples": [
                 "1-1",
                 "0-0",
@@ -123739,7 +123581,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队不败低比分",
-              "chance": 51,
+              "chance": 53,
               "examples": [
                 "1-1",
                 "0-0",
@@ -123748,7 +123590,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 35,
+              "chance": 37,
               "examples": [
                 "1-1",
                 "0-0"
@@ -125090,20 +124932,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 64,
-          "brier": 0.5766,
-          "logLoss": 0.9676,
+          "confidence": 59,
+          "brier": 0.5954,
+          "logLoss": 0.9943,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            31,
-            38,
+            32,
+            37,
             31
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 26,
+              "chance": 25,
               "examples": [
                 "1-1",
                 "0-0"
@@ -125111,16 +124953,16 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 17,
+              "chance": 16,
               "examples": [
                 "1-2",
-                "0-1",
-                "0-2"
+                "0-2",
+                "0-1"
               ]
             },
             {
               "label": "主队小胜",
-              "chance": 16,
+              "chance": 15,
               "examples": [
                 "2-1",
                 "2-0",
@@ -125131,7 +124973,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "客队不败低比分",
-              "chance": 46,
+              "chance": 43,
               "examples": [
                 "1-1",
                 "0-0",
@@ -125140,7 +124982,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队不败低比分",
-              "chance": 45,
+              "chance": 43,
               "examples": [
                 "1-1",
                 "0-0",
@@ -125149,7 +124991,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "开放对攻",
-              "chance": 33,
+              "chance": 36,
               "examples": [
                 "2-2",
                 "3-1",
@@ -125642,15 +125484,15 @@ window.ANALYSIS_BACKTEST = {
   "confidenceBuckets": [
     {
       "label": "低信心",
-      "count": 17,
-      "hitRate": 41,
-      "averageBrier": 0.631
+      "count": 18,
+      "hitRate": 39,
+      "averageBrier": 0.6327
     },
     {
       "label": "中信心",
-      "count": 86,
-      "hitRate": 59,
-      "averageBrier": 0.494
+      "count": 85,
+      "hitRate": 60,
+      "averageBrier": 0.4922
     },
     {
       "label": "高信心",
