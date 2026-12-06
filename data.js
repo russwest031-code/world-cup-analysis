@@ -1,8 +1,8 @@
 window.ANALYSIS_META = {
-  "updatedAt": "2026-12-06T16:34:46.896Z",
+  "updatedAt": "2026-12-06T16:57:44.621Z",
   "runDate": "2026-12-06",
   "source": "openfootball-worldcup-json",
-  "externalFetchedAt": "2026-12-06T16:34:46.896Z",
+  "externalFetchedAt": "2026-12-06T16:57:44.621Z",
   "externalMatchCount": 104,
   "model": "six-factor-dixon-coles-v6",
   "modelVersion": "v3",
@@ -21,8 +21,8 @@ window.ANALYSIS_META = {
   "oddsSportKey": "soccer_fifa_world_cup",
   "oddsEventCount": 0,
   "expertProvider": "public-rss+gdelt-doc+google-news-rss",
-  "expertArticleCount": 17,
-  "expertArticleBodyCount": 1,
+  "expertArticleCount": 16,
+  "expertArticleBodyCount": 0,
   "weatherProvider": "Open-Meteo",
   "weatherForecastCount": 0,
   "liveTeamNewsProvider": "API-Football",
@@ -360,7 +360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-11",
       "rawTime": "13:00 UTC-6",
       "homeName": "Mexico",
@@ -1060,9 +1060,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -1459,7 +1459,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-11",
       "rawTime": "20:00 UTC-6",
       "homeName": "South Korea",
@@ -2051,9 +2051,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -2461,7 +2461,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-12",
       "rawTime": "15:00 UTC-4",
       "homeName": "Canada",
@@ -3151,9 +3151,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -3561,7 +3561,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-12",
       "rawTime": "18:00 UTC-7",
       "homeName": "USA",
@@ -4257,9 +4257,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -4667,7 +4667,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-13",
       "rawTime": "12:00 UTC-7",
       "homeName": "Qatar",
@@ -5354,9 +5354,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -5764,7 +5764,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-13",
       "rawTime": "18:00 UTC-4",
       "homeName": "Brazil",
@@ -6467,9 +6467,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6877,7 +6877,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-4",
       "homeName": "Haiti",
@@ -7573,9 +7573,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -7972,7 +7972,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-7",
       "homeName": "Australia",
@@ -8598,9 +8598,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -8997,7 +8997,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-14",
       "rawTime": "12:00 UTC-5",
       "homeName": "Germany",
@@ -9593,9 +9593,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -10003,7 +10003,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-14",
       "rawTime": "15:00 UTC-5",
       "homeName": "Netherlands",
@@ -10691,9 +10691,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11090,7 +11090,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-14",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ivory Coast",
@@ -11685,9 +11685,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -12096,7 +12096,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-14",
       "rawTime": "20:00 UTC-6",
       "homeName": "Sweden",
@@ -12783,9 +12783,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13183,7 +13183,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -13788,9 +13788,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -14198,7 +14198,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -14889,9 +14889,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -15299,7 +15299,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-4",
       "homeName": "Saudi Arabia",
@@ -15986,9 +15986,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -16396,7 +16396,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-7",
       "homeName": "Iran",
@@ -17084,9 +17084,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -17494,7 +17494,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-16",
       "rawTime": "15:00 UTC-4",
       "homeName": "France",
@@ -18182,9 +18182,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -18592,7 +18592,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-16",
       "rawTime": "18:00 UTC-4",
       "homeName": "Iraq",
@@ -19289,9 +19289,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -19699,7 +19699,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-16",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -20390,9 +20390,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20800,7 +20800,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-16",
       "rawTime": "21:00 UTC-7",
       "homeName": "Austria",
@@ -21488,9 +21488,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -21900,7 +21900,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-17",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -22591,9 +22591,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -23001,7 +23001,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-17",
       "rawTime": "15:00 UTC-5",
       "homeName": "England",
@@ -23014,7 +23014,7 @@ window.MATCHES = [
       43,
       18
     ],
-    "confidence": 61,
+    "confidence": 62,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 4-2。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -23205,7 +23205,7 @@ window.MATCHES = [
         "homeScore": 47,
         "awayScore": 50,
         "contribution": -0.18,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -23213,7 +23213,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -23452,8 +23452,8 @@ window.MATCHES = [
         "homeScore": 47,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -23466,14 +23466,8 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
-        {
-          "title": "Wiegman building England 2.0 as World Cup beckons",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT"
-        },
         {
           "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
           "source": "www.theguardian.com",
@@ -23487,7 +23481,7 @@ window.MATCHES = [
           "pubDate": "Fri, 04 Dec 2026 08:00:39 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -23500,9 +23494,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
@@ -23695,17 +23689,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -23719,15 +23703,6 @@ window.MATCHES = [
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
             {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            },
-            {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
               "link": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
@@ -23739,9 +23714,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -23787,7 +23762,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -24149,7 +24124,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-17",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ghana",
@@ -24839,9 +24814,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -25250,7 +25225,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-17",
       "rawTime": "20:00 UTC-6",
       "homeName": "Uzbekistan",
@@ -25949,9 +25924,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -26359,7 +26334,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-4",
       "homeName": "Czech Republic",
@@ -27049,9 +27024,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27459,7 +27434,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -28147,9 +28122,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -28557,7 +28532,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-18",
       "rawTime": "15:00 UTC-7",
       "homeName": "Canada",
@@ -29247,9 +29222,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -29646,7 +29621,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-18",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -30248,9 +30223,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -30659,7 +30634,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-19",
       "rawTime": "12:00 UTC-7",
       "homeName": "USA",
@@ -31387,9 +31362,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -31798,7 +31773,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-19",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -32495,9 +32470,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32905,7 +32880,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:30 UTC-4",
       "homeName": "Brazil",
@@ -33611,9 +33586,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -34010,7 +33985,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:00 UTC-7",
       "homeName": "Turkey",
@@ -34602,9 +34577,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -35012,7 +34987,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-20",
       "rawTime": "12:00 UTC-5",
       "homeName": "Netherlands",
@@ -35725,9 +35700,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -36132,7 +36107,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-20",
       "rawTime": "16:00 UTC-4",
       "homeName": "Germany",
@@ -36750,9 +36725,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -37157,7 +37132,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-20",
       "rawTime": "19:00 UTC-5",
       "homeName": "Ecuador",
@@ -37774,9 +37749,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -38192,7 +38167,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-20",
       "rawTime": "22:00 UTC-6",
       "homeName": "Tunisia",
@@ -38901,9 +38876,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -39319,7 +39294,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -40042,9 +40017,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -40460,7 +40435,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -41171,9 +41146,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -41578,7 +41553,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-4",
       "homeName": "Uruguay",
@@ -42194,9 +42169,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -42612,7 +42587,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-7",
       "homeName": "New Zealand",
@@ -43326,9 +43301,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -43744,7 +43719,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-22",
       "rawTime": "12:00 UTC-5",
       "homeName": "Argentina",
@@ -44456,9 +44431,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -44875,7 +44850,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-22",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -45590,9 +45565,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -46008,7 +45983,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-4",
       "homeName": "Norway",
@@ -46728,9 +46703,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -47147,7 +47122,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-7",
       "homeName": "Jordan",
@@ -47858,9 +47833,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -48278,7 +48253,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-23",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -48992,9 +48967,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -49410,7 +49385,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-23",
       "rawTime": "16:00 UTC-4",
       "homeName": "England",
@@ -49623,7 +49598,7 @@ window.MATCHES = [
         "homeScore": 47,
         "awayScore": 50,
         "contribution": -0.18,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -49631,7 +49606,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -49870,8 +49845,8 @@ window.MATCHES = [
         "homeScore": 47,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -49899,14 +49874,8 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
-        {
-          "title": "Wiegman building England 2.0 as World Cup beckons",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT"
-        },
         {
           "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
           "source": "www.theguardian.com",
@@ -49920,7 +49889,7 @@ window.MATCHES = [
           "pubDate": "Fri, 04 Dec 2026 08:00:39 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -49933,9 +49902,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
@@ -50128,17 +50097,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -50152,15 +50111,6 @@ window.MATCHES = [
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
             {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            },
-            {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
               "link": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
@@ -50172,9 +50122,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -50220,7 +50170,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -50590,7 +50540,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-23",
       "rawTime": "19:00 UTC-4",
       "homeName": "Panama",
@@ -51303,9 +51253,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -51721,7 +51671,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-23",
       "rawTime": "20:00 UTC-6",
       "homeName": "Colombia",
@@ -52441,9 +52391,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -52859,7 +52809,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -53573,9 +53523,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -53991,7 +53941,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Bosnia & Herzegovina",
@@ -54704,9 +54654,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55123,7 +55073,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -55855,9 +55805,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -56273,7 +56223,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Morocco",
@@ -56987,9 +56937,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -57405,7 +57355,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "Czech Republic",
@@ -58128,9 +58078,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -58535,7 +58485,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "South Africa",
@@ -59151,9 +59101,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59547,7 +59497,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Curaçao",
@@ -60066,9 +60016,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 1 项，缺口 4 项。",
         "counts": {
@@ -60485,7 +60435,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Ecuador",
@@ -61197,9 +61147,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -61615,7 +61565,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Japan",
@@ -62326,9 +62276,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -62744,7 +62694,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Tunisia",
@@ -63458,9 +63408,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -63865,7 +63815,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Turkey",
@@ -64490,9 +64440,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -64908,7 +64858,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Paraguay",
@@ -65650,9 +65600,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -66068,7 +66018,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Norway",
@@ -66789,9 +66739,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -67207,7 +67157,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Senegal",
@@ -67921,9 +67871,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68328,7 +68278,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-26",
       "rawTime": "19:00 UTC-5",
       "homeName": "Cape Verde",
@@ -68946,9 +68896,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -69364,7 +69314,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-26",
       "rawTime": "18:00 UTC-6",
       "homeName": "Uruguay",
@@ -70083,9 +70033,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -70501,7 +70451,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "Egypt",
@@ -71215,9 +71165,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -71633,7 +71583,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "New Zealand",
@@ -72347,9 +72297,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -72765,7 +72715,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Panama",
@@ -72978,7 +72928,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 47,
         "contribution": 0.18,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -72986,7 +72936,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -73225,8 +73175,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 47,
         "goalLift": 0,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -73254,14 +73204,8 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
-        {
-          "title": "Wiegman building England 2.0 as World Cup beckons",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT"
-        },
         {
           "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
           "source": "www.theguardian.com",
@@ -73275,7 +73219,7 @@ window.MATCHES = [
           "pubDate": "Fri, 04 Dec 2026 08:00:39 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -73288,9 +73232,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "巴拿马",
@@ -73483,17 +73427,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -73507,15 +73441,6 @@ window.MATCHES = [
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
             {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            },
-            {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
               "link": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
@@ -73527,9 +73452,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -73575,7 +73500,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -73945,7 +73870,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Croatia",
@@ -74659,9 +74584,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -75079,7 +75004,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "Colombia",
@@ -75799,9 +75724,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -76217,7 +76142,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "DR Congo",
@@ -76930,9 +76855,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -77348,7 +77273,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Algeria",
@@ -78062,9 +77987,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -78480,7 +78405,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Jordan",
@@ -79192,9 +79117,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79610,7 +79535,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-28",
       "rawTime": "12:00 UTC-7",
       "homeName": "South Africa",
@@ -80321,9 +80246,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -80739,7 +80664,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-29",
       "rawTime": "12:00 UTC-5",
       "homeName": "Brazil",
@@ -81469,9 +81394,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -81887,7 +81812,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-29",
       "rawTime": "16:30 UTC-4",
       "homeName": "Germany",
@@ -82599,9 +82524,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -83017,7 +82942,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-29",
       "rawTime": "19:00 UTC-6",
       "homeName": "Netherlands",
@@ -83729,9 +83654,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -84136,7 +84061,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-30",
       "rawTime": "12:00 UTC-5",
       "homeName": "Ivory Coast",
@@ -84761,9 +84686,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -85179,7 +85104,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-30",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -85891,9 +85816,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -86309,7 +86234,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-06-30",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -87032,9 +86957,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -87450,7 +87375,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-01",
       "rawTime": "12:00 UTC-4",
       "homeName": "England",
@@ -87662,7 +87587,7 @@ window.MATCHES = [
         "homeScore": 47,
         "awayScore": 50,
         "contribution": -0.18,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -87670,7 +87595,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -87909,8 +87834,8 @@ window.MATCHES = [
         "homeScore": 47,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -87938,14 +87863,8 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
-        {
-          "title": "Wiegman building England 2.0 as World Cup beckons",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT"
-        },
         {
           "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
           "source": "www.theguardian.com",
@@ -87959,7 +87878,7 @@ window.MATCHES = [
           "pubDate": "Fri, 04 Dec 2026 08:00:39 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -87975,9 +87894,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
@@ -88170,17 +88089,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -88194,15 +88103,6 @@ window.MATCHES = [
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
             {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            },
-            {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
               "link": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
@@ -88214,9 +88114,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -88262,7 +88162,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -88632,7 +88532,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-01",
       "rawTime": "13:00 UTC-7",
       "homeName": "Belgium",
@@ -89347,9 +89247,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -89765,7 +89665,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-01",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -90486,9 +90386,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -90904,7 +90804,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-02",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -91625,9 +91525,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -92046,7 +91946,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-02",
       "rawTime": "19:00 UTC-4",
       "homeName": "Portugal",
@@ -92760,9 +92660,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -93178,7 +93078,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-02",
       "rawTime": "20:00 UTC-7",
       "homeName": "Switzerland",
@@ -93892,9 +93792,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -94310,7 +94210,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-03",
       "rawTime": "13:00 UTC-5",
       "homeName": "Australia",
@@ -95053,9 +94953,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -95460,7 +95360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-03",
       "rawTime": "18:00 UTC-4",
       "homeName": "Argentina",
@@ -96077,9 +95977,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96495,7 +96395,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-03",
       "rawTime": "20:30 UTC-5",
       "homeName": "Colombia",
@@ -97218,9 +97118,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -97636,7 +97536,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-04",
       "rawTime": "12:00 UTC-5",
       "homeName": "Canada",
@@ -98351,9 +98251,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -98769,7 +98669,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-04",
       "rawTime": "17:00 UTC-4",
       "homeName": "Paraguay",
@@ -99484,9 +99384,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -99902,7 +99802,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-05",
       "rawTime": "16:00 UTC-4",
       "homeName": "Brazil",
@@ -100635,9 +100535,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -101053,7 +100953,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-05",
       "rawTime": "18:00 UTC-6",
       "homeName": "Mexico",
@@ -101274,7 +101174,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -101542,14 +101442,8 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
-        {
-          "title": "Wiegman building England 2.0 as World Cup beckons",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT"
-        },
         {
           "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
           "source": "www.theguardian.com",
@@ -101563,7 +101457,7 @@ window.MATCHES = [
           "pubDate": "Fri, 04 Dec 2026 08:00:39 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -101776,15 +101670,6 @@ window.MATCHES = [
           ],
           "articles": [
             {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            },
-            {
               "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
               "source": "www.theguardian.com",
               "link": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
@@ -101807,15 +101692,6 @@ window.MATCHES = [
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
             {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            },
-            {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
               "link": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
@@ -101827,9 +101703,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -102248,7 +102124,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-06",
       "rawTime": "14:00 UTC-5",
       "homeName": "Portugal",
@@ -102968,9 +102844,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -103387,7 +103263,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-06",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -104111,9 +103987,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -104529,7 +104405,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-07",
       "rawTime": "12:00 UTC-4",
       "homeName": "Argentina",
@@ -105244,9 +105120,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105662,7 +105538,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-07",
       "rawTime": "13:00 UTC-7",
       "homeName": "Switzerland",
@@ -106385,9 +106261,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -106803,7 +106679,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-09",
       "rawTime": "16:00 UTC-4",
       "homeName": "France",
@@ -107515,9 +107391,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -107933,7 +107809,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-10",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -108653,9 +108529,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -109072,7 +108948,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-11",
       "rawTime": "17:00 UTC-4",
       "homeName": "Norway",
@@ -109285,7 +109161,7 @@ window.MATCHES = [
         "homeScore": 47,
         "awayScore": 47,
         "contribution": 0,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -109293,7 +109169,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -109532,8 +109408,8 @@ window.MATCHES = [
         "homeScore": 47,
         "awayScore": 47,
         "goalLift": 0,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -109561,19 +109437,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
         {
           "title": "Wales feel the pain at someone else's party",
           "source": "feeds.bbci.co.uk",
           "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
           "pubDate": "Sun, 06 Dec 2026 08:22:02 GMT"
-        },
-        {
-          "title": "Wiegman building England 2.0 as World Cup beckons",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT"
         },
         {
           "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
@@ -109588,7 +109458,7 @@ window.MATCHES = [
           "pubDate": "Fri, 04 Dec 2026 08:00:39 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -109601,9 +109471,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "挪威",
@@ -109796,17 +109666,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -109820,15 +109680,6 @@ window.MATCHES = [
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
             {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            },
-            {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
               "link": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
@@ -109840,9 +109691,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -109888,7 +109739,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -110258,7 +110109,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-11",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -110974,9 +110825,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111392,7 +111243,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-14",
       "rawTime": "14:00 UTC-5",
       "homeName": "France",
@@ -112112,9 +111963,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -112530,7 +112381,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-15",
       "rawTime": "15:00 UTC-4",
       "homeName": "England",
@@ -112743,7 +112594,7 @@ window.MATCHES = [
         "homeScore": 47,
         "awayScore": 50,
         "contribution": -0.18,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -112751,7 +112602,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -112990,8 +112841,8 @@ window.MATCHES = [
         "homeScore": 47,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -113019,14 +112870,8 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
-        {
-          "title": "Wiegman building England 2.0 as World Cup beckons",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT"
-        },
         {
           "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
           "source": "www.theguardian.com",
@@ -113040,7 +112885,7 @@ window.MATCHES = [
           "pubDate": "Fri, 04 Dec 2026 08:00:39 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -113056,9 +112901,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
@@ -113251,17 +113096,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -113275,15 +113110,6 @@ window.MATCHES = [
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
             {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            },
-            {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
               "link": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
@@ -113295,9 +113121,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -113343,7 +113169,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -113714,7 +113540,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-18",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -113926,7 +113752,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 47,
         "contribution": 0.18,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       },
       {
         "name": "赔率市场",
@@ -113934,7 +113760,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -114173,8 +113999,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 47,
         "goalLift": 0,
-        "confidenceDelta": -3,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
+        "confidenceDelta": -2,
+        "evidence": "预计首发身价差折算 0 分。 新闻出现轮换/休息信号，降低对应方稳定性。"
       }
     },
     "marketSignals": {
@@ -114202,14 +114028,8 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
-        {
-          "title": "Wiegman building England 2.0 as World Cup beckons",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT"
-        },
         {
           "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
           "source": "www.theguardian.com",
@@ -114223,7 +114043,7 @@ window.MATCHES = [
           "pubDate": "Fri, 04 Dec 2026 08:00:39 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -114236,9 +114056,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "法国",
@@ -114431,17 +114251,7 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
@@ -114455,15 +114265,6 @@ window.MATCHES = [
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
             {
-              "title": "Wiegman building England 2.0 as World Cup beckons",
-              "source": "feeds.bbci.co.uk",
-              "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-              "pubDate": "Sat, 05 Dec 2026 19:31:15 GMT",
-              "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-              "bodyText": " to test themselves against rivals in October and December. But Wiegman has used the matches against Greece and Ukraine to bed in newer players like Potter, Godfrey, forward Izzy Goodwin and defender Maya le Tissier. Defender Jess Carter has been involved in all major tournaments under the Dutchwoman, and said they have been trying to \"figure out their identity\" during the transition. Every member of the team that started the Euro 2025 final had featured in Euro 2022 - but this time around, the starting XI feels less predictable. The ever-present Lucy Bronze now has competition from Le Tissier and Esme Morgan in the right-back or centre-back positions. Godfrey is an alternative to Beth Mead, while Potter or Laura Blindkilde Brown could steal spots in midfield, and the left-back position is still anyone's for the taking. \"There's so much talent coming through. It's a new team but it's really exciting and is something that maybe people haven't seen before,\" said Manchester City's Blindkilde Brown, 23. \"Football has developed over the last few years. The players that we're seeing come through now are more technical players. \"England want to play nice football so the transition will be quite fluid but with a lot of new players, it is trying to find the identity. That's becoming established.\" Figure caption, I''ll do everything I can to be in World Cup team - Williamson The defining review that forced change The real switch-up began after England's 4-0 defeat in Spain in June - the decider in their league phase showdown with the world champions. Wiegman said a \"review\" took place afterwards and prompted a tactical shift that opened doors to new players, formations and intentions. Spain remain the hot favourites to win the Brazil tournament, but so much of England's evolution has been with them in mind. If they find a way to beat Spain again - as they did in the home tie of the qualifiers back in April - the Lionesses could lift the trophy for a first time. \"We don't have that much time, so we always think how many sessions do we have, what can we train, what can't we train?\" said Wiegman in October. \"We want to keep improving, we also want to see what would fit best for the players we have now - what type of starting formation do we need, for example. \"It was after",
-              "bodyError": ""
-            },
-            {
               "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
               "source": "www.theguardian.com",
               "link": "https://www.theguardian.com/football/2026/dec/04/angel-diaz-alexis-sanchez-wimborne-bradford-fa-cup",
@@ -114475,9 +114276,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -114523,7 +114324,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -114894,7 +114695,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-06T16:34:46.896Z",
+      "fetchedAt": "2026-12-06T16:57:44.621Z",
       "rawDate": "2026-07-19",
       "rawTime": "15:00 UTC-4",
       "homeName": "Spain",
@@ -115615,9 +115416,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-06T16:34:46.896Z",
+      "updatedAt": "2026-12-06T16:57:44.621Z",
       "dataQuality": {
-        "updatedAt": "2026-12-06T16:34:46.896Z",
+        "updatedAt": "2026-12-06T16:57:44.621Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -115738,7 +115539,7 @@ window.MATCHES = [
 ];
 
 window.ANALYSIS_BACKTEST = {
-  "updatedAt": "2026-12-06T16:34:46.896Z",
+  "updatedAt": "2026-12-06T16:57:44.621Z",
   "completedCount": 104,
   "outcomeHitRate": 56,
   "highConfidenceCount": 1,
@@ -123327,7 +123128,7 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": false,
           "scoreBandHit": false,
           "scoreScenarioHit": true,
-          "confidence": 61,
+          "confidence": 62,
           "brier": 0.5894,
           "logLoss": 0.9416,
           "marketOutcome": "",
