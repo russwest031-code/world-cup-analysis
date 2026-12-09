@@ -1,8 +1,8 @@
 window.ANALYSIS_META = {
-  "updatedAt": "2026-12-09T22:44:21.345Z",
+  "updatedAt": "2026-12-09T23:19:21.208Z",
   "runDate": "2026-12-09",
   "source": "openfootball-worldcup-json",
-  "externalFetchedAt": "2026-12-09T22:44:21.345Z",
+  "externalFetchedAt": "2026-12-09T23:19:21.208Z",
   "externalMatchCount": 104,
   "model": "six-factor-dixon-coles-v6",
   "modelVersion": "v3",
@@ -21,7 +21,7 @@ window.ANALYSIS_META = {
   "oddsSportKey": "soccer_fifa_world_cup",
   "oddsEventCount": 0,
   "expertProvider": "public-rss+gdelt-doc+google-news-rss",
-  "expertArticleCount": 20,
+  "expertArticleCount": 19,
   "expertArticleBodyCount": 0,
   "weatherProvider": "Open-Meteo",
   "weatherForecastCount": 0,
@@ -360,7 +360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-11",
       "rawTime": "13:00 UTC-6",
       "homeName": "Mexico",
@@ -1060,9 +1060,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -1459,7 +1459,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-11",
       "rawTime": "20:00 UTC-6",
       "homeName": "South Korea",
@@ -2060,9 +2060,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -2470,7 +2470,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-12",
       "rawTime": "15:00 UTC-4",
       "homeName": "Canada",
@@ -3160,9 +3160,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -3570,7 +3570,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-12",
       "rawTime": "18:00 UTC-7",
       "homeName": "USA",
@@ -4267,9 +4267,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -4677,7 +4677,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-13",
       "rawTime": "12:00 UTC-7",
       "homeName": "Qatar",
@@ -5365,9 +5365,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -5775,7 +5775,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-13",
       "rawTime": "18:00 UTC-4",
       "homeName": "Brazil",
@@ -6478,9 +6478,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6888,7 +6888,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-4",
       "homeName": "Haiti",
@@ -7575,9 +7575,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -7974,7 +7974,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-7",
       "homeName": "Australia",
@@ -8600,9 +8600,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -8999,7 +8999,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-14",
       "rawTime": "12:00 UTC-5",
       "homeName": "Germany",
@@ -9604,9 +9604,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -10014,7 +10014,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-14",
       "rawTime": "15:00 UTC-5",
       "homeName": "Netherlands",
@@ -10711,9 +10711,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11110,7 +11110,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-14",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ivory Coast",
@@ -11706,9 +11706,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -12117,7 +12117,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-14",
       "rawTime": "20:00 UTC-6",
       "homeName": "Sweden",
@@ -12804,9 +12804,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13204,7 +13204,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -13815,9 +13815,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -14225,7 +14225,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -14916,9 +14916,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -15326,7 +15326,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-4",
       "homeName": "Saudi Arabia",
@@ -16013,9 +16013,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -16423,7 +16423,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-7",
       "homeName": "Iran",
@@ -17111,9 +17111,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -17521,7 +17521,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-16",
       "rawTime": "15:00 UTC-4",
       "homeName": "France",
@@ -18209,9 +18209,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -18619,7 +18619,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-16",
       "rawTime": "18:00 UTC-4",
       "homeName": "Iraq",
@@ -19307,9 +19307,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -19717,7 +19717,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-16",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -20408,9 +20408,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20818,7 +20818,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-16",
       "rawTime": "21:00 UTC-7",
       "homeName": "Austria",
@@ -21506,9 +21506,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -21918,7 +21918,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-17",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -22609,9 +22609,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -23022,7 +23022,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-17",
       "rawTime": "15:00 UTC-5",
       "homeName": "England",
@@ -23031,11 +23031,11 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      36,
-      43,
+      37,
+      42,
       21
     ],
-    "confidence": 65,
+    "confidence": 64,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 4-2。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -23059,7 +23059,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 37,
+        "chance": 35,
         "examples": [
           "1-1",
           "0-0"
@@ -23087,7 +23087,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 64,
+        "chance": 63,
         "examples": [
           "1-1",
           "0-0",
@@ -23096,7 +23096,7 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 54,
+        "chance": 52,
         "examples": [
           "1-1",
           "0-0",
@@ -23105,7 +23105,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 37,
+        "chance": 35,
         "examples": [
           "1-1",
           "0-0"
@@ -23113,14 +23113,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 36,
-      "under25": 64,
-      "bttsYes": 50,
-      "bttsNo": 50,
-      "homeWinBy2Plus": 18,
+      "over25": 38,
+      "under25": 62,
+      "bttsYes": 51,
+      "bttsNo": 49,
+      "homeWinBy2Plus": 19,
       "awayWinBy2Plus": 8,
-      "lowScoreDraw": 37,
-      "expectedTotalGoals": 2.31,
+      "lowScoreDraw": 35,
+      "expectedTotalGoals": 2.37,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -23128,14 +23128,14 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        36,
-        43,
+        37,
+        42,
         21
       ],
       "market": null,
       "blended": [
-        36,
-        43,
+        37,
+        42,
         21
       ],
       "blendWeight": 0,
@@ -23222,10 +23222,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 48,
-        "awayScore": 48,
+        "homeScore": 50,
+        "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 1 条。"
+        "evidence": "预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -23233,7 +23233,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -23469,11 +23469,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 48,
-        "awayScore": 48,
-        "goalLift": -0.06,
-        "confidenceDelta": -1,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 1 条。"
+        "homeScore": 50,
+        "awayScore": 50,
+        "goalLift": 0,
+        "confidenceDelta": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -23486,19 +23486,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
         {
           "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
           "source": "feeds.bbci.co.uk",
           "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
-        },
-        {
-          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
         },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
@@ -23513,7 +23507,7 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -23526,9 +23520,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
@@ -23721,34 +23715,14 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "tactical": {
           "status": "projection-derived",
@@ -23766,9 +23740,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -23814,7 +23788,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -23841,8 +23815,8 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.41,
-      "away": 0.91
+      "home": 1.45,
+      "away": 0.93
     },
     "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
@@ -24176,7 +24150,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-17",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ghana",
@@ -24866,9 +24840,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -25277,7 +25251,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-17",
       "rawTime": "20:00 UTC-6",
       "homeName": "Uzbekistan",
@@ -25996,9 +25970,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -26406,7 +26380,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-4",
       "homeName": "Czech Republic",
@@ -27096,9 +27070,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27506,7 +27480,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -28194,9 +28168,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -28604,7 +28578,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-18",
       "rawTime": "15:00 UTC-7",
       "homeName": "Canada",
@@ -29294,9 +29268,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -29693,7 +29667,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-18",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -30301,9 +30275,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -30712,7 +30686,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-19",
       "rawTime": "12:00 UTC-7",
       "homeName": "USA",
@@ -31439,9 +31413,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -31850,7 +31824,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-19",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -32538,9 +32512,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32948,7 +32922,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:30 UTC-4",
       "homeName": "Brazil",
@@ -33654,9 +33628,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -34053,7 +34027,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:00 UTC-7",
       "homeName": "Turkey",
@@ -34645,9 +34619,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -35055,7 +35029,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-20",
       "rawTime": "12:00 UTC-5",
       "homeName": "Netherlands",
@@ -35768,9 +35742,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -36175,7 +36149,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-20",
       "rawTime": "16:00 UTC-4",
       "homeName": "Germany",
@@ -36802,9 +36776,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -37209,7 +37183,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-20",
       "rawTime": "19:00 UTC-5",
       "homeName": "Ecuador",
@@ -37826,9 +37800,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -38244,7 +38218,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-20",
       "rawTime": "22:00 UTC-6",
       "homeName": "Tunisia",
@@ -38962,9 +38936,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -39380,7 +39354,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -40109,9 +40083,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -40527,7 +40501,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -41238,9 +41212,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -41645,7 +41619,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-4",
       "homeName": "Uruguay",
@@ -42261,9 +42235,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -42679,7 +42653,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-7",
       "homeName": "New Zealand",
@@ -43393,9 +43367,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -43811,7 +43785,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-22",
       "rawTime": "12:00 UTC-5",
       "homeName": "Argentina",
@@ -44523,9 +44497,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -44942,7 +44916,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-22",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -45657,9 +45631,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -46075,7 +46049,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-4",
       "homeName": "Norway",
@@ -46786,9 +46760,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -47205,7 +47179,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-7",
       "homeName": "Jordan",
@@ -47916,9 +47890,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -48336,7 +48310,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-23",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -49050,9 +49024,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -49471,7 +49445,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-23",
       "rawTime": "16:00 UTC-4",
       "homeName": "England",
@@ -49564,14 +49538,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 35,
-      "under25": 65,
+      "over25": 36,
+      "under25": 64,
       "bttsYes": 35,
       "bttsNo": 65,
-      "homeWinBy2Plus": 35,
+      "homeWinBy2Plus": 36,
       "awayWinBy2Plus": 2,
       "lowScoreDraw": 27,
-      "expectedTotalGoals": 2.15,
+      "expectedTotalGoals": 2.18,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -49681,10 +49655,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 48,
+        "homeScore": 50,
         "awayScore": 50,
-        "contribution": -0.12,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
+        "contribution": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -49692,7 +49666,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -49928,11 +49902,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 48,
+        "homeScore": 50,
         "awayScore": 50,
-        "goalLift": -0.03,
-        "confidenceDelta": -1,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
+        "goalLift": 0,
+        "confidenceDelta": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -49960,19 +49934,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
         {
           "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
           "source": "feeds.bbci.co.uk",
           "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
-        },
-        {
-          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
         },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
@@ -49987,7 +49955,7 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -50000,9 +49968,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
@@ -50195,34 +50163,14 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "tactical": {
           "status": "projection-derived",
@@ -50240,9 +50188,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -50288,7 +50236,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -50658,7 +50606,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-23",
       "rawTime": "19:00 UTC-4",
       "homeName": "Panama",
@@ -51371,9 +51319,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -51789,7 +51737,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-23",
       "rawTime": "20:00 UTC-6",
       "homeName": "Colombia",
@@ -52529,9 +52477,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -52947,7 +52895,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -53661,9 +53609,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -54079,7 +54027,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Bosnia & Herzegovina",
@@ -54792,9 +54740,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55211,7 +55159,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -55937,9 +55885,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -56355,7 +56303,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Morocco",
@@ -57069,9 +57017,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -57487,7 +57435,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "Czech Republic",
@@ -58210,9 +58158,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -58617,7 +58565,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "South Africa",
@@ -59242,9 +59190,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59638,7 +59586,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Curaçao",
@@ -60157,9 +60105,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 1 项，缺口 4 项。",
         "counts": {
@@ -60576,7 +60524,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Ecuador",
@@ -61297,9 +61245,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -61715,7 +61663,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Japan",
@@ -62435,9 +62383,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -62853,7 +62801,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Tunisia",
@@ -63567,9 +63515,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -63974,7 +63922,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Turkey",
@@ -64599,9 +64547,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -65017,7 +64965,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Paraguay",
@@ -65759,9 +65707,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -66177,7 +66125,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Norway",
@@ -66889,9 +66837,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -67307,7 +67255,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Senegal",
@@ -68021,9 +67969,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68428,7 +68376,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-26",
       "rawTime": "19:00 UTC-5",
       "homeName": "Cape Verde",
@@ -69046,9 +68994,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -69464,7 +69412,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-26",
       "rawTime": "18:00 UTC-6",
       "homeName": "Uruguay",
@@ -70189,9 +70137,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -70607,7 +70555,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "Egypt",
@@ -71321,9 +71269,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -71739,7 +71687,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "New Zealand",
@@ -72453,9 +72401,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -72874,7 +72822,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Panama",
@@ -72972,9 +72920,9 @@ window.MATCHES = [
       "bttsYes": 38,
       "bttsNo": 62,
       "homeWinBy2Plus": 3,
-      "awayWinBy2Plus": 26,
+      "awayWinBy2Plus": 27,
       "lowScoreDraw": 38,
-      "expectedTotalGoals": 2.09,
+      "expectedTotalGoals": 2.12,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -73085,9 +73033,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 48,
-        "contribution": 0.12,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
+        "awayScore": 50,
+        "contribution": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -73095,7 +73043,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -73332,10 +73280,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 48,
-        "goalLift": -0.03,
-        "confidenceDelta": -1,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
+        "awayScore": 50,
+        "goalLift": 0,
+        "confidenceDelta": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -73363,19 +73311,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
         {
           "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
           "source": "feeds.bbci.co.uk",
           "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
-        },
-        {
-          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
         },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
@@ -73390,7 +73332,7 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -73403,9 +73345,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "巴拿马",
@@ -73598,34 +73540,14 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "tactical": {
           "status": "projection-derived",
@@ -73643,9 +73565,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -73691,7 +73613,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -74061,7 +73983,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Croatia",
@@ -74775,9 +74697,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -75195,7 +75117,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "Colombia",
@@ -75935,9 +75857,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -76353,7 +76275,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "DR Congo",
@@ -77066,9 +76988,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -77484,7 +77406,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Algeria",
@@ -78198,9 +78120,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -78616,7 +78538,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Jordan",
@@ -79328,9 +79250,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79746,7 +79668,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-28",
       "rawTime": "12:00 UTC-7",
       "homeName": "South Africa",
@@ -80457,9 +80379,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -80875,7 +80797,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-29",
       "rawTime": "12:00 UTC-5",
       "homeName": "Brazil",
@@ -81611,9 +81533,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -82029,7 +81951,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-29",
       "rawTime": "16:30 UTC-4",
       "homeName": "Germany",
@@ -82750,9 +82672,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -83168,7 +83090,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-29",
       "rawTime": "19:00 UTC-6",
       "homeName": "Netherlands",
@@ -83880,9 +83802,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -84287,7 +84209,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-30",
       "rawTime": "12:00 UTC-5",
       "homeName": "Ivory Coast",
@@ -84903,9 +84825,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -85321,7 +85243,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-30",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -86033,9 +85955,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -86451,7 +86373,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-06-30",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -87174,9 +87096,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -87595,7 +87517,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-01",
       "rawTime": "12:00 UTC-4",
       "homeName": "England",
@@ -87687,14 +87609,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 43,
-      "under25": 57,
+      "over25": 44,
+      "under25": 56,
       "bttsYes": 41,
       "bttsNo": 59,
-      "homeWinBy2Plus": 38,
+      "homeWinBy2Plus": 39,
       "awayWinBy2Plus": 3,
       "lowScoreDraw": 24,
-      "expectedTotalGoals": 2.44,
+      "expectedTotalGoals": 2.47,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -87804,10 +87726,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 48,
+        "homeScore": 50,
         "awayScore": 50,
-        "contribution": -0.12,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
+        "contribution": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -87815,7 +87737,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -88051,11 +87973,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 48,
+        "homeScore": 50,
         "awayScore": 50,
-        "goalLift": -0.03,
-        "confidenceDelta": -1,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
+        "goalLift": 0,
+        "confidenceDelta": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -88083,19 +88005,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
         {
           "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
           "source": "feeds.bbci.co.uk",
           "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
-        },
-        {
-          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
         },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
@@ -88110,7 +88026,7 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -88126,9 +88042,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
@@ -88321,34 +88237,14 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "tactical": {
           "status": "projection-derived",
@@ -88366,9 +88262,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -88414,7 +88310,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -88784,7 +88680,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-01",
       "rawTime": "13:00 UTC-7",
       "homeName": "Belgium",
@@ -89499,9 +89395,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -89917,7 +89813,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-01",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -90638,9 +90534,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -91056,7 +90952,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-02",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -91783,9 +91679,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -92204,7 +92100,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-02",
       "rawTime": "19:00 UTC-4",
       "homeName": "Portugal",
@@ -92918,9 +92814,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -93336,7 +93232,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-02",
       "rawTime": "20:00 UTC-7",
       "homeName": "Switzerland",
@@ -94050,9 +93946,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -94468,7 +94364,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-03",
       "rawTime": "13:00 UTC-5",
       "homeName": "Australia",
@@ -95211,9 +95107,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -95618,7 +95514,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-03",
       "rawTime": "18:00 UTC-4",
       "homeName": "Argentina",
@@ -96235,9 +96131,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96653,7 +96549,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-03",
       "rawTime": "20:30 UTC-5",
       "homeName": "Colombia",
@@ -97396,9 +97292,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -97814,7 +97710,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-04",
       "rawTime": "12:00 UTC-5",
       "homeName": "Canada",
@@ -98529,9 +98425,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -98947,7 +98843,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-04",
       "rawTime": "17:00 UTC-4",
       "homeName": "Paraguay",
@@ -99662,9 +99558,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100080,7 +99976,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-05",
       "rawTime": "16:00 UTC-4",
       "homeName": "Brazil",
@@ -100807,9 +100703,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -101228,7 +101124,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-05",
       "rawTime": "18:00 UTC-6",
       "homeName": "Mexico",
@@ -101321,14 +101217,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 56,
-      "under25": 44,
-      "bttsYes": 66,
-      "bttsNo": 34,
+      "over25": 57,
+      "under25": 43,
+      "bttsYes": 67,
+      "bttsNo": 33,
       "homeWinBy2Plus": 17,
       "awayWinBy2Plus": 15,
       "lowScoreDraw": 26,
-      "expectedTotalGoals": 3.12,
+      "expectedTotalGoals": 3.15,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -101439,9 +101335,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 48,
-        "contribution": 0.12,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
+        "awayScore": 50,
+        "contribution": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -101686,10 +101582,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 48,
-        "goalLift": -0.03,
-        "confidenceDelta": -1,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
+        "awayScore": 50,
+        "goalLift": 0,
+        "confidenceDelta": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -101726,12 +101622,6 @@ window.MATCHES = [
           "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
         },
         {
-          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
-        },
-        {
           "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
@@ -101742,6 +101632,12 @@ window.MATCHES = [
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
           "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT"
+        },
+        {
+          "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
+          "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
       "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
@@ -101760,9 +101656,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "墨西哥",
@@ -101955,34 +101851,14 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "tactical": {
           "status": "projection-derived",
@@ -102000,9 +101876,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -102048,7 +101924,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -102421,7 +102297,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-06",
       "rawTime": "14:00 UTC-5",
       "homeName": "Portugal",
@@ -103147,9 +103023,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -103566,7 +103442,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-06",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -104290,9 +104166,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -104708,7 +104584,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-07",
       "rawTime": "12:00 UTC-4",
       "homeName": "Argentina",
@@ -105423,9 +105299,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105841,7 +105717,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-07",
       "rawTime": "13:00 UTC-7",
       "homeName": "Switzerland",
@@ -106584,9 +106460,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -107002,7 +106878,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-09",
       "rawTime": "16:00 UTC-4",
       "homeName": "France",
@@ -107714,9 +107590,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -108132,7 +108008,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-10",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -108858,9 +108734,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -109280,7 +109156,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-11",
       "rawTime": "17:00 UTC-4",
       "homeName": "Norway",
@@ -109377,10 +109253,10 @@ window.MATCHES = [
       "under25": 47,
       "bttsYes": 57,
       "bttsNo": 43,
-      "homeWinBy2Plus": 9,
-      "awayWinBy2Plus": 28,
+      "homeWinBy2Plus": 8,
+      "awayWinBy2Plus": 29,
       "lowScoreDraw": 23,
-      "expectedTotalGoals": 2.83,
+      "expectedTotalGoals": 2.86,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -109491,9 +109367,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 48,
-        "contribution": 0.12,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
+        "awayScore": 50,
+        "contribution": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -109501,7 +109377,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -109738,10 +109614,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 48,
-        "goalLift": -0.03,
-        "confidenceDelta": -1,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
+        "awayScore": 50,
+        "goalLift": 0,
+        "confidenceDelta": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -109769,19 +109645,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
         {
           "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
           "source": "feeds.bbci.co.uk",
           "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
-        },
-        {
-          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
         },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
@@ -109796,7 +109666,7 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -109809,9 +109679,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "挪威",
@@ -110004,34 +109874,14 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "tactical": {
           "status": "projection-derived",
@@ -110049,9 +109899,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -110097,7 +109947,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -110467,7 +110317,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-11",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -111183,9 +111033,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111601,7 +111451,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-14",
       "rawTime": "14:00 UTC-5",
       "homeName": "France",
@@ -112327,9 +112177,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -112748,7 +112598,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-15",
       "rawTime": "15:00 UTC-4",
       "homeName": "England",
@@ -112841,17 +112691,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 52,
-      "under25": 48,
+      "over25": 53,
+      "under25": 47,
       "bttsYes": 63,
       "bttsNo": 37,
-      "homeWinBy2Plus": 16,
-      "awayWinBy2Plus": 15,
-      "lowScoreDraw": 28,
-      "expectedTotalGoals": 2.92,
+      "homeWinBy2Plus": 15,
+      "awayWinBy2Plus": 17,
+      "lowScoreDraw": 26,
+      "expectedTotalGoals": 2.95,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
-      "upsetRisk": "中"
+      "upsetRisk": "高"
     },
     "marketCalibration": {
       "status": "connected",
@@ -112958,10 +112808,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 48,
+        "homeScore": 50,
         "awayScore": 50,
-        "contribution": -0.12,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
+        "contribution": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -112969,7 +112819,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -113205,11 +113055,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 48,
+        "homeScore": 50,
         "awayScore": 50,
-        "goalLift": -0.03,
-        "confidenceDelta": -1,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
+        "goalLift": 0,
+        "confidenceDelta": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -113237,19 +113087,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
         {
           "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
           "source": "feeds.bbci.co.uk",
           "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
-        },
-        {
-          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
         },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
@@ -113264,7 +113108,7 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -113280,9 +113124,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "英格兰",
@@ -113475,34 +113319,14 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "tactical": {
           "status": "projection-derived",
@@ -113520,9 +113344,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -113568,7 +113392,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -113942,7 +113766,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-18",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -114034,14 +113858,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 54,
-      "under25": 46,
-      "bttsYes": 64,
-      "bttsNo": 36,
+      "over25": 55,
+      "under25": 45,
+      "bttsYes": 65,
+      "bttsNo": 35,
       "homeWinBy2Plus": 17,
-      "awayWinBy2Plus": 14,
+      "awayWinBy2Plus": 15,
       "lowScoreDraw": 27,
-      "expectedTotalGoals": 3.02,
+      "expectedTotalGoals": 3.05,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
@@ -114152,9 +113976,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 48,
-        "contribution": 0.12,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
+        "awayScore": 50,
+        "contribution": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -114162,7 +113986,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -114399,10 +114223,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 48,
-        "goalLift": -0.03,
-        "confidenceDelta": -1,
-        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
+        "awayScore": 50,
+        "goalLift": 0,
+        "confidenceDelta": 0,
+        "evidence": "预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -114430,19 +114254,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 4,
+      "articleCount": 3,
       "articles": [
         {
           "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
           "source": "feeds.bbci.co.uk",
           "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
           "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
-        },
-        {
-          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
         },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
@@ -114457,7 +114275,7 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -114470,9 +114288,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "news-unparsed",
-          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
-          "source": "public-news-unparsed",
+          "status": "projected",
+          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
+          "source": "squad-projection",
           "teams": [
             {
               "team": "法国",
@@ -114665,34 +114483,14 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": [
-            {
-              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
-              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
-              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         },
         "tactical": {
           "status": "projection-derived",
@@ -114710,9 +114508,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -114758,7 +114556,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "public-news-unparsed",
+            "source": "squad-projection",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -115129,7 +114927,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-09T22:44:21.345Z",
+      "fetchedAt": "2026-12-09T23:19:21.208Z",
       "rawDate": "2026-07-19",
       "rawTime": "15:00 UTC-4",
       "homeName": "Spain",
@@ -115856,9 +115654,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-09T22:44:21.345Z",
+      "updatedAt": "2026-12-09T23:19:21.208Z",
       "dataQuality": {
-        "updatedAt": "2026-12-09T22:44:21.345Z",
+        "updatedAt": "2026-12-09T23:19:21.208Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -115979,7 +115777,7 @@ window.MATCHES = [
 ];
 
 window.ANALYSIS_BACKTEST = {
-  "updatedAt": "2026-12-09T22:44:21.345Z",
+  "updatedAt": "2026-12-09T23:19:21.208Z",
   "completedCount": 104,
   "outcomeHitRate": 57,
   "highConfidenceCount": 1,
@@ -115987,8 +115785,8 @@ window.ANALYSIS_BACKTEST = {
   "topScoreCoverage": 39,
   "scoreBandCoverage": 67,
   "scoreScenarioCoverage": 85,
-  "averageBrier": 0.5244,
-  "averageLogLoss": 0.8763,
+  "averageBrier": 0.5242,
+  "averageLogLoss": 0.8761,
   "drawRecall": 24,
   "lockedPredictionCount": 72,
   "versionBreakdown": [
@@ -122670,8 +122468,8 @@ window.ANALYSIS_BACKTEST = {
       "topScoreCoverage": 44,
       "scoreBandCoverage": 69,
       "scoreScenarioCoverage": 81,
-      "averageBrier": 0.5612,
-      "averageLogLoss": 0.9141,
+      "averageBrier": 0.5605,
+      "averageLogLoss": 0.9132,
       "lockedCount": 0,
       "rows": [
         {
@@ -123567,20 +123365,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": false,
           "scoreBandHit": false,
           "scoreScenarioHit": false,
-          "confidence": 65,
-          "brier": 0.6386,
-          "logLoss": 1.0217,
+          "confidence": 64,
+          "brier": 0.6174,
+          "logLoss": 0.9943,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            36,
-            43,
+            37,
+            42,
             21
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 37,
+              "chance": 35,
               "examples": [
                 "1-1",
                 "0-0"
@@ -123608,7 +123406,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 64,
+              "chance": 63,
               "examples": [
                 "1-1",
                 "0-0",
@@ -123617,7 +123415,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队不败低比分",
-              "chance": 54,
+              "chance": 52,
               "examples": [
                 "1-1",
                 "0-0",
@@ -123626,7 +123424,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 37,
+              "chance": 35,
               "examples": [
                 "1-1",
                 "0-0"
@@ -125523,15 +125321,15 @@ window.ANALYSIS_BACKTEST = {
   "confidenceBuckets": [
     {
       "label": "低信心",
-      "count": 22,
-      "hitRate": 36,
-      "averageBrier": 0.6446
+      "count": 23,
+      "hitRate": 35,
+      "averageBrier": 0.6434
     },
     {
       "label": "中信心",
-      "count": 81,
-      "hitRate": 63,
-      "averageBrier": 0.4836
+      "count": 80,
+      "hitRate": 64,
+      "averageBrier": 0.4817
     },
     {
       "label": "高信心",
