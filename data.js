@@ -1,8 +1,8 @@
 window.ANALYSIS_META = {
-  "updatedAt": "2026-12-08T20:14:11.113Z",
-  "runDate": "2026-12-08",
+  "updatedAt": "2026-12-09T22:15:16.419Z",
+  "runDate": "2026-12-09",
   "source": "openfootball-worldcup-json",
-  "externalFetchedAt": "2026-12-08T20:14:11.113Z",
+  "externalFetchedAt": "2026-12-09T22:15:16.419Z",
   "externalMatchCount": 104,
   "model": "six-factor-dixon-coles-v6",
   "modelVersion": "v3",
@@ -21,7 +21,7 @@ window.ANALYSIS_META = {
   "oddsSportKey": "soccer_fifa_world_cup",
   "oddsEventCount": 0,
   "expertProvider": "public-rss+gdelt-doc+google-news-rss",
-  "expertArticleCount": 18,
+  "expertArticleCount": 26,
   "expertArticleBodyCount": 0,
   "weatherProvider": "Open-Meteo",
   "weatherForecastCount": 0,
@@ -58,7 +58,7 @@ window.ANALYSIS_META = {
   },
   "predictionLockCount": 116,
   "predictionLocksCreated": 0,
-  "oddsSnapshotFile": "snapshots/odds/2026-12-08.json"
+  "oddsSnapshotFile": "snapshots/odds/2026-12-09.json"
 };
 
 window.MATCHES = [
@@ -360,7 +360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-11",
       "rawTime": "13:00 UTC-6",
       "homeName": "Mexico",
@@ -369,8 +369,8 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      64,
-      27,
+      66,
+      25,
       9
     ],
     "confidence": 76,
@@ -379,11 +379,11 @@ window.MATCHES = [
     "scoreOdds": [
       {
         "score": "2-0",
-        "chance": 15
+        "chance": 14
       },
       {
         "score": "1-0",
-        "chance": 14
+        "chance": 13
       },
       {
         "score": "1-1",
@@ -391,13 +391,13 @@ window.MATCHES = [
       },
       {
         "score": "0-0",
-        "chance": 12
+        "chance": 10
       }
     ],
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 37,
+        "chance": 36,
         "examples": [
           "2-0",
           "1-0",
@@ -406,7 +406,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 24,
+        "chance": 22,
         "examples": [
           "1-1",
           "0-0"
@@ -414,7 +414,7 @@ window.MATCHES = [
       },
       {
         "label": "主队大胜",
-        "chance": 19,
+        "chance": 21,
         "examples": [
           "3-0",
           "4-0",
@@ -425,7 +425,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 70,
+        "chance": 67,
         "examples": [
           "2-0",
           "1-0",
@@ -434,7 +434,7 @@ window.MATCHES = [
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 64,
+        "chance": 66,
         "examples": [
           "2-0",
           "1-0",
@@ -443,7 +443,7 @@ window.MATCHES = [
       },
       {
         "label": "主队优势胜",
-        "chance": 41,
+        "chance": 44,
         "examples": [
           "2-0",
           "3-0",
@@ -452,29 +452,29 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 43,
-      "under25": 57,
-      "bttsYes": 39,
-      "bttsNo": 61,
-      "homeWinBy2Plus": 40,
-      "awayWinBy2Plus": 2,
-      "lowScoreDraw": 24,
-      "expectedTotalGoals": 2.43,
-      "totalGoalsLean": "小于2.5球",
+      "over25": 47,
+      "under25": 53,
+      "bttsYes": 41,
+      "bttsNo": 59,
+      "homeWinBy2Plus": 42,
+      "awayWinBy2Plus": 3,
+      "lowScoreDraw": 22,
+      "expectedTotalGoals": 2.57,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        64,
-        27,
+        66,
+        25,
         9
       ],
       "market": null,
       "blended": [
-        64,
-        27,
+        66,
+        25,
         9
       ],
       "blendWeight": 0,
@@ -572,7 +572,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -803,9 +803,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -822,10 +822,19 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
+          "pubDate": "Tue, 08 Dec 2026 22:00:49 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -1051,9 +1060,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -1126,10 +1135,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.85,
-      "away": 0.58
+      "home": 1.95,
+      "away": 0.62
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "mex-rsa-1",
       "date": "2026-06-12",
@@ -1450,7 +1459,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-11",
       "rawTime": "20:00 UTC-6",
       "homeName": "South Korea",
@@ -1459,9 +1468,9 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      36,
-      40,
-      24
+      37,
+      41,
+      22
     ],
     "confidence": 63,
     "tag": "已完场",
@@ -1473,21 +1482,21 @@ window.MATCHES = [
       },
       {
         "score": "0-0",
-        "chance": 16
+        "chance": 18
       },
       {
         "score": "1-0",
-        "chance": 10
+        "chance": 11
       },
       {
-        "score": "0-1",
+        "score": "2-0",
         "chance": 8
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 35,
+        "chance": 36,
         "examples": [
           "1-1",
           "0-0"
@@ -1495,7 +1504,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 25,
+        "chance": 27,
         "examples": [
           "1-0",
           "2-0",
@@ -1504,7 +1513,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 18,
+        "chance": 17,
         "examples": [
           "0-1",
           "1-2",
@@ -1515,7 +1524,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 63,
+        "chance": 66,
         "examples": [
           "1-1",
           "0-0",
@@ -1524,7 +1533,7 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 54,
+        "chance": 55,
         "examples": [
           "1-1",
           "0-0",
@@ -1533,7 +1542,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 35,
+        "chance": 36,
         "examples": [
           "1-1",
           "0-0"
@@ -1541,30 +1550,30 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 35,
-      "under25": 65,
-      "bttsYes": 47,
-      "bttsNo": 53,
+      "over25": 32,
+      "under25": 68,
+      "bttsYes": 44,
+      "bttsNo": 56,
       "homeWinBy2Plus": 17,
-      "awayWinBy2Plus": 9,
-      "lowScoreDraw": 35,
-      "expectedTotalGoals": 2.19,
+      "awayWinBy2Plus": 8,
+      "lowScoreDraw": 36,
+      "expectedTotalGoals": 2.07,
       "totalGoalsLean": "小于2.5球",
-      "bttsLean": "双方进球均衡",
+      "bttsLean": "至少一方零封",
       "upsetRisk": "中"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        36,
-        40,
-        24
+        37,
+        41,
+        22
       ],
       "market": null,
       "blended": [
-        36,
-        40,
-        24
+        37,
+        41,
+        22
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -2051,9 +2060,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -2126,10 +2135,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.24,
-      "away": 0.96
+      "home": 1.21,
+      "away": 0.86
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "kor-cze-2",
       "date": "2026-06-12",
@@ -2461,7 +2470,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-12",
       "rawTime": "15:00 UTC-4",
       "homeName": "Canada",
@@ -2470,43 +2479,43 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      47,
+      44,
       42,
-      11
+      14
     ],
-    "confidence": 66,
+    "confidence": 64,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "1-0",
-        "chance": 13
-      },
-      {
-        "score": "0-0",
-        "chance": 20
+        "chance": 11
       },
       {
         "score": "1-1",
-        "chance": 18
+        "chance": 19
+      },
+      {
+        "score": "0-0",
+        "chance": 17
       },
       {
         "score": "2-0",
-        "chance": 11
+        "chance": 10
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 38,
+        "chance": 37,
         "examples": [
-          "0-0",
-          "1-1"
+          "1-1",
+          "0-0"
         ]
       },
       {
         "label": "主队小胜",
-        "chance": 31,
+        "chance": 28,
         "examples": [
           "1-0",
           "2-0",
@@ -2514,68 +2523,68 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "主队大胜",
+        "label": "客队小胜",
         "chance": 11,
         "examples": [
-          "3-0",
-          "4-0",
-          "4-1"
+          "0-1",
+          "1-2",
+          "0-2"
         ]
       }
     ],
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 75,
+        "chance": 70,
         "examples": [
-          "0-0",
           "1-1",
+          "0-0",
           "1-0"
         ]
       },
       {
         "label": "客队不败低比分",
-        "chance": 48,
+        "chance": 49,
         "examples": [
-          "0-0",
           "1-1",
+          "0-0",
           "0-1"
         ]
       },
       {
         "label": "低比分平局",
-        "chance": 38,
+        "chance": 37,
         "examples": [
-          "0-0",
-          "1-1"
+          "1-1",
+          "0-0"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 31,
-      "under25": 69,
-      "bttsYes": 40,
-      "bttsNo": 60,
-      "homeWinBy2Plus": 26,
-      "awayWinBy2Plus": 3,
-      "lowScoreDraw": 38,
-      "expectedTotalGoals": 2.14,
+      "over25": 35,
+      "under25": 65,
+      "bttsYes": 46,
+      "bttsNo": 54,
+      "homeWinBy2Plus": 25,
+      "awayWinBy2Plus": 4,
+      "lowScoreDraw": 37,
+      "expectedTotalGoals": 2.31,
       "totalGoalsLean": "小于2.5球",
-      "bttsLean": "至少一方零封",
+      "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        57,
+        54,
         32,
-        11
+        14
       ],
       "market": null,
       "blended": [
-        47,
+        44,
         42,
-        11
+        14
       ],
       "blendWeight": 0,
       "drawGuardApplied": true,
@@ -3151,9 +3160,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -3226,10 +3235,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.56,
-      "away": 0.59
+      "home": 1.6,
+      "away": 0.71
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "can-bih-7",
       "date": "2026-06-13",
@@ -3561,7 +3570,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-12",
       "rawTime": "18:00 UTC-7",
       "homeName": "USA",
@@ -3570,17 +3579,17 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      36,
-      43,
+      38,
+      41,
       21
     ],
-    "confidence": 66,
+    "confidence": 63,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 4-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "1-1",
-        "chance": 21
+        "chance": 20
       },
       {
         "score": "0-0",
@@ -3588,17 +3597,17 @@ window.MATCHES = [
       },
       {
         "score": "1-0",
-        "chance": 7
+        "chance": 9
       },
       {
         "score": "2-0",
-        "chance": 7
+        "chance": 8
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 35,
+        "chance": 34,
         "examples": [
           "1-1",
           "0-0"
@@ -3606,7 +3615,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 22,
+        "chance": 24,
         "examples": [
           "1-0",
           "2-0",
@@ -3617,8 +3626,8 @@ window.MATCHES = [
         "label": "客队小胜",
         "chance": 15,
         "examples": [
-          "1-2",
           "0-1",
+          "1-2",
           "0-2"
         ]
       }
@@ -3626,7 +3635,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 60,
+        "chance": 61,
         "examples": [
           "1-1",
           "0-0",
@@ -3635,31 +3644,32 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 51,
+        "chance": 50,
         "examples": [
           "1-1",
           "0-0",
-          "1-2"
+          "0-1"
         ]
       },
       {
-        "label": "低比分平局",
-        "chance": 35,
+        "label": "主队胜出覆盖",
+        "chance": 38,
         "examples": [
-          "1-1",
-          "0-0"
+          "1-0",
+          "2-0",
+          "2-1"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 42,
-      "under25": 58,
-      "bttsYes": 55,
-      "bttsNo": 45,
-      "homeWinBy2Plus": 19,
+      "over25": 40,
+      "under25": 60,
+      "bttsYes": 52,
+      "bttsNo": 48,
+      "homeWinBy2Plus": 20,
       "awayWinBy2Plus": 8,
-      "lowScoreDraw": 35,
-      "expectedTotalGoals": 2.56,
+      "lowScoreDraw": 34,
+      "expectedTotalGoals": 2.45,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -3667,21 +3677,21 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        46,
-        33,
+        38,
+        41,
         21
       ],
       "market": null,
       "blended": [
-        36,
-        43,
+        38,
+        41,
         21
       ],
       "blendWeight": 0,
-      "drawGuardApplied": true,
-      "drawGuardReason": "低总进球 + 平局概率接近热门方向，模型将平局作为主方向保护。",
+      "drawGuardApplied": false,
+      "drawGuardReason": null,
       "deltas": null,
-      "summary": "暂无可用市场概率，模型未进行赔率校准。已触发低进球僵局保护。"
+      "summary": "暂无可用市场概率，模型未进行赔率校准。"
     },
     "motivation": {
       "phase": "group",
@@ -3772,7 +3782,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -4025,16 +4035,22 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
+        },
+        {
+          "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+          "pubDate": "Wed, 9 Dec 2026 11:09:06 EST"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -4257,9 +4273,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -4332,10 +4348,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.56,
-      "away": 1
+      "home": 1.49,
+      "away": 0.96
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "usa-par-19",
       "date": "2026-06-13",
@@ -4667,7 +4683,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-13",
       "rawTime": "12:00 UTC-7",
       "homeName": "Qatar",
@@ -4677,24 +4693,24 @@ window.MATCHES = [
     "modelVersionLabel": "第三版模型",
     "probabilities": [
       10,
-      46,
-      44
+      45,
+      45
     ],
-    "confidence": 64,
+    "confidence": 63,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "0-0",
-        "chance": 28
-      },
-      {
-        "score": "0-1",
-        "chance": 16
+        "chance": 25
       },
       {
         "score": "1-1",
-        "chance": 16
+        "chance": 17
+      },
+      {
+        "score": "0-1",
+        "chance": 15
       },
       {
         "score": "0-2",
@@ -4704,7 +4720,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 44,
+        "chance": 42,
         "examples": [
           "0-0",
           "1-1"
@@ -4720,28 +4736,28 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "主队小胜",
+        "label": "客队大胜",
         "chance": 9,
         "examples": [
-          "1-0",
-          "2-1",
-          "2-0"
+          "0-3",
+          "0-4",
+          "1-4"
         ]
       }
     ],
     "scoreScenarios": [
       {
         "label": "客队不败低比分",
-        "chance": 82,
+        "chance": 80,
         "examples": [
           "0-0",
-          "0-1",
-          "1-1"
+          "1-1",
+          "0-1"
         ]
       },
       {
         "label": "主队不败低比分",
-        "chance": 53,
+        "chance": 52,
         "examples": [
           "0-0",
           "1-1",
@@ -4749,23 +4765,24 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "低比分平局",
-        "chance": 44,
+        "label": "客队胜出覆盖",
+        "chance": 45,
         "examples": [
-          "0-0",
-          "1-1"
+          "0-1",
+          "0-2",
+          "0-3"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 21,
-      "under25": 79,
-      "bttsYes": 29,
-      "bttsNo": 71,
+      "over25": 23,
+      "under25": 77,
+      "bttsYes": 32,
+      "bttsNo": 68,
       "homeWinBy2Plus": 2,
-      "awayWinBy2Plus": 22,
-      "lowScoreDraw": 44,
-      "expectedTotalGoals": 1.73,
+      "awayWinBy2Plus": 24,
+      "lowScoreDraw": 42,
+      "expectedTotalGoals": 1.85,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -4774,14 +4791,14 @@ window.MATCHES = [
       "status": "no-match",
       "modelOnly": [
         10,
-        36,
-        54
+        35,
+        55
       ],
       "market": null,
       "blended": [
         10,
-        46,
-        44
+        45,
+        45
       ],
       "blendWeight": 0,
       "drawGuardApplied": true,
@@ -5354,9 +5371,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -5429,10 +5446,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 0.42,
-      "away": 1.31
+      "home": 0.46,
+      "away": 1.39
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "qat-sui-8",
       "date": "2026-06-14",
@@ -5764,7 +5781,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-13",
       "rawTime": "18:00 UTC-4",
       "homeName": "Brazil",
@@ -5773,11 +5790,11 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      31,
+      32,
       38,
-      31
+      30
     ],
-    "confidence": 64,
+    "confidence": 63,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -5795,13 +5812,13 @@ window.MATCHES = [
       },
       {
         "score": "1-2",
-        "chance": 8
+        "chance": 7
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 26,
+        "chance": 27,
         "examples": [
           "1-1",
           "0-0"
@@ -5812,13 +5829,13 @@ window.MATCHES = [
         "chance": 17,
         "examples": [
           "1-2",
-          "0-2",
-          "0-1"
+          "0-1",
+          "0-2"
         ]
       },
       {
         "label": "主队小胜",
-        "chance": 16,
+        "chance": 17,
         "examples": [
           "2-1",
           "2-0",
@@ -5828,17 +5845,8 @@ window.MATCHES = [
     ],
     "scoreScenarios": [
       {
-        "label": "客队不败低比分",
-        "chance": 45,
-        "examples": [
-          "1-1",
-          "0-0",
-          "1-2"
-        ]
-      },
-      {
         "label": "主队不败低比分",
-        "chance": 45,
+        "chance": 46,
         "examples": [
           "1-1",
           "0-0",
@@ -5846,8 +5854,17 @@ window.MATCHES = [
         ]
       },
       {
+        "label": "客队不败低比分",
+        "chance": 46,
+        "examples": [
+          "1-1",
+          "0-0",
+          "1-2"
+        ]
+      },
+      {
         "label": "开放对攻",
-        "chance": 33,
+        "chance": 32,
         "examples": [
           "2-2",
           "3-1",
@@ -5856,30 +5873,30 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 55,
-      "under25": 45,
-      "bttsYes": 65,
-      "bttsNo": 35,
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 64,
+      "bttsNo": 36,
       "homeWinBy2Plus": 17,
-      "awayWinBy2Plus": 15,
-      "lowScoreDraw": 26,
-      "expectedTotalGoals": 3.08,
-      "totalGoalsLean": "大于2.5球",
+      "awayWinBy2Plus": 14,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 3.02,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        31,
+        32,
         38,
-        31
+        30
       ],
       "market": null,
       "blended": [
-        31,
+        32,
         38,
-        31
+        30
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -5976,7 +5993,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -6229,16 +6246,28 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
+        },
+        {
+          "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+          "pubDate": "Wed, 9 Dec 2026 11:09:06 EST"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -6461,9 +6490,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6536,10 +6565,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.63,
-      "away": 1.45
+      "home": 1.61,
+      "away": 1.4
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "bra-mar-13",
       "date": "2026-06-14",
@@ -6871,7 +6900,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-4",
       "homeName": "Haiti",
@@ -6880,35 +6909,35 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      12,
-      46,
+      13,
+      45,
       42
     ],
-    "confidence": 66,
+    "confidence": 65,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 0-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "0-0",
-        "chance": 26
+        "chance": 23
       },
       {
         "score": "1-1",
-        "chance": 18
+        "chance": 19
       },
       {
         "score": "0-1",
-        "chance": 16
+        "chance": 13
       },
       {
         "score": "0-2",
-        "chance": 11
+        "chance": 10
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 43,
+        "chance": 41,
         "examples": [
           "0-0",
           "1-1"
@@ -6916,7 +6945,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 32,
+        "chance": 29,
         "examples": [
           "0-1",
           "0-2",
@@ -6936,7 +6965,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "客队不败低比分",
-        "chance": 80,
+        "chance": 76,
         "examples": [
           "0-0",
           "1-1",
@@ -6945,7 +6974,7 @@ window.MATCHES = [
       },
       {
         "label": "主队不败低比分",
-        "chance": 55,
+        "chance": 53,
         "examples": [
           "0-0",
           "1-1",
@@ -6954,7 +6983,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 43,
+        "chance": 41,
         "examples": [
           "0-0",
           "1-1"
@@ -6962,14 +6991,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 22,
-      "under25": 78,
-      "bttsYes": 33,
-      "bttsNo": 67,
-      "homeWinBy2Plus": 3,
-      "awayWinBy2Plus": 20,
-      "lowScoreDraw": 43,
-      "expectedTotalGoals": 1.76,
+      "over25": 27,
+      "under25": 73,
+      "bttsYes": 38,
+      "bttsNo": 62,
+      "homeWinBy2Plus": 4,
+      "awayWinBy2Plus": 22,
+      "lowScoreDraw": 41,
+      "expectedTotalGoals": 1.99,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -6977,21 +7006,21 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        12,
-        46,
-        42
+        13,
+        35,
+        52
       ],
       "market": null,
       "blended": [
-        12,
-        46,
+        13,
+        45,
         42
       ],
       "blendWeight": 0,
-      "drawGuardApplied": false,
-      "drawGuardReason": null,
+      "drawGuardApplied": true,
+      "drawGuardReason": "低总进球 + 平局概率接近热门方向，模型将平局作为主方向保护。",
       "deltas": null,
-      "summary": "暂无可用市场概率，模型未进行赔率校准。"
+      "summary": "暂无可用市场概率，模型未进行赔率校准。已触发低进球僵局保护。"
     },
     "motivation": {
       "phase": "group",
@@ -7558,9 +7587,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -7633,10 +7662,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 0.52,
-      "away": 1.24
+      "home": 0.58,
+      "away": 1.41
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "hai-sco-14",
       "date": "2026-06-14",
@@ -7957,7 +7986,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-7",
       "homeName": "Australia",
@@ -7966,9 +7995,9 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      29,
+      28,
       39,
-      32
+      33
     ],
     "confidence": 64,
     "tag": "已完场",
@@ -7980,11 +8009,11 @@ window.MATCHES = [
       },
       {
         "score": "0-0",
-        "chance": 15
+        "chance": 16
       },
       {
         "score": "0-1",
-        "chance": 9
+        "chance": 10
       },
       {
         "score": "1-0",
@@ -7994,7 +8023,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 33,
+        "chance": 34,
         "examples": [
           "1-1",
           "0-0"
@@ -8002,7 +8031,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 23,
+        "chance": 24,
         "examples": [
           "0-1",
           "1-2",
@@ -8022,7 +8051,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "客队不败低比分",
-        "chance": 59,
+        "chance": 60,
         "examples": [
           "1-1",
           "0-0",
@@ -8040,7 +8069,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 33,
+        "chance": 34,
         "examples": [
           "1-1",
           "0-0"
@@ -8048,14 +8077,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 36,
-      "under25": 64,
-      "bttsYes": 48,
-      "bttsNo": 52,
-      "homeWinBy2Plus": 12,
-      "awayWinBy2Plus": 14,
-      "lowScoreDraw": 33,
-      "expectedTotalGoals": 2.23,
+      "over25": 35,
+      "under25": 65,
+      "bttsYes": 47,
+      "bttsNo": 53,
+      "homeWinBy2Plus": 11,
+      "awayWinBy2Plus": 15,
+      "lowScoreDraw": 34,
+      "expectedTotalGoals": 2.15,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "中"
@@ -8063,15 +8092,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        29,
+        28,
         39,
-        32
+        33
       ],
       "market": null,
       "blended": [
-        29,
+        28,
         39,
-        32
+        33
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -8583,9 +8612,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -8658,10 +8687,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.08,
-      "away": 1.15
+      "home": 1.02,
+      "away": 1.13
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "aus-tur-20",
       "date": "2026-06-14",
@@ -8982,7 +9011,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-14",
       "rawTime": "12:00 UTC-5",
       "homeName": "Germany",
@@ -8991,8 +9020,8 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      66,
-      25,
+      68,
+      23,
       9
     ],
     "confidence": 76,
@@ -9001,25 +9030,25 @@ window.MATCHES = [
     "scoreOdds": [
       {
         "score": "2-0",
-        "chance": 14
-      },
-      {
-        "score": "1-0",
         "chance": 13
       },
       {
         "score": "1-1",
-        "chance": 12
+        "chance": 11
       },
       {
-        "score": "0-0",
+        "score": "1-0",
+        "chance": 11
+      },
+      {
+        "score": "3-0",
         "chance": 10
       }
     ],
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 35,
+        "chance": 33,
         "examples": [
           "2-0",
           "1-0",
@@ -9028,7 +9057,7 @@ window.MATCHES = [
       },
       {
         "label": "主队大胜",
-        "chance": 22,
+        "chance": 25,
         "examples": [
           "3-0",
           "4-0",
@@ -9037,7 +9066,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 21,
+        "chance": 19,
         "examples": [
           "1-1",
           "0-0"
@@ -9047,16 +9076,16 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 66,
+        "chance": 61,
         "examples": [
           "2-0",
-          "1-0",
-          "1-1"
+          "1-1",
+          "1-0"
         ]
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 66,
+        "chance": 68,
         "examples": [
           "2-0",
           "1-0",
@@ -9065,7 +9094,7 @@ window.MATCHES = [
       },
       {
         "label": "主队优势胜",
-        "chance": 45,
+        "chance": 48,
         "examples": [
           "2-0",
           "3-0",
@@ -9074,29 +9103,29 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 48,
-      "under25": 52,
-      "bttsYes": 42,
-      "bttsNo": 58,
-      "homeWinBy2Plus": 43,
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 46,
+      "bttsNo": 54,
+      "homeWinBy2Plus": 46,
       "awayWinBy2Plus": 3,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.62,
+      "lowScoreDraw": 19,
+      "expectedTotalGoals": 2.86,
       "totalGoalsLean": "大小球均衡",
-      "bttsLean": "至少一方零封",
+      "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        66,
-        25,
+        68,
+        23,
         9
       ],
       "market": null,
       "blended": [
-        66,
-        25,
+        68,
+        23,
         9
       ],
       "blendWeight": 0,
@@ -9587,9 +9616,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -9662,10 +9691,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.99,
-      "away": 0.63
+      "home": 2.18,
+      "away": 0.69
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "ger-cuw-25",
       "date": "2026-06-15",
@@ -9997,7 +10026,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-14",
       "rawTime": "15:00 UTC-5",
       "homeName": "Netherlands",
@@ -10006,35 +10035,35 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      30,
-      39,
-      31
+      32,
+      36,
+      32
     ],
-    "confidence": 65,
+    "confidence": 61,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 2-2。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "1-1",
-        "chance": 18
+        "chance": 17
       },
       {
         "score": "0-0",
         "chance": 10
       },
       {
-        "score": "2-2",
+        "score": "1-2",
         "chance": 8
       },
       {
-        "score": "1-2",
-        "chance": 8
+        "score": "2-1",
+        "chance": 7
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 28,
+        "chance": 27,
         "examples": [
           "1-1",
           "0-0"
@@ -10042,7 +10071,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 18,
+        "chance": 19,
         "examples": [
           "1-2",
           "0-1",
@@ -10051,7 +10080,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 17,
+        "chance": 19,
         "examples": [
           "2-1",
           "1-0",
@@ -10071,7 +10100,7 @@ window.MATCHES = [
       },
       {
         "label": "主队不败低比分",
-        "chance": 48,
+        "chance": 49,
         "examples": [
           "1-1",
           "0-0",
@@ -10079,24 +10108,24 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "客队胜出覆盖",
-        "chance": 31,
+        "label": "主队胜出覆盖",
+        "chance": 32,
         "examples": [
-          "1-2",
-          "0-1",
-          "0-2"
+          "2-1",
+          "1-0",
+          "2-0"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 51,
-      "under25": 49,
-      "bttsYes": 63,
-      "bttsNo": 37,
-      "homeWinBy2Plus": 15,
+      "over25": 50,
+      "under25": 50,
+      "bttsYes": 59,
+      "bttsNo": 41,
+      "homeWinBy2Plus": 16,
       "awayWinBy2Plus": 15,
-      "lowScoreDraw": 28,
-      "expectedTotalGoals": 2.91,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 2.76,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
@@ -10104,15 +10133,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        30,
-        39,
-        31
+        32,
+        36,
+        32
       ],
       "market": null,
       "blended": [
-        30,
-        39,
-        31
+        32,
+        36,
+        32
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -10694,9 +10723,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -10769,10 +10798,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.52,
-      "away": 1.4
+      "home": 1.4,
+      "away": 1.36
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "ned-jpn-31",
       "date": "2026-06-15",
@@ -11093,7 +11122,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-14",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ivory Coast",
@@ -11102,35 +11131,35 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      33,
-      42,
-      25
+      35,
+      37,
+      28
     ],
-    "confidence": 66,
+    "confidence": 61,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-0。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "1-1",
-        "chance": 20
+        "chance": 18
       },
       {
         "score": "0-0",
-        "chance": 15
+        "chance": 13
       },
       {
         "score": "1-0",
-        "chance": 8
+        "chance": 9
       },
       {
         "score": "2-1",
-        "chance": 7
+        "chance": 8
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 35,
+        "chance": 31,
         "examples": [
           "1-1",
           "0-0"
@@ -11138,7 +11167,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 21,
+        "chance": 24,
         "examples": [
           "1-0",
           "2-1",
@@ -11147,7 +11176,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 18,
+        "chance": 20,
         "examples": [
           "0-1",
           "1-2",
@@ -11158,7 +11187,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 59,
+        "chance": 57,
         "examples": [
           "1-1",
           "0-0",
@@ -11167,7 +11196,7 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 54,
+        "chance": 52,
         "examples": [
           "1-1",
           "0-0",
@@ -11175,23 +11204,24 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "低比分平局",
+        "label": "主队胜出覆盖",
         "chance": 35,
         "examples": [
-          "1-1",
-          "0-0"
+          "1-0",
+          "2-1",
+          "2-0"
         ]
       }
     ],
     "expandedMarkets": {
       "over25": 40,
       "under25": 60,
-      "bttsYes": 53,
-      "bttsNo": 47,
+      "bttsYes": 51,
+      "bttsNo": 49,
       "homeWinBy2Plus": 16,
-      "awayWinBy2Plus": 10,
-      "lowScoreDraw": 35,
-      "expectedTotalGoals": 2.43,
+      "awayWinBy2Plus": 12,
+      "lowScoreDraw": 31,
+      "expectedTotalGoals": 2.36,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "中"
@@ -11199,15 +11229,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        33,
-        42,
-        25
+        35,
+        37,
+        28
       ],
       "market": null,
       "blended": [
-        33,
-        42,
-        25
+        35,
+        37,
+        28
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -11688,9 +11718,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11763,10 +11793,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.37,
-      "away": 1.07
+      "home": 1.25,
+      "away": 1.11
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "civ-ecu-26",
       "date": "2026-06-15",
@@ -12099,7 +12129,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-14",
       "rawTime": "20:00 UTC-6",
       "homeName": "Sweden",
@@ -12108,11 +12138,11 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      35,
+      37,
       40,
-      25
+      23
     ],
-    "confidence": 64,
+    "confidence": 62,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 5-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -12122,21 +12152,21 @@ window.MATCHES = [
       },
       {
         "score": "0-0",
-        "chance": 17
+        "chance": 18
       },
       {
         "score": "1-0",
-        "chance": 11
+        "chance": 12
       },
       {
         "score": "0-1",
-        "chance": 9
+        "chance": 8
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 35,
+        "chance": 36,
         "examples": [
           "1-1",
           "0-0"
@@ -12144,7 +12174,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 26,
+        "chance": 27,
         "examples": [
           "1-0",
           "2-0",
@@ -12153,7 +12183,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 19,
+        "chance": 18,
         "examples": [
           "0-1",
           "1-2",
@@ -12164,7 +12194,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 64,
+        "chance": 66,
         "examples": [
           "1-1",
           "0-0",
@@ -12173,7 +12203,7 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 56,
+        "chance": 55,
         "examples": [
           "1-1",
           "0-0",
@@ -12182,7 +12212,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 35,
+        "chance": 36,
         "examples": [
           "1-1",
           "0-0"
@@ -12190,30 +12220,30 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 33,
-      "under25": 67,
-      "bttsYes": 45,
-      "bttsNo": 55,
-      "homeWinBy2Plus": 16,
-      "awayWinBy2Plus": 10,
-      "lowScoreDraw": 35,
-      "expectedTotalGoals": 2.09,
+      "over25": 32,
+      "under25": 68,
+      "bttsYes": 44,
+      "bttsNo": 56,
+      "homeWinBy2Plus": 17,
+      "awayWinBy2Plus": 8,
+      "lowScoreDraw": 36,
+      "expectedTotalGoals": 2.05,
       "totalGoalsLean": "小于2.5球",
-      "bttsLean": "双方进球均衡",
+      "bttsLean": "至少一方零封",
       "upsetRisk": "中"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        35,
+        37,
         40,
-        25
+        23
       ],
       "market": null,
       "blended": [
-        35,
+        37,
         40,
-        25
+        23
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -12786,9 +12816,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -12861,10 +12891,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.14,
-      "away": 0.94
+      "home": 1.18,
+      "away": 0.87
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "swe-tun-32",
       "date": "2026-06-15",
@@ -13186,7 +13216,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -13205,11 +13235,11 @@ window.MATCHES = [
     "scoreOdds": [
       {
         "score": "1-0",
-        "chance": 17
+        "chance": 18
       },
       {
         "score": "0-0",
-        "chance": 15
+        "chance": 16
       },
       {
         "score": "2-0",
@@ -13223,7 +13253,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 39,
+        "chance": 40,
         "examples": [
           "1-0",
           "2-0",
@@ -13232,7 +13262,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 28,
+        "chance": 29,
         "examples": [
           "0-0",
           "1-1"
@@ -13251,7 +13281,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 76,
+        "chance": 77,
         "examples": [
           "1-0",
           "0-0",
@@ -13269,7 +13299,7 @@ window.MATCHES = [
       },
       {
         "label": "主队优势胜",
-        "chance": 36,
+        "chance": 35,
         "examples": [
           "2-0",
           "3-0",
@@ -13278,14 +13308,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 34,
-      "under25": 66,
-      "bttsYes": 34,
-      "bttsNo": 66,
-      "homeWinBy2Plus": 35,
+      "over25": 33,
+      "under25": 67,
+      "bttsYes": 33,
+      "bttsNo": 67,
+      "homeWinBy2Plus": 34,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 28,
-      "expectedTotalGoals": 2.12,
+      "lowScoreDraw": 29,
+      "expectedTotalGoals": 2.06,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -13398,7 +13428,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -13651,8 +13681,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
@@ -13660,13 +13696,13 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         },
         {
-          "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-          "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT"
+          "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+          "pubDate": "Wed, 9 Dec 2026 10:33:36 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -13794,22 +13830,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-              "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT",
-              "description": "11 goals, 10 scorers, three comebacks and a 99th-minute winner, this was the most absurd end to the most absurd evening anyone ever experienced For a moment José David Martínez was the most unpopular man in all of Spain, but it turned out he was in on it too. Born in Águilas on the Murcian sea, now aged 33 and a referee by trade, at 10.54pm on Sunday he stood at the edge of the pitch at the Metropolitano where 67,006 people came but many more will one day say they had and raised the board, telling the world the time of their lives was nearly up. There was a nine on it, which was a lot but nowhere near enough. Nine? They could have carried on for 90, would have carried on for ever. Not the men out there – it was a wonder they could still walk – but everyone else, please . Instead, this proved perfect, the fourth official extending them exactly the time needed for the most absurd end to the most absurd evening anyone had experienced, part of the plan. Only you couldn’t plan this, couldn’t make it up and if you tried no one would believe you, which is why football out-films film. The Odyssey was on Movistar on Sunday night; switch over for twice the epic, and there too was Troy. Third v fourth, Atlético Madrid v Real Betis, was always going to be good; this , whatever this was, was ridiculous. A football match with 10 goals from 10 players and three comebacks, where Atlético led 2-0, Betis led 4-2 and Atlético led 5-4. Where, by the time Martínez stood, it was 5-5, already the silliest thing you’ve seen. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13882,10 +13908,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.61,
-      "away": 0.51
+      "home": 1.57,
+      "away": 0.5
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "esp-cpv-43",
       "date": "2026-06-16",
@@ -14217,7 +14243,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -14226,16 +14252,16 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      54,
-      28,
-      18
+      57,
+      27,
+      16
     ],
-    "confidence": 74,
+    "confidence": 76,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
-        "score": "2-1",
+        "score": "2-0",
         "chance": 10
       },
       {
@@ -14243,8 +14269,8 @@ window.MATCHES = [
         "chance": 13
       },
       {
-        "score": "2-0",
-        "chance": 9
+        "score": "2-1",
+        "chance": 10
       },
       {
         "score": "3-1",
@@ -14254,10 +14280,10 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 26,
+        "chance": 28,
         "examples": [
-          "2-1",
           "2-0",
+          "2-1",
           "1-0"
         ]
       },
@@ -14271,52 +14297,52 @@ window.MATCHES = [
       },
       {
         "label": "主队大胜",
-        "chance": 16,
+        "chance": 17,
         "examples": [
           "3-0",
-          "4-1",
-          "4-0"
+          "4-0",
+          "4-1"
         ]
       }
     ],
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 52,
+        "chance": 54,
         "examples": [
           "1-1",
-          "2-1",
-          "2-0"
+          "2-0",
+          "2-1"
         ]
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 54,
+        "chance": 57,
         "examples": [
-          "2-1",
           "2-0",
+          "2-1",
           "1-0"
         ]
       },
       {
         "label": "主队优势胜",
-        "chance": 37,
+        "chance": 39,
         "examples": [
           "2-0",
-          "3-1",
-          "3-0"
+          "3-0",
+          "3-1"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 57,
-      "under25": 43,
-      "bttsYes": 59,
-      "bttsNo": 41,
-      "homeWinBy2Plus": 33,
-      "awayWinBy2Plus": 7,
+      "over25": 56,
+      "under25": 44,
+      "bttsYes": 56,
+      "bttsNo": 44,
+      "homeWinBy2Plus": 35,
+      "awayWinBy2Plus": 6,
       "lowScoreDraw": 20,
-      "expectedTotalGoals": 3.04,
+      "expectedTotalGoals": 2.97,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -14324,15 +14350,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        54,
-        28,
-        18
+        57,
+        27,
+        16
       ],
       "market": null,
       "blended": [
-        54,
-        28,
-        18
+        57,
+        27,
+        16
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -14908,9 +14934,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -14983,10 +15009,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.95,
-      "away": 1.09
+      "home": 1.97,
+      "away": 0.99
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "bel-egy-37",
       "date": "2026-06-16",
@@ -15318,7 +15344,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-4",
       "homeName": "Saudi Arabia",
@@ -15328,10 +15354,10 @@ window.MATCHES = [
     "modelVersionLabel": "第三版模型",
     "probabilities": [
       14,
-      44,
-      42
+      48,
+      38
     ],
-    "confidence": 64,
+    "confidence": 70,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -15340,22 +15366,22 @@ window.MATCHES = [
         "chance": 27
       },
       {
-        "score": "0-1",
+        "score": "1-1",
         "chance": 18
       },
       {
-        "score": "1-1",
+        "score": "0-1",
         "chance": 15
       },
       {
         "score": "0-2",
-        "chance": 10
+        "chance": 9
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 42,
+        "chance": 45,
         "examples": [
           "0-0",
           "1-1"
@@ -15363,7 +15389,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 34,
+        "chance": 29,
         "examples": [
           "0-1",
           "0-2",
@@ -15383,16 +15409,16 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "客队不败低比分",
-        "chance": 80,
+        "chance": 79,
         "examples": [
           "0-0",
-          "0-1",
-          "1-1"
+          "1-1",
+          "0-1"
         ]
       },
       {
         "label": "主队不败低比分",
-        "chance": 55,
+        "chance": 58,
         "examples": [
           "0-0",
           "1-1",
@@ -15401,7 +15427,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 42,
+        "chance": 45,
         "examples": [
           "0-0",
           "1-1"
@@ -15409,14 +15435,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 19,
-      "under25": 81,
-      "bttsYes": 29,
-      "bttsNo": 71,
-      "homeWinBy2Plus": 3,
-      "awayWinBy2Plus": 18,
-      "lowScoreDraw": 42,
-      "expectedTotalGoals": 1.55,
+      "over25": 21,
+      "under25": 79,
+      "bttsYes": 33,
+      "bttsNo": 67,
+      "homeWinBy2Plus": 4,
+      "awayWinBy2Plus": 17,
+      "lowScoreDraw": 45,
+      "expectedTotalGoals": 1.7,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -15425,14 +15451,14 @@ window.MATCHES = [
       "status": "no-match",
       "modelOnly": [
         14,
-        44,
-        42
+        48,
+        38
       ],
       "market": null,
       "blended": [
         14,
-        44,
-        42
+        48,
+        38
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -16005,9 +16031,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -16080,10 +16106,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 0.51,
-      "away": 1.04
+      "home": 0.54,
+      "away": 1.16
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "ksa-uru-44",
       "date": "2026-06-16",
@@ -16415,7 +16441,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-7",
       "homeName": "Iran",
@@ -16424,8 +16450,8 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      62,
-      29,
+      61,
+      30,
       9
     ],
     "confidence": 76,
@@ -16434,7 +16460,7 @@ window.MATCHES = [
     "scoreOdds": [
       {
         "score": "1-0",
-        "chance": 15
+        "chance": 16
       },
       {
         "score": "2-0",
@@ -16442,7 +16468,7 @@ window.MATCHES = [
       },
       {
         "score": "0-0",
-        "chance": 13
+        "chance": 14
       },
       {
         "score": "1-1",
@@ -16452,7 +16478,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 38,
+        "chance": 39,
         "examples": [
           "1-0",
           "2-0",
@@ -16461,7 +16487,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 26,
+        "chance": 27,
         "examples": [
           "0-0",
           "1-1"
@@ -16469,7 +16495,7 @@ window.MATCHES = [
       },
       {
         "label": "主队大胜",
-        "chance": 17,
+        "chance": 16,
         "examples": [
           "3-0",
           "4-0",
@@ -16480,7 +16506,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 72,
+        "chance": 74,
         "examples": [
           "1-0",
           "2-0",
@@ -16489,7 +16515,7 @@ window.MATCHES = [
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 62,
+        "chance": 61,
         "examples": [
           "1-0",
           "2-0",
@@ -16498,7 +16524,7 @@ window.MATCHES = [
       },
       {
         "label": "主队优势胜",
-        "chance": 39,
+        "chance": 37,
         "examples": [
           "2-0",
           "3-0",
@@ -16507,14 +16533,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 39,
-      "under25": 61,
-      "bttsYes": 38,
-      "bttsNo": 62,
-      "homeWinBy2Plus": 37,
+      "over25": 36,
+      "under25": 64,
+      "bttsYes": 36,
+      "bttsNo": 64,
+      "homeWinBy2Plus": 36,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 26,
-      "expectedTotalGoals": 2.3,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 2.19,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -16522,14 +16548,14 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        62,
-        29,
+        61,
+        30,
         9
       ],
       "market": null,
       "blended": [
-        62,
-        29,
+        61,
+        30,
         9
       ],
       "blendWeight": 0,
@@ -17103,9 +17129,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -17178,10 +17204,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.74,
-      "away": 0.56
+      "home": 1.67,
+      "away": 0.53
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "irn-nzl-38",
       "date": "2026-06-16",
@@ -17513,7 +17539,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-16",
       "rawTime": "15:00 UTC-4",
       "homeName": "France",
@@ -17522,44 +17548,44 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      57,
-      27,
-      16
+      59,
+      26,
+      15
     ],
     "confidence": 76,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 3-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
-        "score": "2-1",
-        "chance": 10
-      },
-      {
-        "score": "1-1",
-        "chance": 13
-      },
-      {
         "score": "2-0",
         "chance": 10
       },
       {
+        "score": "1-1",
+        "chance": 12
+      },
+      {
+        "score": "2-1",
+        "chance": 10
+      },
+      {
         "score": "3-1",
-        "chance": 6
+        "chance": 7
       }
     ],
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 27,
+        "chance": 28,
         "examples": [
-          "2-1",
           "2-0",
+          "2-1",
           "1-0"
         ]
       },
       {
         "label": "低比分平局",
-        "chance": 20,
+        "chance": 19,
         "examples": [
           "1-1",
           "0-0"
@@ -17567,52 +17593,52 @@ window.MATCHES = [
       },
       {
         "label": "主队大胜",
-        "chance": 18,
+        "chance": 19,
         "examples": [
           "3-0",
-          "4-1",
-          "4-0"
+          "4-0",
+          "4-1"
         ]
       }
     ],
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 53,
+        "chance": 54,
         "examples": [
           "1-1",
-          "2-1",
-          "2-0"
+          "2-0",
+          "2-1"
         ]
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 57,
+        "chance": 59,
         "examples": [
-          "2-1",
           "2-0",
+          "2-1",
           "1-0"
         ]
       },
       {
         "label": "主队优势胜",
-        "chance": 39,
+        "chance": 41,
         "examples": [
           "2-0",
-          "3-1",
-          "3-0"
+          "3-0",
+          "3-1"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 57,
-      "under25": 43,
+      "over25": 58,
+      "under25": 42,
       "bttsYes": 57,
       "bttsNo": 43,
-      "homeWinBy2Plus": 35,
+      "homeWinBy2Plus": 37,
       "awayWinBy2Plus": 6,
-      "lowScoreDraw": 20,
-      "expectedTotalGoals": 3.02,
+      "lowScoreDraw": 19,
+      "expectedTotalGoals": 3.03,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -17620,15 +17646,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        57,
-        27,
-        16
+        59,
+        26,
+        15
       ],
       "market": null,
       "blended": [
-        57,
-        27,
-        16
+        59,
+        26,
+        15
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -18201,9 +18227,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -18276,10 +18302,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 2,
-      "away": 1.02
+      "home": 2.05,
+      "away": 0.98
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "fra-sen-49",
       "date": "2026-06-17",
@@ -18611,7 +18637,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-16",
       "rawTime": "18:00 UTC-4",
       "homeName": "Iraq",
@@ -18621,24 +18647,24 @@ window.MATCHES = [
     "modelVersionLabel": "第三版模型",
     "probabilities": [
       14,
-      41,
-      45
+      43,
+      43
     ],
-    "confidence": 65,
+    "confidence": 62,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-4。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
-        "score": "0-1",
-        "chance": 10
-      },
-      {
         "score": "1-1",
-        "chance": 19
+        "chance": 20
       },
       {
         "score": "0-0",
-        "chance": 16
+        "chance": 18
+      },
+      {
+        "score": "0-1",
+        "chance": 11
       },
       {
         "score": "0-2",
@@ -18648,7 +18674,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 35,
+        "chance": 38,
         "examples": [
           "1-1",
           "0-0"
@@ -18664,19 +18690,19 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "客队大胜",
+        "label": "主队小胜",
         "chance": 11,
         "examples": [
-          "0-3",
-          "0-4",
-          "1-4"
+          "1-0",
+          "2-1",
+          "2-0"
         ]
       }
     ],
     "scoreScenarios": [
       {
         "label": "客队不败低比分",
-        "chance": 68,
+        "chance": 70,
         "examples": [
           "1-1",
           "0-0",
@@ -18685,7 +18711,7 @@ window.MATCHES = [
       },
       {
         "label": "主队不败低比分",
-        "chance": 47,
+        "chance": 50,
         "examples": [
           "1-1",
           "0-0",
@@ -18694,7 +18720,7 @@ window.MATCHES = [
       },
       {
         "label": "客队胜出覆盖",
-        "chance": 45,
+        "chance": 43,
         "examples": [
           "0-1",
           "0-2",
@@ -18703,30 +18729,30 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 37,
-      "under25": 63,
-      "bttsYes": 47,
-      "bttsNo": 53,
+      "over25": 34,
+      "under25": 66,
+      "bttsYes": 45,
+      "bttsNo": 55,
       "homeWinBy2Plus": 4,
-      "awayWinBy2Plus": 26,
-      "lowScoreDraw": 35,
-      "expectedTotalGoals": 2.38,
+      "awayWinBy2Plus": 24,
+      "lowScoreDraw": 38,
+      "expectedTotalGoals": 2.26,
       "totalGoalsLean": "小于2.5球",
-      "bttsLean": "双方进球均衡",
+      "bttsLean": "至少一方零封",
       "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
         14,
-        31,
-        55
+        33,
+        53
       ],
       "market": null,
       "blended": [
         14,
-        41,
-        45
+        43,
+        43
       ],
       "blendWeight": 0,
       "drawGuardApplied": true,
@@ -19299,9 +19325,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -19374,10 +19400,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 0.74,
-      "away": 1.64
+      "home": 0.7,
+      "away": 1.56
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "irq-nor-50",
       "date": "2026-06-17",
@@ -19709,7 +19735,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-16",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -19718,16 +19744,16 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      54,
+      56,
       28,
-      18
+      16
     ],
-    "confidence": 74,
+    "confidence": 76,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 3-0。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
-        "score": "2-1",
+        "score": "2-0",
         "chance": 10
       },
       {
@@ -19735,27 +19761,27 @@ window.MATCHES = [
         "chance": 13
       },
       {
-        "score": "2-0",
-        "chance": 9
+        "score": "2-1",
+        "chance": 10
       },
       {
-        "score": "3-1",
-        "chance": 6
+        "score": "1-0",
+        "chance": 9
       }
     ],
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 27,
+        "chance": 29,
         "examples": [
-          "2-1",
           "2-0",
+          "2-1",
           "1-0"
         ]
       },
       {
         "label": "低比分平局",
-        "chance": 21,
+        "chance": 22,
         "examples": [
           "1-1",
           "0-0"
@@ -19763,68 +19789,68 @@ window.MATCHES = [
       },
       {
         "label": "主队大胜",
-        "chance": 15,
+        "chance": 16,
         "examples": [
           "3-0",
-          "4-1",
-          "4-0"
+          "4-0",
+          "4-1"
         ]
       }
     ],
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 54,
+        "chance": 57,
         "examples": [
           "1-1",
-          "2-1",
-          "2-0"
+          "2-0",
+          "2-1"
         ]
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 54,
+        "chance": 56,
         "examples": [
-          "2-1",
           "2-0",
+          "2-1",
           "1-0"
         ]
       },
       {
         "label": "主队优势胜",
-        "chance": 36,
+        "chance": 38,
         "examples": [
           "2-0",
-          "3-1",
-          "3-0"
+          "3-0",
+          "3-1"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 55,
-      "under25": 45,
-      "bttsYes": 57,
-      "bttsNo": 43,
-      "homeWinBy2Plus": 33,
-      "awayWinBy2Plus": 7,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.94,
-      "totalGoalsLean": "大于2.5球",
-      "bttsLean": "双方进球",
+      "over25": 53,
+      "under25": 47,
+      "bttsYes": 54,
+      "bttsNo": 46,
+      "homeWinBy2Plus": 34,
+      "awayWinBy2Plus": 6,
+      "lowScoreDraw": 22,
+      "expectedTotalGoals": 2.85,
+      "totalGoalsLean": "大小球均衡",
+      "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        54,
+        56,
         28,
-        18
+        16
       ],
       "market": null,
       "blended": [
-        54,
+        56,
         28,
-        18
+        16
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -19921,7 +19947,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -20152,9 +20178,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -20171,19 +20197,10 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -20406,22 +20423,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20494,10 +20501,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.9,
-      "away": 1.04
+      "home": 1.91,
+      "away": 0.94
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "arg-alg-55",
       "date": "2026-06-17",
@@ -20829,7 +20836,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-16",
       "rawTime": "21:00 UTC-7",
       "homeName": "Austria",
@@ -20838,8 +20845,8 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      64,
-      27,
+      63,
+      28,
       9
     ],
     "confidence": 76,
@@ -20847,43 +20854,43 @@ window.MATCHES = [
     "summary": "外部数据源显示本场已完场，最终比分 3-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
-        "score": "2-0",
-        "chance": 14
+        "score": "1-0",
+        "chance": 15
       },
       {
-        "score": "1-0",
-        "chance": 14
+        "score": "2-0",
+        "chance": 15
+      },
+      {
+        "score": "0-0",
+        "chance": 13
       },
       {
         "score": "1-1",
         "chance": 12
-      },
-      {
-        "score": "0-0",
-        "chance": 11
       }
     ],
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 37,
+        "chance": 38,
         "examples": [
-          "2-0",
           "1-0",
+          "2-0",
           "2-1"
         ]
       },
       {
         "label": "低比分平局",
-        "chance": 24,
+        "chance": 25,
         "examples": [
-          "1-1",
-          "0-0"
+          "0-0",
+          "1-1"
         ]
       },
       {
         "label": "主队大胜",
-        "chance": 19,
+        "chance": 18,
         "examples": [
           "3-0",
           "4-0",
@@ -20894,25 +20901,25 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 70,
+        "chance": 72,
         "examples": [
-          "2-0",
           "1-0",
-          "1-1"
+          "2-0",
+          "0-0"
         ]
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 64,
+        "chance": 63,
         "examples": [
-          "2-0",
           "1-0",
+          "2-0",
           "3-0"
         ]
       },
       {
         "label": "主队优势胜",
-        "chance": 42,
+        "chance": 40,
         "examples": [
           "2-0",
           "3-0",
@@ -20921,14 +20928,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 43,
-      "under25": 57,
-      "bttsYes": 40,
-      "bttsNo": 60,
-      "homeWinBy2Plus": 40,
+      "over25": 40,
+      "under25": 60,
+      "bttsYes": 38,
+      "bttsNo": 62,
+      "homeWinBy2Plus": 38,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 24,
-      "expectedTotalGoals": 2.45,
+      "lowScoreDraw": 25,
+      "expectedTotalGoals": 2.32,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -20936,14 +20943,14 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        64,
-        27,
+        63,
+        28,
         9
       ],
       "market": null,
       "blended": [
-        64,
-        27,
+        63,
+        28,
         9
       ],
       "blendWeight": 0,
@@ -21517,9 +21524,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -21592,10 +21599,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.86,
-      "away": 0.59
+      "home": 1.76,
+      "away": 0.56
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "aut-jor-56",
       "date": "2026-06-17",
@@ -21929,7 +21936,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-17",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -21938,52 +21945,52 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      60,
-      29,
-      11
+      46,
+      41,
+      13
     ],
-    "confidence": 76,
+    "confidence": 66,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
-        "score": "2-0",
-        "chance": 13
+        "score": "1-0",
+        "chance": 11
       },
       {
         "score": "1-1",
-        "chance": 13
-      },
-      {
-        "score": "1-0",
-        "chance": 13
+        "chance": 19
       },
       {
         "score": "0-0",
-        "chance": 12
+        "chance": 17
+      },
+      {
+        "score": "2-0",
+        "chance": 10
       }
     ],
     "scoreBands": [
       {
-        "label": "主队小胜",
-        "chance": 35,
-        "examples": [
-          "2-0",
-          "1-0",
-          "2-1"
-        ]
-      },
-      {
         "label": "低比分平局",
-        "chance": 25,
+        "chance": 36,
         "examples": [
           "1-1",
           "0-0"
         ]
       },
       {
+        "label": "主队小胜",
+        "chance": 28,
+        "examples": [
+          "1-0",
+          "2-0",
+          "2-1"
+        ]
+      },
+      {
         "label": "主队大胜",
-        "chance": 17,
+        "chance": 12,
         "examples": [
           "3-0",
           "4-0",
@@ -21994,41 +22001,41 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 68,
+        "chance": 70,
         "examples": [
           "1-1",
-          "2-0",
+          "0-0",
           "1-0"
         ]
       },
       {
-        "label": "主队胜出覆盖",
-        "chance": 60,
+        "label": "客队不败低比分",
+        "chance": 47,
         "examples": [
-          "2-0",
-          "1-0",
-          "2-1"
+          "1-1",
+          "0-0",
+          "0-1"
         ]
       },
       {
-        "label": "主队优势胜",
-        "chance": 38,
+        "label": "主队胜出覆盖",
+        "chance": 46,
         "examples": [
+          "1-0",
           "2-0",
-          "3-0",
-          "3-1"
+          "2-1"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 43,
-      "under25": 57,
-      "bttsYes": 43,
-      "bttsNo": 57,
-      "homeWinBy2Plus": 36,
-      "awayWinBy2Plus": 3,
-      "lowScoreDraw": 25,
-      "expectedTotalGoals": 2.46,
+      "over25": 36,
+      "under25": 64,
+      "bttsYes": 45,
+      "bttsNo": 55,
+      "homeWinBy2Plus": 26,
+      "awayWinBy2Plus": 4,
+      "lowScoreDraw": 36,
+      "expectedTotalGoals": 2.33,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -22036,21 +22043,21 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        60,
-        29,
-        11
+        56,
+        31,
+        13
       ],
       "market": null,
       "blended": [
-        60,
-        29,
-        11
+        46,
+        41,
+        13
       ],
       "blendWeight": 0,
-      "drawGuardApplied": false,
-      "drawGuardReason": null,
+      "drawGuardApplied": true,
+      "drawGuardReason": "低总进球 + 平局概率接近热门方向，模型将平局作为主方向保护。",
       "deltas": null,
-      "summary": "暂无可用市场概率，模型未进行赔率校准。"
+      "summary": "暂无可用市场概率，模型未进行赔率校准。已触发低进球僵局保护。"
     },
     "motivation": {
       "phase": "group",
@@ -22620,9 +22627,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -22695,10 +22702,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.78,
+      "home": 1.65,
       "away": 0.68
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "por-cod-61",
       "date": "2026-06-18",
@@ -23033,7 +23040,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-17",
       "rawTime": "15:00 UTC-5",
       "homeName": "England",
@@ -23042,11 +23049,11 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      38,
-      42,
-      20
+      36,
+      43,
+      21
     ],
-    "confidence": 64,
+    "confidence": 65,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 4-2。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -23070,7 +23077,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 36,
+        "chance": 37,
         "examples": [
           "1-1",
           "0-0"
@@ -23078,7 +23085,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 25,
+        "chance": 24,
         "examples": [
           "1-0",
           "2-0",
@@ -23087,7 +23094,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 15,
+        "chance": 16,
         "examples": [
           "0-1",
           "1-2",
@@ -23107,7 +23114,7 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 52,
+        "chance": 54,
         "examples": [
           "1-1",
           "0-0",
@@ -23115,24 +23122,23 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "主队胜出覆盖",
-        "chance": 38,
+        "label": "低比分平局",
+        "chance": 37,
         "examples": [
-          "1-0",
-          "2-0",
-          "2-1"
+          "1-1",
+          "0-0"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 37,
-      "under25": 63,
+      "over25": 36,
+      "under25": 64,
       "bttsYes": 50,
       "bttsNo": 50,
-      "homeWinBy2Plus": 20,
-      "awayWinBy2Plus": 7,
-      "lowScoreDraw": 36,
-      "expectedTotalGoals": 2.34,
+      "homeWinBy2Plus": 18,
+      "awayWinBy2Plus": 8,
+      "lowScoreDraw": 37,
+      "expectedTotalGoals": 2.31,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -23140,15 +23146,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        38,
-        42,
-        20
+        36,
+        43,
+        21
       ],
       "market": null,
       "blended": [
-        38,
-        42,
-        20
+        36,
+        43,
+        21
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -23234,10 +23240,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 50,
-        "awayScore": 50,
+        "homeScore": 48,
+        "awayScore": 48,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 1 条。"
       },
       {
         "name": "赔率市场",
@@ -23245,7 +23251,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -23481,11 +23487,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 50,
-        "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "homeScore": 48,
+        "awayScore": 48,
+        "goalLift": -0.06,
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 1 条。"
       }
     },
     "marketSignals": {
@@ -23498,22 +23504,34 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 4,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
+        {
+          "title": "Barry pens open letter on how football coaches can drive social change",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT"
+        },
+        {
+          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
+        },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
           "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT"
-        },
-        {
-          "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
-          "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -23526,9 +23544,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "英格兰",
@@ -23721,19 +23739,48 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
+            {
+              "title": "Barry pens open letter on how football coaches can drive social change",
+              "source": "feeds.bbci.co.uk",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT",
+              "description": "England assistant coach Anthony Barry writes an open letter to support a new charity detailing how he believes grassroots football coaches can drive positive social change.",
+              "bodyText": "",
+              "bodyError": ""
+            },
             {
               "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
               "source": "www.theguardian.com",
@@ -23746,9 +23793,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -23794,7 +23841,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -23821,10 +23868,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.43,
+      "home": 1.41,
       "away": 0.91
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "eng-cro-67",
       "date": "2026-06-18",
@@ -24156,7 +24203,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-17",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ghana",
@@ -24165,17 +24212,17 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      19,
-      44,
-      37
+      18,
+      42,
+      40
     ],
-    "confidence": 66,
+    "confidence": 63,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-0。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "0-0",
-        "chance": 25
+        "chance": 23
       },
       {
         "score": "1-1",
@@ -24186,14 +24233,14 @@ window.MATCHES = [
         "chance": 16
       },
       {
-        "score": "1-0",
-        "chance": 9
+        "score": "0-2",
+        "chance": 10
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 42,
+        "chance": 39,
         "examples": [
           "0-0",
           "1-1"
@@ -24201,7 +24248,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 30,
+        "chance": 31,
         "examples": [
           "0-1",
           "0-2",
@@ -24210,7 +24257,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 17,
+        "chance": 16,
         "examples": [
           "1-0",
           "2-1",
@@ -24230,7 +24277,7 @@ window.MATCHES = [
       },
       {
         "label": "主队不败低比分",
-        "chance": 59,
+        "chance": 56,
         "examples": [
           "0-0",
           "1-1",
@@ -24239,7 +24286,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 42,
+        "chance": 39,
         "examples": [
           "0-0",
           "1-1"
@@ -24247,14 +24294,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 21,
-      "under25": 79,
-      "bttsYes": 33,
-      "bttsNo": 67,
+      "over25": 23,
+      "under25": 77,
+      "bttsYes": 34,
+      "bttsNo": 66,
       "homeWinBy2Plus": 5,
-      "awayWinBy2Plus": 15,
-      "lowScoreDraw": 42,
-      "expectedTotalGoals": 1.63,
+      "awayWinBy2Plus": 17,
+      "lowScoreDraw": 39,
+      "expectedTotalGoals": 1.72,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -24262,15 +24309,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        19,
-        44,
-        37
+        18,
+        42,
+        40
       ],
       "market": null,
       "blended": [
-        19,
-        44,
-        37
+        18,
+        42,
+        40
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -24846,9 +24893,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -24921,10 +24968,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 0.63,
-      "away": 1
+      "home": 0.64,
+      "away": 1.08
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "gha-pan-68",
       "date": "2026-06-18",
@@ -25257,7 +25304,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-17",
       "rawTime": "20:00 UTC-6",
       "homeName": "Uzbekistan",
@@ -25266,35 +25313,35 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      12,
-      42,
-      46
+      15,
+      46,
+      39
     ],
-    "confidence": 65,
+    "confidence": 66,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-3。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
+      {
+        "score": "0-0",
+        "chance": 22
+      },
+      {
+        "score": "1-1",
+        "chance": 20
+      },
       {
         "score": "0-1",
         "chance": 12
       },
       {
-        "score": "0-0",
-        "chance": 19
-      },
-      {
-        "score": "1-1",
-        "chance": 19
-      },
-      {
         "score": "0-2",
-        "chance": 11
+        "chance": 9
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 38,
+        "chance": 42,
         "examples": [
           "0-0",
           "1-1"
@@ -25302,7 +25349,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 30,
+        "chance": 27,
         "examples": [
           "0-1",
           "0-2",
@@ -25310,12 +25357,12 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "客队大胜",
-        "chance": 11,
+        "label": "主队小胜",
+        "chance": 13,
         "examples": [
-          "0-3",
-          "0-4",
-          "1-4"
+          "1-0",
+          "2-1",
+          "2-0"
         ]
       }
     ],
@@ -25331,7 +25378,7 @@ window.MATCHES = [
       },
       {
         "label": "主队不败低比分",
-        "chance": 48,
+        "chance": 55,
         "examples": [
           "0-0",
           "1-1",
@@ -25340,7 +25387,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 38,
+        "chance": 42,
         "examples": [
           "0-0",
           "1-1"
@@ -25348,14 +25395,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 32,
-      "under25": 68,
+      "over25": 28,
+      "under25": 72,
       "bttsYes": 41,
       "bttsNo": 59,
-      "homeWinBy2Plus": 3,
-      "awayWinBy2Plus": 26,
-      "lowScoreDraw": 38,
-      "expectedTotalGoals": 2.19,
+      "homeWinBy2Plus": 4,
+      "awayWinBy2Plus": 20,
+      "lowScoreDraw": 42,
+      "expectedTotalGoals": 2.03,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -25363,15 +25410,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        12,
-        32,
-        56
+        15,
+        36,
+        49
       ],
       "market": null,
       "blended": [
-        12,
-        42,
-        46
+        15,
+        46,
+        39
       ],
       "blendWeight": 0,
       "drawGuardApplied": true,
@@ -25976,9 +26023,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -26051,10 +26098,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 0.62,
-      "away": 1.57
+      "home": 0.65,
+      "away": 1.38
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "uzb-col-62",
       "date": "2026-06-18",
@@ -26386,7 +26433,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-4",
       "homeName": "Czech Republic",
@@ -26404,34 +26451,34 @@ window.MATCHES = [
     "summary": "外部数据源显示本场已完场，最终比分 1-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
-        "score": "0-0",
-        "chance": 20
-      },
-      {
         "score": "1-1",
         "chance": 18
       },
       {
-        "score": "1-0",
-        "chance": 13
+        "score": "0-0",
+        "chance": 18
       },
       {
-        "score": "0-1",
-        "chance": 9
+        "score": "1-0",
+        "chance": 12
+      },
+      {
+        "score": "2-0",
+        "chance": 8
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 37,
+        "chance": 36,
         "examples": [
-          "0-0",
-          "1-1"
+          "1-1",
+          "0-0"
         ]
       },
       {
         "label": "主队小胜",
-        "chance": 28,
+        "chance": 27,
         "examples": [
           "1-0",
           "2-0",
@@ -26440,7 +26487,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 18,
+        "chance": 17,
         "examples": [
           "0-1",
           "1-2",
@@ -26451,40 +26498,40 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 69,
+        "chance": 66,
         "examples": [
-          "0-0",
           "1-1",
+          "0-0",
           "1-0"
         ]
       },
       {
         "label": "客队不败低比分",
-        "chance": 57,
+        "chance": 55,
         "examples": [
-          "0-0",
           "1-1",
+          "0-0",
           "0-1"
         ]
       },
       {
         "label": "低比分平局",
-        "chance": 37,
+        "chance": 36,
         "examples": [
-          "0-0",
-          "1-1"
+          "1-1",
+          "0-0"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 28,
-      "under25": 72,
-      "bttsYes": 40,
-      "bttsNo": 60,
-      "homeWinBy2Plus": 16,
+      "over25": 32,
+      "under25": 68,
+      "bttsYes": 44,
+      "bttsNo": 56,
+      "homeWinBy2Plus": 17,
       "awayWinBy2Plus": 8,
-      "lowScoreDraw": 37,
-      "expectedTotalGoals": 1.9,
+      "lowScoreDraw": 36,
+      "expectedTotalGoals": 2.06,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "中"
@@ -27076,9 +27123,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27151,10 +27198,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.09,
-      "away": 0.8
+      "home": 1.2,
+      "away": 0.86
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "cze-rsa-3",
       "date": "2026-06-19",
@@ -27486,7 +27533,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -27495,17 +27542,17 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      44,
-      42,
-      14
+      47,
+      41,
+      12
     ],
-    "confidence": 64,
+    "confidence": 67,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 4-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "1-0",
-        "chance": 11
+        "chance": 12
       },
       {
         "score": "1-1",
@@ -27517,13 +27564,13 @@ window.MATCHES = [
       },
       {
         "score": "2-0",
-        "chance": 10
+        "chance": 11
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 37,
+        "chance": 36,
         "examples": [
           "1-1",
           "0-0"
@@ -27531,7 +27578,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 28,
+        "chance": 30,
         "examples": [
           "1-0",
           "2-0",
@@ -27539,19 +27586,19 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "客队小胜",
-        "chance": 11,
+        "label": "主队大胜",
+        "chance": 12,
         "examples": [
-          "0-1",
-          "1-2",
-          "0-2"
+          "3-0",
+          "4-0",
+          "4-1"
         ]
       }
     ],
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 70,
+        "chance": 72,
         "examples": [
           "1-1",
           "0-0",
@@ -27560,7 +27607,7 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 49,
+        "chance": 47,
         "examples": [
           "1-1",
           "0-0",
@@ -27568,22 +27615,23 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "低比分平局",
-        "chance": 37,
+        "label": "主队胜出覆盖",
+        "chance": 47,
         "examples": [
-          "1-1",
-          "0-0"
+          "1-0",
+          "2-0",
+          "2-1"
         ]
       }
     ],
     "expandedMarkets": {
       "over25": 35,
       "under25": 65,
-      "bttsYes": 45,
-      "bttsNo": 55,
-      "homeWinBy2Plus": 25,
-      "awayWinBy2Plus": 4,
-      "lowScoreDraw": 37,
+      "bttsYes": 43,
+      "bttsNo": 57,
+      "homeWinBy2Plus": 27,
+      "awayWinBy2Plus": 3,
+      "lowScoreDraw": 36,
       "expectedTotalGoals": 2.28,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
@@ -27592,15 +27640,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        54,
-        32,
-        14
+        57,
+        31,
+        12
       ],
       "market": null,
       "blended": [
-        44,
-        42,
-        14
+        47,
+        41,
+        12
       ],
       "blendWeight": 0,
       "drawGuardApplied": true,
@@ -28173,9 +28221,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -28248,10 +28296,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.59,
-      "away": 0.69
+      "home": 1.64,
+      "away": 0.64
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "sui-bih-9",
       "date": "2026-06-19",
@@ -28583,7 +28631,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-18",
       "rawTime": "15:00 UTC-7",
       "homeName": "Canada",
@@ -28592,9 +28640,9 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      45,
+      44,
       46,
-      9
+      10
     ],
     "confidence": 64,
     "tag": "已完场",
@@ -28605,11 +28653,11 @@ window.MATCHES = [
         "chance": 27
       },
       {
-        "score": "1-0",
+        "score": "1-1",
         "chance": 17
       },
       {
-        "score": "1-1",
+        "score": "1-0",
         "chance": 16
       },
       {
@@ -28636,28 +28684,28 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "主队大胜",
+        "label": "客队小胜",
         "chance": 9,
         "examples": [
-          "3-0",
-          "4-0",
-          "4-1"
+          "0-1",
+          "1-2",
+          "0-2"
         ]
       }
     ],
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 83,
+        "chance": 81,
         "examples": [
           "0-0",
-          "1-0",
-          "1-1"
+          "1-1",
+          "1-0"
         ]
       },
       {
         "label": "客队不败低比分",
-        "chance": 52,
+        "chance": 53,
         "examples": [
           "0-0",
           "1-1",
@@ -28674,14 +28722,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 21,
-      "under25": 79,
-      "bttsYes": 30,
-      "bttsNo": 70,
-      "homeWinBy2Plus": 23,
+      "over25": 22,
+      "under25": 78,
+      "bttsYes": 31,
+      "bttsNo": 69,
+      "homeWinBy2Plus": 22,
       "awayWinBy2Plus": 2,
       "lowScoreDraw": 44,
-      "expectedTotalGoals": 1.75,
+      "expectedTotalGoals": 1.78,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -28689,15 +28737,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        55,
+        54,
         36,
-        9
+        10
       ],
       "market": null,
       "blended": [
-        45,
+        44,
         46,
-        9
+        10
       ],
       "blendWeight": 0,
       "drawGuardApplied": true,
@@ -29273,9 +29321,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -29348,10 +29396,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.33,
-      "away": 0.42
+      "home": 1.34,
+      "away": 0.44
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "can-qat-10",
       "date": "2026-06-19",
@@ -29672,7 +29720,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-18",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -29682,10 +29730,10 @@ window.MATCHES = [
     "modelVersionLabel": "第三版模型",
     "probabilities": [
       38,
-      41,
-      21
+      42,
+      20
     ],
-    "confidence": 63,
+    "confidence": 64,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-0。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -29695,11 +29743,11 @@ window.MATCHES = [
       },
       {
         "score": "0-0",
-        "chance": 14
+        "chance": 16
       },
       {
         "score": "1-0",
-        "chance": 8
+        "chance": 10
       },
       {
         "score": "2-0",
@@ -29709,7 +29757,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 34,
+        "chance": 36,
         "examples": [
           "1-1",
           "0-0"
@@ -29717,7 +29765,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 23,
+        "chance": 25,
         "examples": [
           "1-0",
           "2-0",
@@ -29728,8 +29776,8 @@ window.MATCHES = [
         "label": "客队小胜",
         "chance": 15,
         "examples": [
-          "1-2",
           "0-1",
+          "1-2",
           "0-2"
         ]
       }
@@ -29737,7 +29785,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 61,
+        "chance": 64,
         "examples": [
           "1-1",
           "0-0",
@@ -29746,11 +29794,11 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 50,
+        "chance": 52,
         "examples": [
           "1-1",
           "0-0",
-          "1-2"
+          "0-1"
         ]
       },
       {
@@ -29764,14 +29812,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 41,
-      "under25": 59,
-      "bttsYes": 53,
-      "bttsNo": 47,
+      "over25": 37,
+      "under25": 63,
+      "bttsYes": 49,
+      "bttsNo": 51,
       "homeWinBy2Plus": 20,
-      "awayWinBy2Plus": 8,
-      "lowScoreDraw": 34,
-      "expectedTotalGoals": 2.5,
+      "awayWinBy2Plus": 7,
+      "lowScoreDraw": 36,
+      "expectedTotalGoals": 2.32,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -29780,14 +29828,14 @@ window.MATCHES = [
       "status": "no-match",
       "modelOnly": [
         38,
-        41,
-        21
+        42,
+        20
       ],
       "market": null,
       "blended": [
         38,
-        41,
-        21
+        42,
+        20
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -29884,7 +29932,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -30137,8 +30185,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
+          "pubDate": "Tue, 08 Dec 2026 22:00:49 GMT"
+        },
         {
           "title": "East Asian football federations back Infantino re-election in blow to Tashima",
           "source": "www.theguardian.com",
@@ -30146,7 +30200,7 @@ window.MATCHES = [
           "pubDate": "Tue, 08 Dec 2026 10:17:31 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -30274,9 +30328,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -30349,10 +30403,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.52,
-      "away": 0.98
+      "home": 1.43,
+      "away": 0.89
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "mex-kor-4",
       "date": "2026-06-19",
@@ -30685,7 +30739,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-19",
       "rawTime": "12:00 UTC-7",
       "homeName": "USA",
@@ -30694,35 +30748,35 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      37,
-      40,
-      23
+      34,
+      41,
+      25
     ],
-    "confidence": 62,
+    "confidence": 65,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 2-0。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "1-1",
-        "chance": 19
+        "chance": 20
       },
       {
         "score": "0-0",
         "chance": 13
       },
       {
-        "score": "1-0",
-        "chance": 8
+        "score": "2-1",
+        "chance": 7
       },
       {
-        "score": "2-1",
+        "score": "1-0",
         "chance": 7
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 32,
+        "chance": 33,
         "examples": [
           "1-1",
           "0-0"
@@ -30730,16 +30784,16 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 22,
+        "chance": 21,
         "examples": [
-          "1-0",
           "2-1",
+          "1-0",
           "2-0"
         ]
       },
       {
         "label": "客队小胜",
-        "chance": 16,
+        "chance": 17,
         "examples": [
           "1-2",
           "0-1",
@@ -30750,16 +30804,16 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 58,
+        "chance": 56,
         "examples": [
           "1-1",
           "0-0",
-          "1-0"
+          "2-1"
         ]
       },
       {
         "label": "客队不败低比分",
-        "chance": 49,
+        "chance": 51,
         "examples": [
           "1-1",
           "0-0",
@@ -30767,12 +30821,11 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "主队胜出覆盖",
-        "chance": 37,
+        "label": "低比分平局",
+        "chance": 33,
         "examples": [
-          "1-0",
-          "2-1",
-          "2-0"
+          "1-1",
+          "0-0"
         ]
       }
     ],
@@ -30781,10 +30834,10 @@ window.MATCHES = [
       "under25": 56,
       "bttsYes": 56,
       "bttsNo": 44,
-      "homeWinBy2Plus": 20,
-      "awayWinBy2Plus": 9,
-      "lowScoreDraw": 32,
-      "expectedTotalGoals": 2.6,
+      "homeWinBy2Plus": 18,
+      "awayWinBy2Plus": 11,
+      "lowScoreDraw": 33,
+      "expectedTotalGoals": 2.59,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -30792,15 +30845,15 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        37,
-        40,
-        23
+        34,
+        41,
+        25
       ],
       "market": null,
       "blended": [
-        37,
-        40,
-        23
+        34,
+        41,
+        25
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -31413,9 +31466,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -31488,10 +31541,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.54,
-      "away": 1.06
+      "home": 1.47,
+      "away": 1.12
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "usa-aus-21",
       "date": "2026-06-20",
@@ -31824,7 +31877,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-19",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -31834,15 +31887,15 @@ window.MATCHES = [
     "modelVersionLabel": "第三版模型",
     "probabilities": [
       14,
-      41,
-      45
+      39,
+      47
     ],
-    "confidence": 65,
+    "confidence": 68,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 0-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
-        "score": "0-1",
+        "score": "0-2",
         "chance": 10
       },
       {
@@ -31851,17 +31904,17 @@ window.MATCHES = [
       },
       {
         "score": "0-0",
-        "chance": 16
+        "chance": 14
       },
       {
-        "score": "0-2",
-        "chance": 10
+        "score": "0-1",
+        "chance": 9
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 35,
+        "chance": 32,
         "examples": [
           "1-1",
           "0-0"
@@ -31869,16 +31922,16 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 27,
+        "chance": 26,
         "examples": [
-          "0-1",
           "0-2",
+          "0-1",
           "1-2"
         ]
       },
       {
         "label": "客队大胜",
-        "chance": 12,
+        "chance": 13,
         "examples": [
           "0-3",
           "0-4",
@@ -31889,41 +31942,41 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "客队不败低比分",
-        "chance": 67,
+        "chance": 64,
         "examples": [
           "1-1",
           "0-0",
-          "0-1"
+          "0-2"
         ]
       },
       {
         "label": "主队不败低比分",
-        "chance": 46,
+        "chance": 43,
         "examples": [
           "1-1",
           "0-0",
-          "1-0"
+          "2-1"
         ]
       },
       {
         "label": "客队胜出覆盖",
-        "chance": 45,
+        "chance": 47,
         "examples": [
-          "0-1",
           "0-2",
+          "0-1",
           "1-2"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 39,
-      "under25": 61,
-      "bttsYes": 48,
-      "bttsNo": 52,
+      "over25": 43,
+      "under25": 57,
+      "bttsYes": 51,
+      "bttsNo": 49,
       "homeWinBy2Plus": 5,
-      "awayWinBy2Plus": 26,
-      "lowScoreDraw": 35,
-      "expectedTotalGoals": 2.44,
+      "awayWinBy2Plus": 28,
+      "lowScoreDraw": 32,
+      "expectedTotalGoals": 2.59,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -31932,14 +31985,14 @@ window.MATCHES = [
       "status": "no-match",
       "modelOnly": [
         14,
-        31,
-        55
+        29,
+        57
       ],
       "market": null,
       "blended": [
         14,
-        41,
-        45
+        39,
+        47
       ],
       "blendWeight": 0,
       "drawGuardApplied": true,
@@ -32512,9 +32565,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32587,10 +32640,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 0.76,
-      "away": 1.69
+      "home": 0.8,
+      "away": 1.79
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "sco-mar-15",
       "date": "2026-06-20",
@@ -32922,7 +32975,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:30 UTC-4",
       "homeName": "Brazil",
@@ -32931,8 +32984,8 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      64,
-      27,
+      63,
+      28,
       9
     ],
     "confidence": 76,
@@ -32940,16 +32993,16 @@ window.MATCHES = [
     "summary": "外部数据源显示本场已完场，最终比分 3-0。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
+        "score": "1-0",
+        "chance": 15
+      },
+      {
         "score": "2-0",
         "chance": 15
       },
       {
-        "score": "1-0",
-        "chance": 14
-      },
-      {
         "score": "1-1",
-        "chance": 12
+        "chance": 13
       },
       {
         "score": "0-0",
@@ -32959,16 +33012,16 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 38,
+        "chance": 37,
         "examples": [
-          "2-0",
           "1-0",
+          "2-0",
           "2-1"
         ]
       },
       {
         "label": "低比分平局",
-        "chance": 24,
+        "chance": 25,
         "examples": [
           "1-1",
           "0-0"
@@ -32976,7 +33029,7 @@ window.MATCHES = [
       },
       {
         "label": "主队大胜",
-        "chance": 19,
+        "chance": 18,
         "examples": [
           "3-0",
           "4-0",
@@ -32987,25 +33040,25 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 70,
+        "chance": 71,
         "examples": [
-          "2-0",
           "1-0",
+          "2-0",
           "1-1"
         ]
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 64,
+        "chance": 63,
         "examples": [
-          "2-0",
           "1-0",
+          "2-0",
           "3-0"
         ]
       },
       {
         "label": "主队优势胜",
-        "chance": 41,
+        "chance": 40,
         "examples": [
           "2-0",
           "3-0",
@@ -33014,14 +33067,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 42,
-      "under25": 58,
+      "over25": 41,
+      "under25": 59,
       "bttsYes": 39,
       "bttsNo": 61,
       "homeWinBy2Plus": 39,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 24,
-      "expectedTotalGoals": 2.4,
+      "lowScoreDraw": 25,
+      "expectedTotalGoals": 2.37,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -33029,14 +33082,14 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        64,
-        27,
+        63,
+        28,
         9
       ],
       "market": null,
       "blended": [
-        64,
-        27,
+        63,
+        28,
         9
       ],
       "blendWeight": 0,
@@ -33134,7 +33187,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -33387,16 +33440,28 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
+        },
+        {
+          "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+          "pubDate": "Wed, 9 Dec 2026 11:09:06 EST"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -33622,9 +33687,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -33697,10 +33762,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.83,
-      "away": 0.58
+      "home": 1.8,
+      "away": 0.57
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "bra-hai-16",
       "date": "2026-06-20",
@@ -34021,7 +34086,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:00 UTC-7",
       "homeName": "Turkey",
@@ -34031,24 +34096,24 @@ window.MATCHES = [
     "modelVersionLabel": "第三版模型",
     "probabilities": [
       37,
-      42,
-      21
+      41,
+      22
     ],
-    "confidence": 64,
+    "confidence": 63,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 0-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
-      {
-        "score": "0-0",
-        "chance": 19
-      },
       {
         "score": "1-1",
         "chance": 19
       },
       {
+        "score": "0-0",
+        "chance": 18
+      },
+      {
         "score": "1-0",
-        "chance": 12
+        "chance": 11
       },
       {
         "score": "2-0",
@@ -34058,10 +34123,10 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 38,
+        "chance": 36,
         "examples": [
-          "0-0",
-          "1-1"
+          "1-1",
+          "0-0"
         ]
       },
       {
@@ -34086,56 +34151,56 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 68,
+        "chance": 66,
         "examples": [
-          "0-0",
           "1-1",
+          "0-0",
           "1-0"
         ]
       },
       {
         "label": "客队不败低比分",
-        "chance": 56,
+        "chance": 55,
         "examples": [
-          "0-0",
           "1-1",
+          "0-0",
           "0-1"
         ]
       },
       {
         "label": "低比分平局",
-        "chance": 38,
+        "chance": 36,
         "examples": [
-          "0-0",
-          "1-1"
+          "1-1",
+          "0-0"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 31,
-      "under25": 69,
-      "bttsYes": 43,
-      "bttsNo": 57,
+      "over25": 32,
+      "under25": 68,
+      "bttsYes": 45,
+      "bttsNo": 55,
       "homeWinBy2Plus": 17,
-      "awayWinBy2Plus": 7,
-      "lowScoreDraw": 38,
-      "expectedTotalGoals": 2.03,
+      "awayWinBy2Plus": 8,
+      "lowScoreDraw": 36,
+      "expectedTotalGoals": 2.08,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
-      "upsetRisk": "低"
+      "upsetRisk": "中"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
         37,
-        42,
-        21
+        41,
+        22
       ],
       "market": null,
       "blended": [
         37,
-        42,
-        21
+        41,
+        22
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -34613,9 +34678,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -34688,10 +34753,10 @@ window.MATCHES = [
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.22,
-      "away": 0.81
+      "home": 1.21,
+      "away": 0.87
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "matchAutopsy": {
       "matchId": "tur-par-22",
       "date": "2026-06-20",
@@ -35023,7 +35088,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-20",
       "rawTime": "12:00 UTC-5",
       "homeName": "Netherlands",
@@ -35059,71 +35124,71 @@ window.MATCHES = [
     ],
     "scoreBands": [
       {
+        "label": "主队小胜",
+        "chance": 25,
+        "examples": [
+          "2-1",
+          "2-0",
+          "1-0"
+        ]
+      },
+      {
         "label": "低比分平局",
-        "chance": 31,
+        "chance": 20,
         "examples": [
           "1-1",
           "0-0"
         ]
       },
       {
-        "label": "主队小胜",
-        "chance": 22,
+        "label": "主队大胜",
+        "chance": 15,
         "examples": [
-          "2-1",
-          "2-0",
-          "1-0"
-        ]
-      },
-      {
-        "label": "客队小胜",
-        "chance": 13,
-        "examples": [
-          "1-2",
-          "0-1",
-          "0-2"
+          "3-0",
+          "4-1",
+          "4-0"
         ]
       }
     ],
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 57,
+        "chance": 50,
         "examples": [
           "1-1",
-          "0-0",
-          "2-1"
-        ]
-      },
-      {
-        "label": "客队不败低比分",
-        "chance": 45,
-        "examples": [
-          "1-1",
-          "0-0",
-          "1-2"
+          "2-1",
+          "2-0"
         ]
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 41,
+        "chance": 52,
         "examples": [
           "2-1",
           "2-0",
           "1-0"
         ]
+      },
+      {
+        "label": "主队优势胜",
+        "chance": 36,
+        "examples": [
+          "2-0",
+          "3-1",
+          "3-0"
+        ]
       }
     ],
     "expandedMarkets": {
-      "over25": 48,
-      "under25": 52,
-      "bttsYes": 58,
-      "bttsNo": 42,
-      "homeWinBy2Plus": 24,
+      "over25": 58,
+      "under25": 42,
+      "bttsYes": 61,
+      "bttsNo": 39,
+      "homeWinBy2Plus": 31,
       "awayWinBy2Plus": 8,
-      "lowScoreDraw": 31,
-      "expectedTotalGoals": 2.79,
-      "totalGoalsLean": "大小球均衡",
+      "lowScoreDraw": 20,
+      "expectedTotalGoals": 3.08,
+      "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
     },
@@ -35736,9 +35801,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -35814,7 +35879,7 @@ window.MATCHES = [
       "home": 2.2,
       "away": 1.64
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -36143,7 +36208,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-20",
       "rawTime": "16:00 UTC-4",
       "homeName": "Germany",
@@ -36180,7 +36245,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "主队小胜",
-        "chance": 22,
+        "chance": 24,
         "examples": [
           "2-1",
           "2-0",
@@ -36189,7 +36254,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 17,
+        "chance": 19,
         "examples": [
           "1-1",
           "0-0"
@@ -36197,7 +36262,7 @@ window.MATCHES = [
       },
       {
         "label": "主队大胜",
-        "chance": 17,
+        "chance": 16,
         "examples": [
           "3-0",
           "4-1",
@@ -36208,7 +36273,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 44,
+        "chance": 48,
         "examples": [
           "1-1",
           "2-1",
@@ -36216,33 +36281,33 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "主队优势胜",
-        "chance": 39,
-        "examples": [
-          "2-0",
-          "3-1",
-          "3-0"
-        ]
-      },
-      {
         "label": "主队胜出覆盖",
-        "chance": 54,
+        "chance": 53,
         "examples": [
           "2-1",
           "2-0",
           "3-1"
         ]
+      },
+      {
+        "label": "主队优势胜",
+        "chance": 37,
+        "examples": [
+          "2-0",
+          "3-1",
+          "3-0"
+        ]
       }
     ],
     "expandedMarkets": {
-      "over25": 65,
-      "under25": 35,
-      "bttsYes": 65,
-      "bttsNo": 35,
-      "homeWinBy2Plus": 34,
-      "awayWinBy2Plus": 9,
-      "lowScoreDraw": 17,
-      "expectedTotalGoals": 3.41,
+      "over25": 61,
+      "under25": 39,
+      "bttsYes": 62,
+      "bttsNo": 38,
+      "homeWinBy2Plus": 33,
+      "awayWinBy2Plus": 8,
+      "lowScoreDraw": 19,
+      "expectedTotalGoals": 3.2,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -36770,9 +36835,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -36848,7 +36913,7 @@ window.MATCHES = [
       "home": 2.92,
       "away": 1.33
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -37177,7 +37242,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-20",
       "rawTime": "19:00 UTC-5",
       "homeName": "Ecuador",
@@ -37270,12 +37335,12 @@ window.MATCHES = [
     "expandedMarkets": {
       "over25": 22,
       "under25": 78,
-      "bttsYes": 30,
-      "bttsNo": 70,
+      "bttsYes": 31,
+      "bttsNo": 69,
       "homeWinBy2Plus": 23,
       "awayWinBy2Plus": 2,
       "lowScoreDraw": 44,
-      "expectedTotalGoals": 1.77,
+      "expectedTotalGoals": 1.79,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -37794,9 +37859,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -37872,7 +37937,7 @@ window.MATCHES = [
       "home": 1.75,
       "away": 0.55
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -38212,7 +38277,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-20",
       "rawTime": "22:00 UTC-6",
       "homeName": "Tunisia",
@@ -38249,7 +38314,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 44,
+        "chance": 42,
         "examples": [
           "0-0",
           "1-1"
@@ -38257,7 +38322,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 30,
+        "chance": 31,
         "examples": [
           "0-1",
           "0-2",
@@ -38266,7 +38331,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 11,
+        "chance": 12,
         "examples": [
           "1-0",
           "2-1",
@@ -38277,7 +38342,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "客队不败低比分",
-        "chance": 79,
+        "chance": 78,
         "examples": [
           "0-0",
           "1-1",
@@ -38286,7 +38351,7 @@ window.MATCHES = [
       },
       {
         "label": "主队不败低比分",
-        "chance": 55,
+        "chance": 54,
         "examples": [
           "0-0",
           "1-1",
@@ -38295,7 +38360,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 44,
+        "chance": 42,
         "examples": [
           "0-0",
           "1-1"
@@ -38303,14 +38368,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 23,
-      "under25": 77,
+      "over25": 24,
+      "under25": 76,
       "bttsYes": 35,
       "bttsNo": 65,
       "homeWinBy2Plus": 3,
       "awayWinBy2Plus": 21,
-      "lowScoreDraw": 44,
-      "expectedTotalGoals": 1.85,
+      "lowScoreDraw": 42,
+      "expectedTotalGoals": 1.82,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -38930,9 +38995,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -39008,7 +39073,7 @@ window.MATCHES = [
       "home": 0.59,
       "away": 1.87
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -39348,7 +39413,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -39440,14 +39505,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 31,
-      "under25": 69,
-      "bttsYes": 32,
-      "bttsNo": 68,
-      "homeWinBy2Plus": 33,
+      "over25": 40,
+      "under25": 60,
+      "bttsYes": 37,
+      "bttsNo": 63,
+      "homeWinBy2Plus": 38,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 30,
-      "expectedTotalGoals": 2,
+      "lowScoreDraw": 25,
+      "expectedTotalGoals": 2.31,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -39568,7 +39633,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -39836,8 +39901,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
@@ -39845,13 +39916,13 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         },
         {
-          "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-          "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT"
+          "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+          "pubDate": "Wed, 9 Dec 2026 10:33:36 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -40074,22 +40145,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-              "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT",
-              "description": "11 goals, 10 scorers, three comebacks and a 99th-minute winner, this was the most absurd end to the most absurd evening anyone ever experienced For a moment José David Martínez was the most unpopular man in all of Spain, but it turned out he was in on it too. Born in Águilas on the Murcian sea, now aged 33 and a referee by trade, at 10.54pm on Sunday he stood at the edge of the pitch at the Metropolitano where 67,006 people came but many more will one day say they had and raised the board, telling the world the time of their lives was nearly up. There was a nine on it, which was a lot but nowhere near enough. Nine? They could have carried on for 90, would have carried on for ever. Not the men out there – it was a wonder they could still walk – but everyone else, please . Instead, this proved perfect, the fourth official extending them exactly the time needed for the most absurd end to the most absurd evening anyone had experienced, part of the plan. Only you couldn’t plan this, couldn’t make it up and if you tried no one would believe you, which is why football out-films film. The Odyssey was on Movistar on Sunday night; switch over for twice the epic, and there too was Troy. Third v fourth, Atlético Madrid v Real Betis, was always going to be good; this , whatever this was, was ridiculous. A football match with 10 goals from 10 players and three comebacks, where Atlético led 2-0, Betis led 4-2 and Atlético led 5-4. Where, by the time Martínez stood, it was 5-5, already the silliest thing you’ve seen. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -40165,7 +40226,7 @@ window.MATCHES = [
       "home": 1.88,
       "away": 0.59
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -40505,7 +40566,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -40597,14 +40658,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 58,
-      "under25": 42,
-      "bttsYes": 59,
-      "bttsNo": 41,
-      "homeWinBy2Plus": 35,
-      "awayWinBy2Plus": 7,
-      "lowScoreDraw": 20,
-      "expectedTotalGoals": 3.07,
+      "over25": 59,
+      "under25": 41,
+      "bttsYes": 58,
+      "bttsNo": 42,
+      "homeWinBy2Plus": 37,
+      "awayWinBy2Plus": 6,
+      "lowScoreDraw": 19,
+      "expectedTotalGoals": 3.1,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -41216,9 +41277,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -41294,7 +41355,7 @@ window.MATCHES = [
       "home": 2.01,
       "away": 1.39
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -41623,7 +41684,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-4",
       "homeName": "Uruguay",
@@ -41715,14 +41776,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 18,
-      "under25": 82,
-      "bttsYes": 28,
-      "bttsNo": 72,
+      "over25": 22,
+      "under25": 78,
+      "bttsYes": 34,
+      "bttsNo": 66,
       "homeWinBy2Plus": 18,
-      "awayWinBy2Plus": 3,
+      "awayWinBy2Plus": 4,
       "lowScoreDraw": 44,
-      "expectedTotalGoals": 1.55,
+      "expectedTotalGoals": 1.75,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -42239,9 +42300,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -42317,7 +42378,7 @@ window.MATCHES = [
       "home": 1.61,
       "away": 0.51
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -42657,7 +42718,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-7",
       "homeName": "New Zealand",
@@ -42749,14 +42810,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 36,
-      "under25": 64,
-      "bttsYes": 36,
-      "bttsNo": 64,
+      "over25": 39,
+      "under25": 61,
+      "bttsYes": 37,
+      "bttsNo": 63,
       "homeWinBy2Plus": 2,
-      "awayWinBy2Plus": 36,
-      "lowScoreDraw": 27,
-      "expectedTotalGoals": 2.19,
+      "awayWinBy2Plus": 37,
+      "lowScoreDraw": 26,
+      "expectedTotalGoals": 2.29,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -43371,9 +43432,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -43449,7 +43510,7 @@ window.MATCHES = [
       "home": 0.62,
       "away": 1.95
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -43789,7 +43850,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-22",
       "rawTime": "12:00 UTC-5",
       "homeName": "Argentina",
@@ -43882,17 +43943,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 60,
-      "under25": 40,
-      "bttsYes": 63,
-      "bttsNo": 37,
+      "over25": 55,
+      "under25": 45,
+      "bttsYes": 58,
+      "bttsNo": 42,
       "homeWinBy2Plus": 30,
-      "awayWinBy2Plus": 10,
-      "lowScoreDraw": 19,
-      "expectedTotalGoals": 3.16,
+      "awayWinBy2Plus": 8,
+      "lowScoreDraw": 22,
+      "expectedTotalGoals": 2.93,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
-      "upsetRisk": "中"
+      "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "connected",
@@ -44010,7 +44071,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -44241,9 +44302,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -44275,19 +44336,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，48 家公司均值：主 1.45 / 平 4.37 / 客 7.72。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -44507,22 +44559,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -44598,7 +44640,7 @@ window.MATCHES = [
       "home": 2.61,
       "away": 1.64
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -44939,7 +44981,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-22",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -45032,14 +45074,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 48,
-      "under25": 52,
+      "over25": 47,
+      "under25": 53,
       "bttsYes": 42,
       "bttsNo": 58,
-      "homeWinBy2Plus": 43,
+      "homeWinBy2Plus": 42,
       "awayWinBy2Plus": 3,
       "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.62,
+      "expectedTotalGoals": 2.61,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -45654,9 +45696,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -45732,7 +45774,7 @@ window.MATCHES = [
       "home": 2.6,
       "away": 0.82
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -46072,7 +46114,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-4",
       "homeName": "Norway",
@@ -46164,14 +46206,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 52,
-      "under25": 48,
-      "bttsYes": 61,
-      "bttsNo": 39,
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 65,
+      "bttsNo": 35,
       "homeWinBy2Plus": 16,
-      "awayWinBy2Plus": 15,
+      "awayWinBy2Plus": 16,
       "lowScoreDraw": 27,
-      "expectedTotalGoals": 2.86,
+      "expectedTotalGoals": 3.03,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
@@ -46783,9 +46825,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -46861,7 +46903,7 @@ window.MATCHES = [
       "home": 1.75,
       "away": 1.91
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -47202,7 +47244,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-7",
       "homeName": "Jordan",
@@ -47294,14 +47336,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 29,
-      "under25": 71,
-      "bttsYes": 37,
-      "bttsNo": 63,
+      "over25": 30,
+      "under25": 70,
+      "bttsYes": 39,
+      "bttsNo": 61,
       "homeWinBy2Plus": 3,
-      "awayWinBy2Plus": 27,
-      "lowScoreDraw": 39,
-      "expectedTotalGoals": 2.08,
+      "awayWinBy2Plus": 26,
+      "lowScoreDraw": 38,
+      "expectedTotalGoals": 2.11,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -47913,9 +47955,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -47991,7 +48033,7 @@ window.MATCHES = [
       "home": 0.61,
       "away": 1.74
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -48333,7 +48375,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-23",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -48425,14 +48467,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 24,
-      "under25": 76,
-      "bttsYes": 32,
-      "bttsNo": 68,
+      "over25": 25,
+      "under25": 75,
+      "bttsYes": 33,
+      "bttsNo": 67,
       "homeWinBy2Plus": 25,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 42,
-      "expectedTotalGoals": 1.86,
+      "lowScoreDraw": 41,
+      "expectedTotalGoals": 1.92,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -49047,9 +49089,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -49125,7 +49167,7 @@ window.MATCHES = [
       "home": 1.92,
       "away": 0.61
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -49468,7 +49510,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-23",
       "rawTime": "16:00 UTC-4",
       "homeName": "England",
@@ -49561,14 +49603,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 39,
-      "under25": 61,
-      "bttsYes": 37,
-      "bttsNo": 63,
-      "homeWinBy2Plus": 37,
+      "over25": 35,
+      "under25": 65,
+      "bttsYes": 35,
+      "bttsNo": 65,
+      "homeWinBy2Plus": 35,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 26,
-      "expectedTotalGoals": 2.3,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 2.15,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -49678,10 +49720,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 50,
+        "homeScore": 48,
         "awayScore": 50,
-        "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "contribution": -0.12,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
       },
       {
         "name": "赔率市场",
@@ -49689,7 +49731,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -49925,11 +49967,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 50,
+        "homeScore": 48,
         "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "goalLift": -0.03,
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
       }
     },
     "marketSignals": {
@@ -49957,22 +49999,34 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 4,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
+        {
+          "title": "Barry pens open letter on how football coaches can drive social change",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT"
+        },
+        {
+          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
+        },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
           "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT"
-        },
-        {
-          "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
-          "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -49985,9 +50039,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "英格兰",
@@ -50180,19 +50234,48 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
+            {
+              "title": "Barry pens open letter on how football coaches can drive social change",
+              "source": "feeds.bbci.co.uk",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT",
+              "description": "England assistant coach Anthony Barry writes an open letter to support a new charity detailing how he believes grassroots football coaches can drive positive social change.",
+              "bodyText": "",
+              "bodyError": ""
+            },
             {
               "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
               "source": "www.theguardian.com",
@@ -50205,9 +50288,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -50253,7 +50336,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -50283,7 +50366,7 @@ window.MATCHES = [
       "home": 2.52,
       "away": 0.8
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -50623,7 +50706,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-23",
       "rawTime": "19:00 UTC-4",
       "homeName": "Panama",
@@ -50714,14 +50797,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 30,
-      "under25": 70,
-      "bttsYes": 44,
-      "bttsNo": 56,
+      "over25": 27,
+      "under25": 73,
+      "bttsYes": 38,
+      "bttsNo": 62,
       "homeWinBy2Plus": 6,
-      "awayWinBy2Plus": 17,
-      "lowScoreDraw": 40,
-      "expectedTotalGoals": 2.05,
+      "awayWinBy2Plus": 18,
+      "lowScoreDraw": 38,
+      "expectedTotalGoals": 1.85,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -51336,9 +51419,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -51414,7 +51497,7 @@ window.MATCHES = [
       "home": 1.07,
       "away": 1.47
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -51754,7 +51837,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-23",
       "rawTime": "20:00 UTC-6",
       "homeName": "Colombia",
@@ -51846,14 +51929,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 37,
-      "under25": 63,
-      "bttsYes": 50,
-      "bttsNo": 50,
-      "homeWinBy2Plus": 22,
-      "awayWinBy2Plus": 6,
+      "over25": 38,
+      "under25": 62,
+      "bttsYes": 51,
+      "bttsNo": 49,
+      "homeWinBy2Plus": 20,
+      "awayWinBy2Plus": 7,
       "lowScoreDraw": 37,
-      "expectedTotalGoals": 2.38,
+      "expectedTotalGoals": 2.43,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -52494,9 +52577,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -52572,7 +52655,7 @@ window.MATCHES = [
       "home": 2.52,
       "away": 0.98
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -52912,7 +52995,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -53004,15 +53087,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 44,
-      "under25": 56,
-      "bttsYes": 55,
-      "bttsNo": 45,
-      "homeWinBy2Plus": 16,
-      "awayWinBy2Plus": 12,
+      "over25": 47,
+      "under25": 53,
+      "bttsYes": 59,
+      "bttsNo": 41,
+      "homeWinBy2Plus": 18,
+      "awayWinBy2Plus": 11,
       "lowScoreDraw": 31,
-      "expectedTotalGoals": 2.55,
-      "totalGoalsLean": "小于2.5球",
+      "expectedTotalGoals": 2.71,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
     },
@@ -53626,9 +53709,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -53704,7 +53787,7 @@ window.MATCHES = [
       "home": 2.03,
       "away": 1.65
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -54044,7 +54127,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Bosnia & Herzegovina",
@@ -54135,14 +54218,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 19,
-      "under25": 81,
-      "bttsYes": 33,
-      "bttsNo": 67,
+      "over25": 22,
+      "under25": 78,
+      "bttsYes": 36,
+      "bttsNo": 64,
       "homeWinBy2Plus": 11,
-      "awayWinBy2Plus": 7,
-      "lowScoreDraw": 45,
-      "expectedTotalGoals": 1.56,
+      "awayWinBy2Plus": 9,
+      "lowScoreDraw": 42,
+      "expectedTotalGoals": 1.68,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "中"
@@ -54757,9 +54840,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -54835,7 +54918,7 @@ window.MATCHES = [
       "home": 1.1,
       "away": 1.01
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -55176,7 +55259,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -55268,16 +55351,16 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 42,
-      "under25": 58,
-      "bttsYes": 51,
-      "bttsNo": 49,
-      "homeWinBy2Plus": 5,
-      "awayWinBy2Plus": 27,
-      "lowScoreDraw": 33,
-      "expectedTotalGoals": 2.58,
+      "over25": 45,
+      "under25": 55,
+      "bttsYes": 44,
+      "bttsNo": 56,
+      "homeWinBy2Plus": 4,
+      "awayWinBy2Plus": 36,
+      "lowScoreDraw": 24,
+      "expectedTotalGoals": 2.5,
       "totalGoalsLean": "小于2.5球",
-      "bttsLean": "双方进球均衡",
+      "bttsLean": "至少一方零封",
       "upsetRisk": "低"
     },
     "marketCalibration": {
@@ -55396,7 +55479,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -55664,16 +55747,28 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
+        },
+        {
+          "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+          "pubDate": "Wed, 9 Dec 2026 11:09:06 EST"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -55896,9 +55991,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55974,7 +56069,7 @@ window.MATCHES = [
       "home": 1.06,
       "away": 2.09
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -56314,7 +56409,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Morocco",
@@ -56406,14 +56501,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 41,
-      "under25": 59,
-      "bttsYes": 39,
-      "bttsNo": 61,
-      "homeWinBy2Plus": 39,
+      "over25": 43,
+      "under25": 57,
+      "bttsYes": 40,
+      "bttsNo": 60,
+      "homeWinBy2Plus": 40,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 25,
-      "expectedTotalGoals": 2.38,
+      "lowScoreDraw": 24,
+      "expectedTotalGoals": 2.44,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -57028,9 +57123,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -57106,7 +57201,7 @@ window.MATCHES = [
       "home": 2.16,
       "away": 0.68
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -57446,7 +57541,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "Czech Republic",
@@ -57538,15 +57633,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 49,
-      "under25": 51,
-      "bttsYes": 49,
-      "bttsNo": 51,
-      "homeWinBy2Plus": 4,
-      "awayWinBy2Plus": 36,
-      "lowScoreDraw": 23,
-      "expectedTotalGoals": 2.7,
-      "totalGoalsLean": "大小球均衡",
+      "over25": 42,
+      "under25": 58,
+      "bttsYes": 52,
+      "bttsNo": 48,
+      "homeWinBy2Plus": 5,
+      "awayWinBy2Plus": 27,
+      "lowScoreDraw": 33,
+      "expectedTotalGoals": 2.59,
+      "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
     },
@@ -57666,7 +57761,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -57897,9 +57992,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -57931,10 +58026,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，48 家公司均值：主 3.69 / 平 3.73 / 客 1.96。市场倾向 墨西哥。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
+          "pubDate": "Tue, 08 Dec 2026 22:00:49 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -58160,9 +58264,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -58238,7 +58342,7 @@ window.MATCHES = [
       "home": 0.98,
       "away": 2.46
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -58567,7 +58671,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "South Africa",
@@ -58659,14 +58763,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 24,
-      "under25": 76,
-      "bttsYes": 37,
-      "bttsNo": 63,
-      "homeWinBy2Plus": 5,
+      "over25": 21,
+      "under25": 79,
+      "bttsYes": 33,
+      "bttsNo": 67,
+      "homeWinBy2Plus": 4,
       "awayWinBy2Plus": 17,
       "lowScoreDraw": 44,
-      "expectedTotalGoals": 1.83,
+      "expectedTotalGoals": 1.69,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -59192,9 +59296,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59270,7 +59374,7 @@ window.MATCHES = [
       "home": 0.78,
       "away": 1.84
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -59588,7 +59692,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Curaçao",
@@ -59680,14 +59784,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 36,
-      "under25": 64,
-      "bttsYes": 35,
-      "bttsNo": 65,
+      "over25": 42,
+      "under25": 58,
+      "bttsYes": 39,
+      "bttsNo": 61,
       "homeWinBy2Plus": 2,
-      "awayWinBy2Plus": 36,
-      "lowScoreDraw": 27,
-      "expectedTotalGoals": 2.17,
+      "awayWinBy2Plus": 39,
+      "lowScoreDraw": 24,
+      "expectedTotalGoals": 2.39,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -60107,9 +60211,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 1 项，缺口 4 项。",
         "counts": {
@@ -60186,7 +60290,7 @@ window.MATCHES = [
       "home": 0.64,
       "away": 2.03
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -60526,7 +60630,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Ecuador",
@@ -60619,14 +60723,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 53,
-      "under25": 47,
+      "over25": 45,
+      "under25": 55,
       "bttsYes": 54,
       "bttsNo": 46,
-      "homeWinBy2Plus": 6,
-      "awayWinBy2Plus": 34,
-      "lowScoreDraw": 22,
-      "expectedTotalGoals": 2.84,
+      "homeWinBy2Plus": 5,
+      "awayWinBy2Plus": 28,
+      "lowScoreDraw": 31,
+      "expectedTotalGoals": 2.71,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -61247,9 +61351,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -61325,7 +61429,7 @@ window.MATCHES = [
       "home": 1.45,
       "away": 2.42
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -61665,7 +61769,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Japan",
@@ -61761,11 +61865,11 @@ window.MATCHES = [
       "under25": 55,
       "bttsYes": 56,
       "bttsNo": 44,
-      "homeWinBy2Plus": 24,
+      "homeWinBy2Plus": 23,
       "awayWinBy2Plus": 7,
-      "lowScoreDraw": 33,
-      "expectedTotalGoals": 2.68,
-      "totalGoalsLean": "小于2.5球",
+      "lowScoreDraw": 32,
+      "expectedTotalGoals": 2.7,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
     },
@@ -62385,9 +62489,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -62463,7 +62567,7 @@ window.MATCHES = [
       "home": 2.45,
       "away": 1.61
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -62803,7 +62907,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Tunisia",
@@ -62895,14 +62999,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 26,
-      "under25": 74,
-      "bttsYes": 38,
-      "bttsNo": 62,
+      "over25": 23,
+      "under25": 77,
+      "bttsYes": 35,
+      "bttsNo": 65,
       "homeWinBy2Plus": 3,
-      "awayWinBy2Plus": 21,
+      "awayWinBy2Plus": 20,
       "lowScoreDraw": 43,
-      "expectedTotalGoals": 1.94,
+      "expectedTotalGoals": 1.82,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -63517,9 +63621,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -63595,7 +63699,7 @@ window.MATCHES = [
       "home": 0.7,
       "away": 1.94
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -63924,7 +64028,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Turkey",
@@ -64016,17 +64120,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 50,
-      "under25": 50,
+      "over25": 47,
+      "under25": 53,
       "bttsYes": 59,
       "bttsNo": 41,
-      "homeWinBy2Plus": 16,
+      "homeWinBy2Plus": 13,
       "awayWinBy2Plus": 16,
-      "lowScoreDraw": 26,
-      "expectedTotalGoals": 2.75,
+      "lowScoreDraw": 31,
+      "expectedTotalGoals": 2.73,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
-      "upsetRisk": "高"
+      "upsetRisk": "中"
     },
     "marketCalibration": {
       "status": "connected",
@@ -64144,7 +64248,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -64412,16 +64516,22 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
+        },
+        {
+          "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+          "pubDate": "Wed, 9 Dec 2026 11:09:06 EST"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -64549,9 +64659,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -64627,7 +64737,7 @@ window.MATCHES = [
       "home": 2.14,
       "away": 1.1
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -64967,7 +65077,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Paraguay",
@@ -65059,14 +65169,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 36,
-      "under25": 64,
-      "bttsYes": 49,
-      "bttsNo": 51,
+      "over25": 37,
+      "under25": 63,
+      "bttsYes": 50,
+      "bttsNo": 50,
       "homeWinBy2Plus": 9,
       "awayWinBy2Plus": 17,
-      "lowScoreDraw": 35,
-      "expectedTotalGoals": 2.26,
+      "lowScoreDraw": 36,
+      "expectedTotalGoals": 2.31,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "中"
@@ -65709,9 +65819,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -65787,7 +65897,7 @@ window.MATCHES = [
       "home": 1.32,
       "away": 1.74
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -66127,7 +66237,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Norway",
@@ -66222,12 +66332,12 @@ window.MATCHES = [
     "expandedMarkets": {
       "over25": 63,
       "under25": 37,
-      "bttsYes": 60,
-      "bttsNo": 40,
-      "homeWinBy2Plus": 5,
-      "awayWinBy2Plus": 41,
-      "lowScoreDraw": 17,
-      "expectedTotalGoals": 3.3,
+      "bttsYes": 62,
+      "bttsNo": 38,
+      "homeWinBy2Plus": 7,
+      "awayWinBy2Plus": 36,
+      "lowScoreDraw": 18,
+      "expectedTotalGoals": 3.29,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -66839,9 +66949,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -66917,7 +67027,7 @@ window.MATCHES = [
       "home": 1.27,
       "away": 2.98
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -67257,7 +67367,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Senegal",
@@ -67349,16 +67459,16 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 35,
-      "under25": 65,
-      "bttsYes": 45,
-      "bttsNo": 55,
-      "homeWinBy2Plus": 25,
+      "over25": 28,
+      "under25": 72,
+      "bttsYes": 40,
+      "bttsNo": 60,
+      "homeWinBy2Plus": 21,
       "awayWinBy2Plus": 4,
-      "lowScoreDraw": 37,
-      "expectedTotalGoals": 2.29,
+      "lowScoreDraw": 41,
+      "expectedTotalGoals": 2.04,
       "totalGoalsLean": "小于2.5球",
-      "bttsLean": "双方进球均衡",
+      "bttsLean": "至少一方零封",
       "upsetRisk": "低"
     },
     "marketCalibration": {
@@ -67971,9 +68081,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68049,7 +68159,7 @@ window.MATCHES = [
       "home": 1.59,
       "away": 0.77
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -68378,7 +68488,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-26",
       "rawTime": "19:00 UTC-5",
       "homeName": "Cape Verde",
@@ -68469,14 +68579,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 28,
-      "under25": 72,
-      "bttsYes": 41,
-      "bttsNo": 59,
+      "over25": 23,
+      "under25": 77,
+      "bttsYes": 37,
+      "bttsNo": 63,
       "homeWinBy2Plus": 11,
-      "awayWinBy2Plus": 12,
-      "lowScoreDraw": 38,
-      "expectedTotalGoals": 1.91,
+      "awayWinBy2Plus": 9,
+      "lowScoreDraw": 42,
+      "expectedTotalGoals": 1.71,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "中"
@@ -68996,9 +69106,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -69074,7 +69184,7 @@ window.MATCHES = [
       "home": 0.99,
       "away": 1.09
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -69414,7 +69524,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-26",
       "rawTime": "18:00 UTC-6",
       "homeName": "Uruguay",
@@ -69505,14 +69615,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 26,
-      "under25": 74,
-      "bttsYes": 38,
-      "bttsNo": 62,
-      "homeWinBy2Plus": 6,
-      "awayWinBy2Plus": 18,
-      "lowScoreDraw": 38,
-      "expectedTotalGoals": 1.84,
+      "over25": 29,
+      "under25": 71,
+      "bttsYes": 44,
+      "bttsNo": 56,
+      "homeWinBy2Plus": 7,
+      "awayWinBy2Plus": 17,
+      "lowScoreDraw": 40,
+      "expectedTotalGoals": 2.04,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -69633,7 +69743,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -69901,8 +70011,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
@@ -69910,13 +70026,13 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         },
         {
-          "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-          "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT"
+          "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+          "pubDate": "Wed, 9 Dec 2026 10:33:36 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -70136,22 +70252,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-              "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT",
-              "description": "11 goals, 10 scorers, three comebacks and a 99th-minute winner, this was the most absurd end to the most absurd evening anyone ever experienced For a moment José David Martínez was the most unpopular man in all of Spain, but it turned out he was in on it too. Born in Águilas on the Murcian sea, now aged 33 and a referee by trade, at 10.54pm on Sunday he stood at the edge of the pitch at the Metropolitano where 67,006 people came but many more will one day say they had and raised the board, telling the world the time of their lives was nearly up. There was a nine on it, which was a lot but nowhere near enough. Nine? They could have carried on for 90, would have carried on for ever. Not the men out there – it was a wonder they could still walk – but everyone else, please . Instead, this proved perfect, the fourth official extending them exactly the time needed for the most absurd end to the most absurd evening anyone had experienced, part of the plan. Only you couldn’t plan this, couldn’t make it up and if you tried no one would believe you, which is why football out-films film. The Odyssey was on Movistar on Sunday night; switch over for twice the epic, and there too was Troy. Third v fourth, Atlético Madrid v Real Betis, was always going to be good; this , whatever this was, was ridiculous. A football match with 10 goals from 10 players and three comebacks, where Atlético led 2-0, Betis led 4-2 and Atlético led 5-4. Where, by the time Martínez stood, it was 5-5, already the silliest thing you’ve seen. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -70227,7 +70333,7 @@ window.MATCHES = [
       "home": 0.74,
       "away": 1.52
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -70567,7 +70673,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "Egypt",
@@ -70659,17 +70765,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 40,
-      "under25": 60,
-      "bttsYes": 51,
-      "bttsNo": 49,
-      "homeWinBy2Plus": 16,
-      "awayWinBy2Plus": 13,
+      "over25": 41,
+      "under25": 59,
+      "bttsYes": 52,
+      "bttsNo": 48,
+      "homeWinBy2Plus": 14,
+      "awayWinBy2Plus": 15,
       "lowScoreDraw": 31,
-      "expectedTotalGoals": 2.37,
+      "expectedTotalGoals": 2.39,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
-      "upsetRisk": "中"
+      "upsetRisk": "高"
     },
     "marketCalibration": {
       "status": "connected",
@@ -71281,9 +71387,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -71359,7 +71465,7 @@ window.MATCHES = [
       "home": 1.21,
       "away": 1.77
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -71699,7 +71805,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "New Zealand",
@@ -71791,14 +71897,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 51,
-      "under25": 49,
-      "bttsYes": 44,
-      "bttsNo": 56,
+      "over25": 47,
+      "under25": 53,
+      "bttsYes": 42,
+      "bttsNo": 58,
       "homeWinBy2Plus": 3,
-      "awayWinBy2Plus": 44,
-      "lowScoreDraw": 20,
-      "expectedTotalGoals": 2.75,
+      "awayWinBy2Plus": 42,
+      "lowScoreDraw": 22,
+      "expectedTotalGoals": 2.58,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -72413,9 +72519,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -72491,7 +72597,7 @@ window.MATCHES = [
       "home": 0.75,
       "away": 2.37
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -72834,7 +72940,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Panama",
@@ -72927,14 +73033,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 40,
-      "under25": 60,
-      "bttsYes": 39,
-      "bttsNo": 61,
+      "over25": 30,
+      "under25": 70,
+      "bttsYes": 38,
+      "bttsNo": 62,
       "homeWinBy2Plus": 3,
-      "awayWinBy2Plus": 36,
-      "lowScoreDraw": 26,
-      "expectedTotalGoals": 2.33,
+      "awayWinBy2Plus": 26,
+      "lowScoreDraw": 38,
+      "expectedTotalGoals": 2.09,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -73045,9 +73151,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 50,
-        "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "awayScore": 48,
+        "contribution": 0.12,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
       },
       {
         "name": "赔率市场",
@@ -73055,7 +73161,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -73292,10 +73398,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "awayScore": 48,
+        "goalLift": -0.03,
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
       }
     },
     "marketSignals": {
@@ -73323,22 +73429,34 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 4,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
+        {
+          "title": "Barry pens open letter on how football coaches can drive social change",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT"
+        },
+        {
+          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
+        },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
           "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT"
-        },
-        {
-          "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
-          "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -73351,9 +73469,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "巴拿马",
@@ -73546,19 +73664,48 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
+            {
+              "title": "Barry pens open letter on how football coaches can drive social change",
+              "source": "feeds.bbci.co.uk",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT",
+              "description": "England assistant coach Anthony Barry writes an open letter to support a new charity detailing how he believes grassroots football coaches can drive positive social change.",
+              "bodyText": "",
+              "bodyError": ""
+            },
             {
               "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
               "source": "www.theguardian.com",
@@ -73571,9 +73718,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -73619,7 +73766,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -73649,7 +73796,7 @@ window.MATCHES = [
       "home": 1.08,
       "away": 2.21
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -73989,7 +74136,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Croatia",
@@ -74081,14 +74228,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 24,
-      "under25": 76,
-      "bttsYes": 34,
-      "bttsNo": 66,
-      "homeWinBy2Plus": 22,
-      "awayWinBy2Plus": 3,
+      "over25": 23,
+      "under25": 77,
+      "bttsYes": 32,
+      "bttsNo": 68,
+      "homeWinBy2Plus": 24,
+      "awayWinBy2Plus": 2,
       "lowScoreDraw": 43,
-      "expectedTotalGoals": 1.86,
+      "expectedTotalGoals": 1.85,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -74703,9 +74850,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -74781,7 +74928,7 @@ window.MATCHES = [
       "home": 1.82,
       "away": 0.57
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -75123,7 +75270,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "Colombia",
@@ -75215,16 +75362,16 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 41,
-      "under25": 59,
-      "bttsYes": 55,
-      "bttsNo": 45,
-      "homeWinBy2Plus": 11,
-      "awayWinBy2Plus": 16,
-      "lowScoreDraw": 34,
-      "expectedTotalGoals": 2.49,
+      "over25": 45,
+      "under25": 55,
+      "bttsYes": 57,
+      "bttsNo": 43,
+      "homeWinBy2Plus": 10,
+      "awayWinBy2Plus": 18,
+      "lowScoreDraw": 32,
+      "expectedTotalGoals": 2.63,
       "totalGoalsLean": "小于2.5球",
-      "bttsLean": "双方进球均衡",
+      "bttsLean": "双方进球",
       "upsetRisk": "中"
     },
     "marketCalibration": {
@@ -75863,9 +76010,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -75941,7 +76088,7 @@ window.MATCHES = [
       "home": 1.47,
       "away": 1.83
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -76281,7 +76428,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "DR Congo",
@@ -76372,14 +76519,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 30,
-      "under25": 70,
-      "bttsYes": 42,
-      "bttsNo": 58,
-      "homeWinBy2Plus": 15,
+      "over25": 24,
+      "under25": 76,
+      "bttsYes": 38,
+      "bttsNo": 62,
+      "homeWinBy2Plus": 12,
       "awayWinBy2Plus": 9,
-      "lowScoreDraw": 37,
-      "expectedTotalGoals": 1.98,
+      "lowScoreDraw": 41,
+      "expectedTotalGoals": 1.77,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "中"
@@ -76994,9 +77141,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -77072,7 +77219,7 @@ window.MATCHES = [
       "home": 1.41,
       "away": 1.17
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -77412,7 +77559,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Algeria",
@@ -77504,16 +77651,16 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 41,
-      "under25": 59,
-      "bttsYes": 53,
-      "bttsNo": 47,
-      "homeWinBy2Plus": 11,
+      "over25": 44,
+      "under25": 56,
+      "bttsYes": 57,
+      "bttsNo": 43,
+      "homeWinBy2Plus": 12,
       "awayWinBy2Plus": 16,
       "lowScoreDraw": 32,
-      "expectedTotalGoals": 2.43,
+      "expectedTotalGoals": 2.62,
       "totalGoalsLean": "小于2.5球",
-      "bttsLean": "双方进球均衡",
+      "bttsLean": "双方进球",
       "upsetRisk": "中"
     },
     "marketCalibration": {
@@ -78126,9 +78273,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -78204,7 +78351,7 @@ window.MATCHES = [
       "home": 1.46,
       "away": 1.89
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -78544,7 +78691,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Jordan",
@@ -78637,14 +78784,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 44,
-      "under25": 56,
-      "bttsYes": 40,
-      "bttsNo": 60,
+      "over25": 42,
+      "under25": 58,
+      "bttsYes": 39,
+      "bttsNo": 61,
       "homeWinBy2Plus": 2,
-      "awayWinBy2Plus": 41,
-      "lowScoreDraw": 23,
-      "expectedTotalGoals": 2.48,
+      "awayWinBy2Plus": 39,
+      "lowScoreDraw": 24,
+      "expectedTotalGoals": 2.4,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -78765,7 +78912,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -78996,9 +79143,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -79030,19 +79177,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，42 家公司均值：主 13.66 / 平 6.85 / 客 1.19。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -79262,22 +79400,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79353,7 +79481,7 @@ window.MATCHES = [
       "home": 0.83,
       "away": 2.64
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -79693,7 +79821,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-28",
       "rawTime": "12:00 UTC-7",
       "homeName": "South Africa",
@@ -79785,14 +79913,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 33,
-      "under25": 67,
-      "bttsYes": 45,
-      "bttsNo": 55,
+      "over25": 35,
+      "under25": 65,
+      "bttsYes": 49,
+      "bttsNo": 51,
       "homeWinBy2Plus": 6,
-      "awayWinBy2Plus": 21,
-      "lowScoreDraw": 38,
-      "expectedTotalGoals": 2.18,
+      "awayWinBy2Plus": 20,
+      "lowScoreDraw": 39,
+      "expectedTotalGoals": 2.31,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -80404,9 +80532,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -80482,7 +80610,7 @@ window.MATCHES = [
       "home": 1.08,
       "away": 1.99
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -80822,7 +80950,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-29",
       "rawTime": "12:00 UTC-5",
       "homeName": "Brazil",
@@ -80915,15 +81043,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 55,
-      "under25": 45,
-      "bttsYes": 61,
-      "bttsNo": 39,
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 60,
+      "bttsNo": 40,
       "homeWinBy2Plus": 24,
-      "awayWinBy2Plus": 12,
+      "awayWinBy2Plus": 11,
       "lowScoreDraw": 23,
-      "expectedTotalGoals": 2.95,
-      "totalGoalsLean": "大于2.5球",
+      "expectedTotalGoals": 2.91,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
     },
@@ -81043,7 +81171,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -81311,8 +81439,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 4,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "East Asian football federations back Infantino re-election in blow to Tashima",
           "source": "www.theguardian.com",
@@ -81324,9 +81458,15 @@ window.MATCHES = [
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
+        },
+        {
+          "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+          "pubDate": "Wed, 9 Dec 2026 11:09:06 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -81552,9 +81692,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -81630,7 +81770,7 @@ window.MATCHES = [
       "home": 2.15,
       "away": 1.73
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -81970,7 +82110,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-29",
       "rawTime": "16:30 UTC-4",
       "homeName": "Germany",
@@ -82063,14 +82203,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 49,
-      "under25": 51,
-      "bttsYes": 46,
-      "bttsNo": 54,
-      "homeWinBy2Plus": 40,
+      "over25": 53,
+      "under25": 47,
+      "bttsYes": 45,
+      "bttsNo": 55,
+      "homeWinBy2Plus": 45,
       "awayWinBy2Plus": 3,
-      "lowScoreDraw": 22,
-      "expectedTotalGoals": 2.68,
+      "lowScoreDraw": 19,
+      "expectedTotalGoals": 2.82,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -82691,9 +82831,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -82769,7 +82909,7 @@ window.MATCHES = [
       "home": 2.83,
       "away": 0.97
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -83109,7 +83249,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-29",
       "rawTime": "19:00 UTC-6",
       "homeName": "Netherlands",
@@ -83202,17 +83342,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 52,
-      "under25": 48,
-      "bttsYes": 63,
-      "bttsNo": 37,
+      "over25": 51,
+      "under25": 49,
+      "bttsYes": 62,
+      "bttsNo": 38,
       "homeWinBy2Plus": 14,
-      "awayWinBy2Plus": 17,
-      "lowScoreDraw": 28,
-      "expectedTotalGoals": 2.95,
+      "awayWinBy2Plus": 16,
+      "lowScoreDraw": 29,
+      "expectedTotalGoals": 2.9,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
-      "upsetRisk": "中"
+      "upsetRisk": "高"
     },
     "marketCalibration": {
       "status": "connected",
@@ -83821,9 +83961,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -83899,7 +84039,7 @@ window.MATCHES = [
       "home": 1.94,
       "away": 2.09
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -84228,7 +84368,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-30",
       "rawTime": "12:00 UTC-5",
       "homeName": "Ivory Coast",
@@ -84320,14 +84460,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 52,
-      "under25": 48,
-      "bttsYes": 62,
-      "bttsNo": 38,
+      "over25": 53,
+      "under25": 47,
+      "bttsYes": 63,
+      "bttsNo": 37,
       "homeWinBy2Plus": 19,
       "awayWinBy2Plus": 12,
-      "lowScoreDraw": 28,
-      "expectedTotalGoals": 2.92,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 2.99,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -84844,9 +84984,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -84922,7 +85062,7 @@ window.MATCHES = [
       "home": 2.03,
       "away": 1.7
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -85262,7 +85402,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-30",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -85355,16 +85495,16 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 66,
-      "under25": 34,
-      "bttsYes": 56,
-      "bttsNo": 44,
-      "homeWinBy2Plus": 51,
+      "over25": 63,
+      "under25": 37,
+      "bttsYes": 54,
+      "bttsNo": 46,
+      "homeWinBy2Plus": 48,
       "awayWinBy2Plus": 3,
-      "lowScoreDraw": 14,
-      "expectedTotalGoals": 3.44,
+      "lowScoreDraw": 15,
+      "expectedTotalGoals": 3.26,
       "totalGoalsLean": "大于2.5球",
-      "bttsLean": "双方进球",
+      "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
     },
     "marketCalibration": {
@@ -85974,9 +86114,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -86052,7 +86192,7 @@ window.MATCHES = [
       "home": 3.04,
       "away": 1.21
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -86392,7 +86532,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-06-30",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -86484,14 +86624,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 36,
-      "under25": 64,
+      "over25": 37,
+      "under25": 63,
       "bttsYes": 49,
       "bttsNo": 51,
-      "homeWinBy2Plus": 21,
-      "awayWinBy2Plus": 6,
-      "lowScoreDraw": 38,
-      "expectedTotalGoals": 2.34,
+      "homeWinBy2Plus": 23,
+      "awayWinBy2Plus": 5,
+      "lowScoreDraw": 37,
+      "expectedTotalGoals": 2.38,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -86612,7 +86752,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -86843,9 +86983,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -86877,10 +87017,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，46 家公司均值：主 2.19 / 平 3.01 / 客 3.8。市场倾向 墨西哥。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
+          "pubDate": "Tue, 08 Dec 2026 22:00:49 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -87106,9 +87255,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -87184,7 +87333,7 @@ window.MATCHES = [
       "home": 2.1,
       "away": 1.31
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -87527,7 +87676,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-01",
       "rawTime": "12:00 UTC-4",
       "homeName": "England",
@@ -87621,12 +87770,12 @@ window.MATCHES = [
     "expandedMarkets": {
       "over25": 43,
       "under25": 57,
-      "bttsYes": 40,
-      "bttsNo": 60,
-      "homeWinBy2Plus": 40,
-      "awayWinBy2Plus": 2,
+      "bttsYes": 41,
+      "bttsNo": 59,
+      "homeWinBy2Plus": 38,
+      "awayWinBy2Plus": 3,
       "lowScoreDraw": 24,
-      "expectedTotalGoals": 2.43,
+      "expectedTotalGoals": 2.44,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -87736,10 +87885,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 50,
+        "homeScore": 48,
         "awayScore": 50,
-        "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "contribution": -0.12,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
       },
       {
         "name": "赔率市场",
@@ -87747,7 +87896,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -87983,11 +88132,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 50,
+        "homeScore": 48,
         "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "goalLift": -0.03,
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
       }
     },
     "marketSignals": {
@@ -88015,22 +88164,34 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 4,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
+        {
+          "title": "Barry pens open letter on how football coaches can drive social change",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT"
+        },
+        {
+          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
+        },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
           "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT"
-        },
-        {
-          "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
-          "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -88046,9 +88207,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "英格兰",
@@ -88241,19 +88402,48 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
+            {
+              "title": "Barry pens open letter on how football coaches can drive social change",
+              "source": "feeds.bbci.co.uk",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT",
+              "description": "England assistant coach Anthony Barry writes an open letter to support a new charity detailing how he believes grassroots football coaches can drive positive social change.",
+              "bodyText": "",
+              "bodyError": ""
+            },
             {
               "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
               "source": "www.theguardian.com",
@@ -88266,9 +88456,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -88314,7 +88504,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -88344,7 +88534,7 @@ window.MATCHES = [
       "home": 2.49,
       "away": 0.78
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -88684,7 +88874,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-01",
       "rawTime": "13:00 UTC-7",
       "homeName": "Belgium",
@@ -88777,17 +88967,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 57,
-      "under25": 43,
-      "bttsYes": 61,
-      "bttsNo": 39,
-      "homeWinBy2Plus": 29,
+      "over25": 62,
+      "under25": 38,
+      "bttsYes": 63,
+      "bttsNo": 37,
+      "homeWinBy2Plus": 33,
       "awayWinBy2Plus": 9,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 3.02,
+      "lowScoreDraw": 18,
+      "expectedTotalGoals": 3.27,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
-      "upsetRisk": "中"
+      "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "connected",
@@ -89399,9 +89589,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -89477,7 +89667,7 @@ window.MATCHES = [
       "home": 2.55,
       "away": 1.67
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -89817,7 +90007,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-01",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -89910,14 +90100,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 41,
-      "under25": 59,
-      "bttsYes": 50,
-      "bttsNo": 50,
+      "over25": 36,
+      "under25": 64,
+      "bttsYes": 45,
+      "bttsNo": 55,
       "homeWinBy2Plus": 27,
-      "awayWinBy2Plus": 5,
-      "lowScoreDraw": 34,
-      "expectedTotalGoals": 2.53,
+      "awayWinBy2Plus": 4,
+      "lowScoreDraw": 36,
+      "expectedTotalGoals": 2.35,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -90038,7 +90228,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -90306,16 +90496,22 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
+        },
+        {
+          "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+          "pubDate": "Wed, 9 Dec 2026 11:09:06 EST"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -90538,9 +90734,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -90616,7 +90812,7 @@ window.MATCHES = [
       "home": 2.54,
       "away": 0.89
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -90956,7 +91152,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-02",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -91049,14 +91245,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 49,
-      "under25": 51,
-      "bttsYes": 60,
-      "bttsNo": 40,
-      "homeWinBy2Plus": 20,
+      "over25": 46,
+      "under25": 54,
+      "bttsYes": 58,
+      "bttsNo": 42,
+      "homeWinBy2Plus": 18,
       "awayWinBy2Plus": 11,
-      "lowScoreDraw": 29,
-      "expectedTotalGoals": 2.81,
+      "lowScoreDraw": 31,
+      "expectedTotalGoals": 2.68,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -91177,7 +91373,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -91445,8 +91641,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
@@ -91454,13 +91656,13 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         },
         {
-          "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-          "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT"
+          "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+          "pubDate": "Wed, 9 Dec 2026 10:33:36 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -91680,22 +91882,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-              "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT",
-              "description": "11 goals, 10 scorers, three comebacks and a 99th-minute winner, this was the most absurd end to the most absurd evening anyone ever experienced For a moment José David Martínez was the most unpopular man in all of Spain, but it turned out he was in on it too. Born in Águilas on the Murcian sea, now aged 33 and a referee by trade, at 10.54pm on Sunday he stood at the edge of the pitch at the Metropolitano where 67,006 people came but many more will one day say they had and raised the board, telling the world the time of their lives was nearly up. There was a nine on it, which was a lot but nowhere near enough. Nine? They could have carried on for 90, would have carried on for ever. Not the men out there – it was a wonder they could still walk – but everyone else, please . Instead, this proved perfect, the fourth official extending them exactly the time needed for the most absurd end to the most absurd evening anyone had experienced, part of the plan. Only you couldn’t plan this, couldn’t make it up and if you tried no one would believe you, which is why football out-films film. The Odyssey was on Movistar on Sunday night; switch over for twice the epic, and there too was Troy. Third v fourth, Atlético Madrid v Real Betis, was always going to be good; this , whatever this was, was ridiculous. A football match with 10 goals from 10 players and three comebacks, where Atlético led 2-0, Betis led 4-2 and Atlético led 5-4. Where, by the time Martínez stood, it was 5-5, already the silliest thing you’ve seen. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -91771,7 +91963,7 @@ window.MATCHES = [
       "home": 2.02,
       "away": 1.44
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -92114,7 +92306,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-02",
       "rawTime": "19:00 UTC-4",
       "homeName": "Portugal",
@@ -92206,14 +92398,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 38,
-      "under25": 62,
-      "bttsYes": 50,
-      "bttsNo": 50,
+      "over25": 35,
+      "under25": 65,
+      "bttsYes": 48,
+      "bttsNo": 52,
       "homeWinBy2Plus": 17,
       "awayWinBy2Plus": 9,
       "lowScoreDraw": 35,
-      "expectedTotalGoals": 2.32,
+      "expectedTotalGoals": 2.22,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "中"
@@ -92828,9 +93020,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -92906,7 +93098,7 @@ window.MATCHES = [
       "home": 1.85,
       "away": 1.39
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -93246,7 +93438,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-02",
       "rawTime": "20:00 UTC-7",
       "homeName": "Switzerland",
@@ -93338,17 +93530,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 47,
-      "under25": 53,
-      "bttsYes": 57,
-      "bttsNo": 43,
-      "homeWinBy2Plus": 15,
-      "awayWinBy2Plus": 15,
-      "lowScoreDraw": 28,
-      "expectedTotalGoals": 2.66,
-      "totalGoalsLean": "大小球均衡",
-      "bttsLean": "双方进球",
-      "upsetRisk": "高"
+      "over25": 41,
+      "under25": 59,
+      "bttsYes": 52,
+      "bttsNo": 48,
+      "homeWinBy2Plus": 16,
+      "awayWinBy2Plus": 13,
+      "lowScoreDraw": 31,
+      "expectedTotalGoals": 2.39,
+      "totalGoalsLean": "小于2.5球",
+      "bttsLean": "双方进球均衡",
+      "upsetRisk": "中"
     },
     "marketCalibration": {
       "status": "connected",
@@ -93960,9 +94152,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -94038,7 +94230,7 @@ window.MATCHES = [
       "home": 1.93,
       "away": 1.77
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -94378,7 +94570,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-03",
       "rawTime": "13:00 UTC-5",
       "homeName": "Australia",
@@ -94471,14 +94663,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 37,
-      "under25": 63,
-      "bttsYes": 48,
-      "bttsNo": 52,
-      "homeWinBy2Plus": 16,
-      "awayWinBy2Plus": 11,
-      "lowScoreDraw": 33,
-      "expectedTotalGoals": 2.22,
+      "over25": 42,
+      "under25": 58,
+      "bttsYes": 54,
+      "bttsNo": 46,
+      "homeWinBy2Plus": 17,
+      "awayWinBy2Plus": 12,
+      "lowScoreDraw": 32,
+      "expectedTotalGoals": 2.48,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "中"
@@ -95121,9 +95313,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -95199,7 +95391,7 @@ window.MATCHES = [
       "home": 1.84,
       "away": 1.66
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -95528,7 +95720,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-03",
       "rawTime": "18:00 UTC-4",
       "homeName": "Argentina",
@@ -95621,15 +95813,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 49,
-      "under25": 51,
-      "bttsYes": 43,
-      "bttsNo": 57,
-      "homeWinBy2Plus": 44,
-      "awayWinBy2Plus": 3,
-      "lowScoreDraw": 20,
-      "expectedTotalGoals": 2.68,
-      "totalGoalsLean": "大小球均衡",
+      "over25": 43,
+      "under25": 57,
+      "bttsYes": 40,
+      "bttsNo": 60,
+      "homeWinBy2Plus": 40,
+      "awayWinBy2Plus": 2,
+      "lowScoreDraw": 24,
+      "expectedTotalGoals": 2.46,
+      "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
     },
@@ -95749,7 +95941,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -95980,9 +96172,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -96014,19 +96206,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，45 家公司均值：主 1.14 / 平 8.27 / 客 20.6。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -96151,22 +96334,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96242,7 +96415,7 @@ window.MATCHES = [
       "home": 2.93,
       "away": 0.93
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -96582,7 +96755,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-03",
       "rawTime": "20:30 UTC-5",
       "homeName": "Colombia",
@@ -96674,14 +96847,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 24,
-      "under25": 76,
-      "bttsYes": 34,
-      "bttsNo": 66,
-      "homeWinBy2Plus": 24,
-      "awayWinBy2Plus": 2,
-      "lowScoreDraw": 42,
-      "expectedTotalGoals": 1.89,
+      "over25": 31,
+      "under25": 69,
+      "bttsYes": 39,
+      "bttsNo": 61,
+      "homeWinBy2Plus": 27,
+      "awayWinBy2Plus": 3,
+      "lowScoreDraw": 38,
+      "expectedTotalGoals": 2.14,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -97325,9 +97498,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -97403,7 +97576,7 @@ window.MATCHES = [
       "home": 2.36,
       "away": 0.74
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -97743,7 +97916,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-04",
       "rawTime": "12:00 UTC-5",
       "homeName": "Canada",
@@ -97836,14 +98009,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 55,
-      "under25": 45,
+      "over25": 46,
+      "under25": 54,
       "bttsYes": 57,
       "bttsNo": 43,
-      "homeWinBy2Plus": 7,
-      "awayWinBy2Plus": 33,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.92,
+      "homeWinBy2Plus": 8,
+      "awayWinBy2Plus": 22,
+      "lowScoreDraw": 32,
+      "expectedTotalGoals": 2.72,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -98458,9 +98631,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -98536,7 +98709,7 @@ window.MATCHES = [
       "home": 1.3,
       "away": 2.56
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -98876,7 +99049,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-04",
       "rawTime": "17:00 UTC-4",
       "homeName": "Paraguay",
@@ -98969,16 +99142,16 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 49,
-      "under25": 51,
-      "bttsYes": 45,
-      "bttsNo": 55,
+      "over25": 50,
+      "under25": 50,
+      "bttsYes": 46,
+      "bttsNo": 54,
       "homeWinBy2Plus": 3,
       "awayWinBy2Plus": 42,
       "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.66,
+      "expectedTotalGoals": 2.72,
       "totalGoalsLean": "大小球均衡",
-      "bttsLean": "至少一方零封",
+      "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
     },
     "marketCalibration": {
@@ -99591,9 +99764,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -99669,7 +99842,7 @@ window.MATCHES = [
       "home": 0.95,
       "away": 3.02
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -100009,7 +100182,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-05",
       "rawTime": "16:00 UTC-4",
       "homeName": "Brazil",
@@ -100102,17 +100275,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 57,
-      "under25": 43,
-      "bttsYes": 61,
-      "bttsNo": 39,
-      "homeWinBy2Plus": 28,
+      "over25": 61,
+      "under25": 39,
+      "bttsYes": 63,
+      "bttsNo": 37,
+      "homeWinBy2Plus": 32,
       "awayWinBy2Plus": 9,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 3,
+      "lowScoreDraw": 19,
+      "expectedTotalGoals": 3.21,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
-      "upsetRisk": "中"
+      "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "connected",
@@ -100230,7 +100403,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -100498,16 +100671,28 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
+        },
+        {
+          "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+          "pubDate": "Wed, 9 Dec 2026 11:09:06 EST"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -100730,9 +100915,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100808,7 +100993,7 @@ window.MATCHES = [
       "home": 2.73,
       "away": 1.41
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -101151,7 +101336,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-05",
       "rawTime": "18:00 UTC-6",
       "homeName": "Mexico",
@@ -101244,15 +101429,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 52,
-      "under25": 48,
-      "bttsYes": 63,
-      "bttsNo": 37,
-      "homeWinBy2Plus": 15,
-      "awayWinBy2Plus": 16,
-      "lowScoreDraw": 28,
-      "expectedTotalGoals": 2.94,
-      "totalGoalsLean": "大小球均衡",
+      "over25": 56,
+      "under25": 44,
+      "bttsYes": 66,
+      "bttsNo": 34,
+      "homeWinBy2Plus": 17,
+      "awayWinBy2Plus": 15,
+      "lowScoreDraw": 26,
+      "expectedTotalGoals": 3.12,
+      "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
     },
@@ -101362,9 +101547,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 50,
-        "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "awayScore": 48,
+        "contribution": 0.12,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
       },
       {
         "name": "赔率市场",
@@ -101372,7 +101557,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -101609,10 +101794,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "awayScore": 48,
+        "goalLift": -0.03,
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
       }
     },
     "marketSignals": {
@@ -101640,22 +101825,34 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 4,
       "articles": [
         {
-          "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
-          "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT"
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
         },
         {
-          "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
+          "title": "Barry pens open letter on how football coaches can drive social change",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT"
+        },
+        {
+          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
           "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
-          "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
+          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
+        },
+        {
+          "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
+          "pubDate": "Tue, 08 Dec 2026 22:00:49 GMT"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -101671,9 +101868,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "墨西哥",
@@ -101866,19 +102063,48 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
+            {
+              "title": "Barry pens open letter on how football coaches can drive social change",
+              "source": "feeds.bbci.co.uk",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT",
+              "description": "England assistant coach Anthony Barry writes an open letter to support a new charity detailing how he believes grassroots football coaches can drive positive social change.",
+              "bodyText": "",
+              "bodyError": ""
+            },
             {
               "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
               "source": "www.theguardian.com",
@@ -101891,9 +102117,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -101939,7 +102165,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -101969,7 +102195,7 @@ window.MATCHES = [
       "home": 1.9,
       "away": 2.12
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -102312,7 +102538,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-06",
       "rawTime": "14:00 UTC-5",
       "homeName": "Portugal",
@@ -102404,14 +102630,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 46,
-      "under25": 54,
+      "over25": 45,
+      "under25": 55,
       "bttsYes": 58,
       "bttsNo": 42,
-      "homeWinBy2Plus": 13,
+      "homeWinBy2Plus": 12,
       "awayWinBy2Plus": 16,
-      "lowScoreDraw": 31,
-      "expectedTotalGoals": 2.67,
+      "lowScoreDraw": 32,
+      "expectedTotalGoals": 2.66,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -102532,7 +102758,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -102800,8 +103026,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
@@ -102809,13 +103041,13 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         },
         {
-          "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-          "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT"
+          "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+          "pubDate": "Wed, 9 Dec 2026 10:33:36 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -103035,22 +103267,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-              "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT",
-              "description": "11 goals, 10 scorers, three comebacks and a 99th-minute winner, this was the most absurd end to the most absurd evening anyone ever experienced For a moment José David Martínez was the most unpopular man in all of Spain, but it turned out he was in on it too. Born in Águilas on the Murcian sea, now aged 33 and a referee by trade, at 10.54pm on Sunday he stood at the edge of the pitch at the Metropolitano where 67,006 people came but many more will one day say they had and raised the board, telling the world the time of their lives was nearly up. There was a nine on it, which was a lot but nowhere near enough. Nine? They could have carried on for 90, would have carried on for ever. Not the men out there – it was a wonder they could still walk – but everyone else, please . Instead, this proved perfect, the fourth official extending them exactly the time needed for the most absurd end to the most absurd evening anyone had experienced, part of the plan. Only you couldn’t plan this, couldn’t make it up and if you tried no one would believe you, which is why football out-films film. The Odyssey was on Movistar on Sunday night; switch over for twice the epic, and there too was Troy. Third v fourth, Atlético Madrid v Real Betis, was always going to be good; this , whatever this was, was ridiculous. A football match with 10 goals from 10 players and three comebacks, where Atlético led 2-0, Betis led 4-2 and Atlético led 5-4. Where, by the time Martínez stood, it was 5-5, already the silliest thing you’ve seen. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -103126,7 +103348,7 @@ window.MATCHES = [
       "home": 1.76,
       "away": 1.88
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -103467,7 +103689,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-06",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -103560,15 +103782,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 54,
-      "under25": 46,
-      "bttsYes": 64,
-      "bttsNo": 36,
-      "homeWinBy2Plus": 14,
-      "awayWinBy2Plus": 18,
-      "lowScoreDraw": 27,
-      "expectedTotalGoals": 3.04,
-      "totalGoalsLean": "大小球均衡",
+      "over25": 61,
+      "under25": 39,
+      "bttsYes": 66,
+      "bttsNo": 34,
+      "homeWinBy2Plus": 13,
+      "awayWinBy2Plus": 23,
+      "lowScoreDraw": 20,
+      "expectedTotalGoals": 3.21,
+      "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
     },
@@ -103688,7 +103910,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -103956,16 +104178,22 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
+        },
+        {
+          "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+          "pubDate": "Wed, 9 Dec 2026 11:09:06 EST"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -104191,9 +104419,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -104269,7 +104497,7 @@ window.MATCHES = [
       "home": 1.66,
       "away": 2.09
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -104609,7 +104837,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-07",
       "rawTime": "12:00 UTC-4",
       "homeName": "Argentina",
@@ -104702,15 +104930,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 58,
-      "under25": 42,
-      "bttsYes": 53,
-      "bttsNo": 47,
-      "homeWinBy2Plus": 44,
+      "over25": 53,
+      "under25": 47,
+      "bttsYes": 51,
+      "bttsNo": 49,
+      "homeWinBy2Plus": 40,
       "awayWinBy2Plus": 4,
-      "lowScoreDraw": 18,
-      "expectedTotalGoals": 3.06,
-      "totalGoalsLean": "大于2.5球",
+      "lowScoreDraw": 21,
+      "expectedTotalGoals": 2.84,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
     },
@@ -104830,7 +105058,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -105061,9 +105289,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -105095,19 +105323,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，45 家公司均值：主 1.37 / 平 4.74 / 客 9.25。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -105330,22 +105549,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105421,7 +105630,7 @@ window.MATCHES = [
       "home": 2.75,
       "away": 1.19
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -105761,7 +105970,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-07",
       "rawTime": "13:00 UTC-7",
       "homeName": "Switzerland",
@@ -105853,14 +106062,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 47,
-      "under25": 53,
-      "bttsYes": 58,
-      "bttsNo": 42,
-      "homeWinBy2Plus": 14,
-      "awayWinBy2Plus": 16,
-      "lowScoreDraw": 29,
-      "expectedTotalGoals": 2.68,
+      "over25": 50,
+      "under25": 50,
+      "bttsYes": 60,
+      "bttsNo": 40,
+      "homeWinBy2Plus": 16,
+      "awayWinBy2Plus": 15,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 2.8,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
@@ -106504,9 +106713,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -106582,7 +106791,7 @@ window.MATCHES = [
       "home": 1.81,
       "away": 2.06
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -106922,7 +107131,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-09",
       "rawTime": "16:00 UTC-4",
       "homeName": "France",
@@ -107019,10 +107228,10 @@ window.MATCHES = [
       "under25": 36,
       "bttsYes": 67,
       "bttsNo": 33,
-      "homeWinBy2Plus": 28,
-      "awayWinBy2Plus": 12,
+      "homeWinBy2Plus": 29,
+      "awayWinBy2Plus": 11,
       "lowScoreDraw": 18,
-      "expectedTotalGoals": 3.38,
+      "expectedTotalGoals": 3.37,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -107634,9 +107843,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -107712,7 +107921,7 @@ window.MATCHES = [
       "home": 2.3,
       "away": 1.65
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -108052,7 +108261,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-10",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -108144,17 +108353,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 58,
-      "under25": 42,
-      "bttsYes": 67,
-      "bttsNo": 33,
-      "homeWinBy2Plus": 16,
-      "awayWinBy2Plus": 17,
-      "lowScoreDraw": 25,
-      "expectedTotalGoals": 3.17,
-      "totalGoalsLean": "大于2.5球",
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 64,
+      "bttsNo": 36,
+      "homeWinBy2Plus": 17,
+      "awayWinBy2Plus": 14,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 3.02,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
-      "upsetRisk": "高"
+      "upsetRisk": "中"
     },
     "marketCalibration": {
       "status": "connected",
@@ -108272,7 +108481,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -108540,8 +108749,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
@@ -108549,13 +108764,13 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         },
         {
-          "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-          "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT"
+          "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+          "pubDate": "Wed, 9 Dec 2026 10:33:36 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -108775,22 +108990,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-              "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT",
-              "description": "11 goals, 10 scorers, three comebacks and a 99th-minute winner, this was the most absurd end to the most absurd evening anyone ever experienced For a moment José David Martínez was the most unpopular man in all of Spain, but it turned out he was in on it too. Born in Águilas on the Murcian sea, now aged 33 and a referee by trade, at 10.54pm on Sunday he stood at the edge of the pitch at the Metropolitano where 67,006 people came but many more will one day say they had and raised the board, telling the world the time of their lives was nearly up. There was a nine on it, which was a lot but nowhere near enough. Nine? They could have carried on for 90, would have carried on for ever. Not the men out there – it was a wonder they could still walk – but everyone else, please . Instead, this proved perfect, the fourth official extending them exactly the time needed for the most absurd end to the most absurd evening anyone had experienced, part of the plan. Only you couldn’t plan this, couldn’t make it up and if you tried no one would believe you, which is why football out-films film. The Odyssey was on Movistar on Sunday night; switch over for twice the epic, and there too was Troy. Third v fourth, Atlético Madrid v Real Betis, was always going to be good; this , whatever this was, was ridiculous. A football match with 10 goals from 10 players and three comebacks, where Atlético led 2-0, Betis led 4-2 and Atlético led 5-4. Where, by the time Martínez stood, it was 5-5, already the silliest thing you’ve seen. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -108866,7 +109071,7 @@ window.MATCHES = [
       "home": 2,
       "away": 1.92
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -109210,7 +109415,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-11",
       "rawTime": "17:00 UTC-4",
       "homeName": "Norway",
@@ -109303,14 +109508,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 47,
-      "under25": 53,
-      "bttsYes": 56,
-      "bttsNo": 44,
-      "homeWinBy2Plus": 6,
-      "awayWinBy2Plus": 26,
-      "lowScoreDraw": 31,
-      "expectedTotalGoals": 2.77,
+      "over25": 53,
+      "under25": 47,
+      "bttsYes": 57,
+      "bttsNo": 43,
+      "homeWinBy2Plus": 9,
+      "awayWinBy2Plus": 28,
+      "lowScoreDraw": 23,
+      "expectedTotalGoals": 2.83,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -109421,9 +109626,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 50,
-        "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "awayScore": 48,
+        "contribution": 0.12,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
       },
       {
         "name": "赔率市场",
@@ -109431,7 +109636,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -109668,10 +109873,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "awayScore": 48,
+        "goalLift": -0.03,
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
       }
     },
     "marketSignals": {
@@ -109699,22 +109904,34 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 4,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
+        {
+          "title": "Barry pens open letter on how football coaches can drive social change",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT"
+        },
+        {
+          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
+        },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
           "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT"
-        },
-        {
-          "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
-          "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -109727,9 +109944,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "挪威",
@@ -109922,19 +110139,48 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
+            {
+              "title": "Barry pens open letter on how football coaches can drive social change",
+              "source": "feeds.bbci.co.uk",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT",
+              "description": "England assistant coach Anthony Barry writes an open letter to support a new charity detailing how he believes grassroots football coaches can drive positive social change.",
+              "bodyText": "",
+              "bodyError": ""
+            },
             {
               "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
               "source": "www.theguardian.com",
@@ -109947,9 +110193,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -109995,7 +110241,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -110025,7 +110271,7 @@ window.MATCHES = [
       "home": 1.33,
       "away": 2.3
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -110365,7 +110611,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-11",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -110459,14 +110705,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 56,
-      "under25": 44,
-      "bttsYes": 59,
-      "bttsNo": 41,
-      "homeWinBy2Plus": 31,
-      "awayWinBy2Plus": 8,
+      "over25": 57,
+      "under25": 43,
+      "bttsYes": 60,
+      "bttsNo": 40,
+      "homeWinBy2Plus": 30,
+      "awayWinBy2Plus": 9,
       "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.96,
+      "expectedTotalGoals": 3.01,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -110587,7 +110833,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -110818,9 +111064,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -110852,19 +111098,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，47 家公司均值：主 1.7 / 平 3.57 / 客 5.58。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -111087,22 +111324,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111178,7 +111405,7 @@ window.MATCHES = [
       "home": 2.73,
       "away": 1.42
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -111518,7 +111745,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-14",
       "rawTime": "14:00 UTC-5",
       "homeName": "France",
@@ -111610,15 +111837,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 59,
-      "under25": 41,
-      "bttsYes": 64,
-      "bttsNo": 36,
-      "homeWinBy2Plus": 24,
-      "awayWinBy2Plus": 13,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 3.12,
-      "totalGoalsLean": "大于2.5球",
+      "over25": 52,
+      "under25": 48,
+      "bttsYes": 63,
+      "bttsNo": 37,
+      "homeWinBy2Plus": 19,
+      "awayWinBy2Plus": 12,
+      "lowScoreDraw": 28,
+      "expectedTotalGoals": 2.94,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
     },
@@ -111738,7 +111965,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -112006,8 +112233,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
           "source": "www.theguardian.com",
@@ -112015,13 +112248,13 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         },
         {
-          "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-          "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT"
+          "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+          "pubDate": "Wed, 9 Dec 2026 10:33:36 EST"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -112241,22 +112474,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-              "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT",
-              "description": "11 goals, 10 scorers, three comebacks and a 99th-minute winner, this was the most absurd end to the most absurd evening anyone ever experienced For a moment José David Martínez was the most unpopular man in all of Spain, but it turned out he was in on it too. Born in Águilas on the Murcian sea, now aged 33 and a referee by trade, at 10.54pm on Sunday he stood at the edge of the pitch at the Metropolitano where 67,006 people came but many more will one day say they had and raised the board, telling the world the time of their lives was nearly up. There was a nine on it, which was a lot but nowhere near enough. Nine? They could have carried on for 90, would have carried on for ever. Not the men out there – it was a wonder they could still walk – but everyone else, please . Instead, this proved perfect, the fourth official extending them exactly the time needed for the most absurd end to the most absurd evening anyone had experienced, part of the plan. Only you couldn’t plan this, couldn’t make it up and if you tried no one would believe you, which is why football out-films film. The Odyssey was on Movistar on Sunday night; switch over for twice the epic, and there too was Troy. Third v fourth, Atlético Madrid v Real Betis, was always going to be good; this , whatever this was, was ridiculous. A football match with 10 goals from 10 players and three comebacks, where Atlético led 2-0, Betis led 4-2 and Atlético led 5-4. Where, by the time Martínez stood, it was 5-5, already the silliest thing you’ve seen. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -112332,7 +112555,7 @@ window.MATCHES = [
       "home": 2.28,
       "away": 1.73
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -112675,7 +112898,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-15",
       "rawTime": "15:00 UTC-4",
       "homeName": "England",
@@ -112768,14 +112991,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 54,
-      "under25": 46,
-      "bttsYes": 64,
-      "bttsNo": 36,
+      "over25": 52,
+      "under25": 48,
+      "bttsYes": 63,
+      "bttsNo": 37,
       "homeWinBy2Plus": 16,
       "awayWinBy2Plus": 15,
-      "lowScoreDraw": 27,
-      "expectedTotalGoals": 3,
+      "lowScoreDraw": 28,
+      "expectedTotalGoals": 2.92,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -112885,10 +113108,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 50,
+        "homeScore": 48,
         "awayScore": 50,
-        "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "contribution": -0.12,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
       },
       {
         "name": "赔率市场",
@@ -112896,7 +113119,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -113132,11 +113355,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 50,
+        "homeScore": 48,
         "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "goalLift": -0.03,
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 0 条。"
       }
     },
     "marketSignals": {
@@ -113164,28 +113387,34 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 4,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
+        {
+          "title": "Barry pens open letter on how football coaches can drive social change",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT"
+        },
+        {
+          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
+        },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
           "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT"
-        },
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        },
-        {
-          "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
-          "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -113201,9 +113430,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "英格兰",
@@ -113396,19 +113625,48 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
+            {
+              "title": "Barry pens open letter on how football coaches can drive social change",
+              "source": "feeds.bbci.co.uk",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT",
+              "description": "England assistant coach Anthony Barry writes an open letter to support a new charity detailing how he believes grassroots football coaches can drive positive social change.",
+              "bodyText": "",
+              "bodyError": ""
+            },
             {
               "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
               "source": "www.theguardian.com",
@@ -113417,22 +113675,13 @@ window.MATCHES = [
               "description": "Head coach has proved to be what the team needed, helped by Irish greats Katie McCabe and Denise O’Sullivan When the final whistle blew on Saturday at a sold-out Aviva Stadium in Dublin, tears fell, voices cracked and jubilation echoed. It was the biggest crowd for a women’s football match in Ireland. Victory against Poland confirmed the Republic of Ireland’s place at the Women’s World Cup in 2027 and bookended an extraordinary 10-year journey for the team. The head coach, Carla Ward, stood on the touchline, taking it all in. It wasn’t long before she was embraced by her seven-year-old daughter, Hartley, who had surprised her by flying in from England to celebrate, despite starring in a nativity play at 10am the next day. It was scarcely believable that just 19 months earlier, Ward had stood on a touchline in Koper, Slovenia, when the final whistle blew on a 4-0 defeat for her Ireland side. Continue reading...",
               "bodyText": "",
               "bodyError": ""
-            },
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
             }
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -113478,7 +113727,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -113508,7 +113757,7 @@ window.MATCHES = [
       "home": 1.75,
       "away": 2.13
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -113852,7 +114101,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-18",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -113944,15 +114193,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 59,
-      "under25": 41,
-      "bttsYes": 68,
-      "bttsNo": 32,
-      "homeWinBy2Plus": 18,
-      "awayWinBy2Plus": 15,
-      "lowScoreDraw": 24,
-      "expectedTotalGoals": 3.26,
-      "totalGoalsLean": "大于2.5球",
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 64,
+      "bttsNo": 36,
+      "homeWinBy2Plus": 17,
+      "awayWinBy2Plus": 14,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 3.02,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
     },
@@ -114062,9 +114311,9 @@ window.MATCHES = [
         "name": "临场新闻",
         "weight": 6,
         "homeScore": 50,
-        "awayScore": 50,
-        "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "awayScore": 48,
+        "contribution": 0.12,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
       },
       {
         "name": "赔率市场",
@@ -114072,7 +114321,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -114309,10 +114558,10 @@ window.MATCHES = [
       },
       "newsImpact": {
         "homeScore": 50,
-        "awayScore": 50,
-        "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "awayScore": 48,
+        "goalLift": -0.03,
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。 公开新闻伤停线索：主队 0 条，客队 1 条。"
       }
     },
     "marketSignals": {
@@ -114340,22 +114589,34 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 4,
       "articles": [
+        {
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
+        },
+        {
+          "title": "Barry pens open letter on how football coaches can drive social change",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT"
+        },
+        {
+          "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+          "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT"
+        },
         {
           "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
           "pubDate": "Tue, 08 Dec 2026 12:14:00 GMT"
-        },
-        {
-          "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
-          "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -114368,9 +114629,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "法国",
@@ -114563,19 +114824,48 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": []
+          "articles": [
+            {
+              "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+              "pubDate": "Wed, 09 Dec 2026 15:15:20 GMT",
+              "description": "Sign up now! Sign up now! Sign up now? Sign up now! When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croquet hoop Jakub Markovic, all was well in the Allianz Arena. After just five minutes, Bayern Munich were a goal up against supposed no-hopers whose most recent Bigger Cup win occurred 19 years ago. More specifically, on the same day José Mourinho first left Chelsea and India’s Yuvraj Singh biffed England’s Stuart Broad for six sixes in an over in the first T20 World Cup. Despite a shaky start to this season’s campaign, Bayern looked set fair to increase their 40-match unbeaten streak (W37 D3) in the Bigger Cup group stage and mega-league before advancing to the last 16 without having to muddy their haferlschuhe in the knockout phase playoffs. Yes, Manchester City shaded an 11-goal thriller v Exeter last season [ Tuesday’s Football Daily ] – the xG was 2.4 v 0.7. Rounded to whole numbers that’s 2-1. As all modern football fans know xG is a better guide than that old fashioned nonsense of the actual goals scored and 10-1!’ – Andrew Long. You asked for us to insert our own joke over Jeff Bezos/Amazon’s stake in Liverpool . My main concern is that they fund a new player in January and he’s delivered to Everton by mistake” – Darian Boyd. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
           "articles": [
+            {
+              "title": "Barry pens open letter on how football coaches can drive social change",
+              "source": "feeds.bbci.co.uk",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cvglrpp83exlo?at_medium=RSS&at_campaign=rss",
+              "pubDate": "Wed, 09 Dec 2026 16:17:30 GMT",
+              "description": "England assistant coach Anthony Barry writes an open letter to support a new charity detailing how he believes grassroots football coaches can drive positive social change.",
+              "bodyText": "",
+              "bodyError": ""
+            },
             {
               "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
               "source": "www.theguardian.com",
@@ -114588,9 +114878,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -114636,7 +114926,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -114666,7 +114956,7 @@ window.MATCHES = [
       "home": 1.98,
       "away": 1.58
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -115007,7 +115297,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-08T20:14:11.113Z",
+      "fetchedAt": "2026-12-09T22:15:16.419Z",
       "rawDate": "2026-07-19",
       "rawTime": "15:00 UTC-4",
       "homeName": "Spain",
@@ -115100,14 +115390,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 53,
-      "under25": 47,
-      "bttsYes": 63,
-      "bttsNo": 37,
-      "homeWinBy2Plus": 12,
-      "awayWinBy2Plus": 19,
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 64,
+      "bttsNo": 36,
+      "homeWinBy2Plus": 13,
+      "awayWinBy2Plus": 18,
       "lowScoreDraw": 27,
-      "expectedTotalGoals": 2.96,
+      "expectedTotalGoals": 3.02,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -115499,10 +115789,10 @@ window.MATCHES = [
       "articleCount": 3,
       "articles": [
         {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
+          "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+          "source": "feeds.bbci.co.uk",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Wed, 09 Dec 2026 10:24:41 GMT"
         },
         {
           "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
@@ -115511,10 +115801,10 @@ window.MATCHES = [
           "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT"
         },
         {
-          "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-          "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT"
+          "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+          "source": "www.espn.com",
+          "link": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+          "pubDate": "Wed, 9 Dec 2026 10:33:36 EST"
         }
       ],
       "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
@@ -115737,31 +116027,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            },
-            {
-              "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
-              "pubDate": "Mon, 07 Dec 2026 14:32:15 GMT",
-              "description": "11 goals, 10 scorers, three comebacks and a 99th-minute winner, this was the most absurd end to the most absurd evening anyone ever experienced For a moment José David Martínez was the most unpopular man in all of Spain, but it turned out he was in on it too. Born in Águilas on the Murcian sea, now aged 33 and a referee by trade, at 10.54pm on Sunday he stood at the edge of the pitch at the Metropolitano where 67,006 people came but many more will one day say they had and raised the board, telling the world the time of their lives was nearly up. There was a nine on it, which was a lot but nowhere near enough. Nine? They could have carried on for 90, would have carried on for ever. Not the men out there – it was a wonder they could still walk – but everyone else, please . Instead, this proved perfect, the fourth official extending them exactly the time needed for the most absurd end to the most absurd evening anyone had experienced, part of the plan. Only you couldn’t plan this, couldn’t make it up and if you tried no one would believe you, which is why football out-films film. The Odyssey was on Movistar on Sunday night; switch over for twice the epic, and there too was Troy. Third v fourth, Atlético Madrid v Real Betis, was always going to be good; this , whatever this was, was ridiculous. A football match with 10 goals from 10 players and three comebacks, where Atlético led 2-0, Betis led 4-2 and Atlético led 5-4. Where, by the time Martínez stood, it was 5-5, already the silliest thing you’ve seen. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-08T20:14:11.113Z",
+      "updatedAt": "2026-12-09T22:15:16.419Z",
       "dataQuality": {
-        "updatedAt": "2026-12-08T20:14:11.113Z",
+        "updatedAt": "2026-12-09T22:15:16.419Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -115837,7 +116108,7 @@ window.MATCHES = [
       "home": 1.71,
       "away": 2.06
     },
-    "analysisUpdated": "2026-12-08",
+    "analysisUpdated": "2026-12-09",
     "predictionLock": {
       "status": "locked-pre-match",
       "source": "snapshots/prediction-locks.json",
@@ -115882,16 +116153,16 @@ window.MATCHES = [
 ];
 
 window.ANALYSIS_BACKTEST = {
-  "updatedAt": "2026-12-08T20:14:11.113Z",
+  "updatedAt": "2026-12-09T22:15:16.419Z",
   "completedCount": 104,
-  "outcomeHitRate": 59,
+  "outcomeHitRate": 57,
   "highConfidenceCount": 1,
   "highConfidenceHitRate": 0,
-  "topScoreCoverage": 41,
+  "topScoreCoverage": 39,
   "scoreBandCoverage": 67,
-  "scoreScenarioCoverage": 84,
-  "averageBrier": 0.5274,
-  "averageLogLoss": 0.8794,
+  "scoreScenarioCoverage": 85,
+  "averageBrier": 0.5244,
+  "averageLogLoss": 0.8763,
   "drawRecall": 24,
   "lockedPredictionCount": 72,
   "versionBreakdown": [
@@ -122190,7 +122461,7 @@ window.ANALYSIS_BACKTEST = {
       "sampleCount": 4,
       "outcomeHitRate": 75,
       "topScoreCoverage": 50,
-      "scoreBandCoverage": 50,
+      "scoreBandCoverage": 75,
       "scoreScenarioCoverage": 75,
       "averageBrier": 0.4907,
       "averageLogLoss": 0.8017,
@@ -122228,7 +122499,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 44,
+              "chance": 42,
               "examples": [
                 "0-0",
                 "1-1"
@@ -122236,7 +122507,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 30,
+              "chance": 31,
               "examples": [
                 "0-1",
                 "0-2",
@@ -122245,7 +122516,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队小胜",
-              "chance": 11,
+              "chance": 12,
               "examples": [
                 "1-0",
                 "2-1",
@@ -122256,7 +122527,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "客队不败低比分",
-              "chance": 79,
+              "chance": 78,
               "examples": [
                 "0-0",
                 "1-1",
@@ -122265,7 +122536,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队不败低比分",
-              "chance": 55,
+              "chance": 54,
               "examples": [
                 "0-0",
                 "1-1",
@@ -122274,7 +122545,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 44,
+              "chance": 42,
               "examples": [
                 "0-0",
                 "1-1"
@@ -122410,7 +122681,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 22,
+              "chance": 24,
               "examples": [
                 "2-1",
                 "2-0",
@@ -122419,7 +122690,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 17,
+              "chance": 19,
               "examples": [
                 "1-1",
                 "0-0"
@@ -122427,7 +122698,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队大胜",
-              "chance": 17,
+              "chance": 16,
               "examples": [
                 "3-0",
                 "4-1",
@@ -122438,7 +122709,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 44,
+              "chance": 48,
               "examples": [
                 "1-1",
                 "2-1",
@@ -122446,21 +122717,21 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
-              "label": "主队优势胜",
-              "chance": 39,
-              "examples": [
-                "2-0",
-                "3-1",
-                "3-0"
-              ]
-            },
-            {
               "label": "主队胜出覆盖",
-              "chance": 54,
+              "chance": 53,
               "examples": [
                 "2-1",
                 "2-0",
                 "3-1"
+              ]
+            },
+            {
+              "label": "主队优势胜",
+              "chance": 37,
+              "examples": [
+                "2-0",
+                "3-1",
+                "3-0"
               ]
             }
           ],
@@ -122487,7 +122758,7 @@ window.ANALYSIS_BACKTEST = {
           "actualScore": "5-1",
           "actualScoreBand": "主队大胜",
           "topScoreHit": false,
-          "scoreBandHit": false,
+          "scoreBandHit": true,
           "scoreScenarioHit": true,
           "confidence": 74,
           "brier": 0.3606,
@@ -122501,58 +122772,58 @@ window.ANALYSIS_BACKTEST = {
           ],
           "scoreBands": [
             {
+              "label": "主队小胜",
+              "chance": 25,
+              "examples": [
+                "2-1",
+                "2-0",
+                "1-0"
+              ]
+            },
+            {
               "label": "低比分平局",
-              "chance": 31,
+              "chance": 20,
               "examples": [
                 "1-1",
                 "0-0"
               ]
             },
             {
-              "label": "主队小胜",
-              "chance": 22,
+              "label": "主队大胜",
+              "chance": 15,
               "examples": [
-                "2-1",
-                "2-0",
-                "1-0"
-              ]
-            },
-            {
-              "label": "客队小胜",
-              "chance": 13,
-              "examples": [
-                "1-2",
-                "0-1",
-                "0-2"
+                "3-0",
+                "4-1",
+                "4-0"
               ]
             }
           ],
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 57,
+              "chance": 50,
               "examples": [
                 "1-1",
-                "0-0",
-                "2-1"
-              ]
-            },
-            {
-              "label": "客队不败低比分",
-              "chance": 45,
-              "examples": [
-                "1-1",
-                "0-0",
-                "1-2"
+                "2-1",
+                "2-0"
               ]
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 41,
+              "chance": 52,
               "examples": [
                 "2-1",
                 "2-0",
                 "1-0"
+              ]
+            },
+            {
+              "label": "主队优势胜",
+              "chance": 36,
+              "examples": [
+                "2-0",
+                "3-1",
+                "3-0"
               ]
             }
           ],
@@ -122569,12 +122840,12 @@ window.ANALYSIS_BACKTEST = {
       "label": "历史回放基准",
       "note": "未赛前锁定，按当前模型回放，只用于调参参考",
       "sampleCount": 32,
-      "outcomeHitRate": 47,
-      "topScoreCoverage": 50,
-      "scoreBandCoverage": 72,
-      "scoreScenarioCoverage": 78,
-      "averageBrier": 0.571,
-      "averageLogLoss": 0.9241,
+      "outcomeHitRate": 41,
+      "topScoreCoverage": 44,
+      "scoreBandCoverage": 69,
+      "scoreScenarioCoverage": 81,
+      "averageBrier": 0.5612,
+      "averageLogLoss": 0.9141,
       "lockedCount": 0,
       "rows": [
         {
@@ -122596,23 +122867,23 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": false,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 64,
-          "brier": 0.9374,
-          "logLoss": 1.5606,
+          "confidence": 63,
+          "brier": 0.9134,
+          "logLoss": 1.5141,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
             37,
-            42,
-            21
+            41,
+            22
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 38,
+              "chance": 36,
               "examples": [
-                "0-0",
-                "1-1"
+                "1-1",
+                "0-0"
               ]
             },
             {
@@ -122637,28 +122908,28 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 68,
+              "chance": 66,
               "examples": [
-                "0-0",
                 "1-1",
+                "0-0",
                 "1-0"
               ]
             },
             {
               "label": "客队不败低比分",
-              "chance": 56,
+              "chance": 55,
               "examples": [
-                "0-0",
                 "1-1",
+                "0-0",
                 "0-1"
               ]
             },
             {
               "label": "低比分平局",
-              "chance": 38,
+              "chance": 36,
               "examples": [
-                "0-0",
-                "1-1"
+                "1-1",
+                "0-0"
               ]
             }
           ],
@@ -122684,28 +122955,28 @@ window.ANALYSIS_BACKTEST = {
           "scoreBandHit": true,
           "scoreScenarioHit": true,
           "confidence": 76,
-          "brier": 0.2106,
-          "logLoss": 0.4463,
+          "brier": 0.2234,
+          "logLoss": 0.462,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            64,
-            27,
+            63,
+            28,
             9
           ],
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 38,
+              "chance": 37,
               "examples": [
-                "2-0",
                 "1-0",
+                "2-0",
                 "2-1"
               ]
             },
             {
               "label": "低比分平局",
-              "chance": 24,
+              "chance": 25,
               "examples": [
                 "1-1",
                 "0-0"
@@ -122713,7 +122984,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队大胜",
-              "chance": 19,
+              "chance": 18,
               "examples": [
                 "3-0",
                 "4-0",
@@ -122724,25 +122995,25 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 70,
+              "chance": 71,
               "examples": [
-                "2-0",
                 "1-0",
+                "2-0",
                 "1-1"
               ]
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 64,
+              "chance": 63,
               "examples": [
-                "2-0",
                 "1-0",
+                "2-0",
                 "3-0"
               ]
             },
             {
               "label": "主队优势胜",
-              "chance": 41,
+              "chance": 40,
               "examples": [
                 "2-0",
                 "3-0",
@@ -122771,20 +123042,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 65,
-          "brier": 0.4902,
-          "logLoss": 0.7985,
+          "confidence": 68,
+          "brier": 0.4526,
+          "logLoss": 0.755,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
             14,
-            41,
-            45
+            39,
+            47
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 35,
+              "chance": 32,
               "examples": [
                 "1-1",
                 "0-0"
@@ -122792,16 +123063,16 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 27,
+              "chance": 26,
               "examples": [
-                "0-1",
                 "0-2",
+                "0-1",
                 "1-2"
               ]
             },
             {
               "label": "客队大胜",
-              "chance": 12,
+              "chance": 13,
               "examples": [
                 "0-3",
                 "0-4",
@@ -122812,28 +123083,28 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "客队不败低比分",
-              "chance": 67,
+              "chance": 64,
               "examples": [
                 "1-1",
                 "0-0",
-                "0-1"
+                "0-2"
               ]
             },
             {
               "label": "主队不败低比分",
-              "chance": 46,
+              "chance": 43,
               "examples": [
                 "1-1",
                 "0-0",
-                "1-0"
+                "2-1"
               ]
             },
             {
               "label": "客队胜出覆盖",
-              "chance": 45,
+              "chance": 47,
               "examples": [
-                "0-1",
                 "0-2",
+                "0-1",
                 "1-2"
               ]
             }
@@ -122859,20 +123130,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": false,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 62,
-          "brier": 0.6098,
-          "logLoss": 0.9943,
+          "confidence": 65,
+          "brier": 0.6662,
+          "logLoss": 1.0788,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            37,
-            40,
-            23
+            34,
+            41,
+            25
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 32,
+              "chance": 33,
               "examples": [
                 "1-1",
                 "0-0"
@@ -122880,16 +123151,16 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队小胜",
-              "chance": 22,
+              "chance": 21,
               "examples": [
-                "1-0",
                 "2-1",
+                "1-0",
                 "2-0"
               ]
             },
             {
               "label": "客队小胜",
-              "chance": 16,
+              "chance": 17,
               "examples": [
                 "1-2",
                 "0-1",
@@ -122900,16 +123171,16 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 58,
+              "chance": 56,
               "examples": [
                 "1-1",
                 "0-0",
-                "1-0"
+                "2-1"
               ]
             },
             {
               "label": "客队不败低比分",
-              "chance": 49,
+              "chance": 51,
               "examples": [
                 "1-1",
                 "0-0",
@@ -122917,12 +123188,11 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
-              "label": "主队胜出覆盖",
-              "chance": 37,
+              "label": "低比分平局",
+              "chance": 33,
               "examples": [
-                "1-0",
-                "2-1",
-                "2-0"
+                "1-1",
+                "0-0"
               ]
             }
           ],
@@ -122946,529 +123216,6 @@ window.ANALYSIS_BACKTEST = {
           "actualScoreBand": "主队小胜",
           "topScoreHit": true,
           "scoreBandHit": true,
-          "scoreScenarioHit": true,
-          "confidence": 63,
-          "brier": 0.5966,
-          "logLoss": 0.9676,
-          "marketOutcome": "",
-          "marketHit": null,
-          "probabilities": [
-            38,
-            41,
-            21
-          ],
-          "scoreBands": [
-            {
-              "label": "低比分平局",
-              "chance": 34,
-              "examples": [
-                "1-1",
-                "0-0"
-              ]
-            },
-            {
-              "label": "主队小胜",
-              "chance": 23,
-              "examples": [
-                "1-0",
-                "2-0",
-                "2-1"
-              ]
-            },
-            {
-              "label": "客队小胜",
-              "chance": 15,
-              "examples": [
-                "1-2",
-                "0-1",
-                "0-2"
-              ]
-            }
-          ],
-          "scoreScenarios": [
-            {
-              "label": "主队不败低比分",
-              "chance": 61,
-              "examples": [
-                "1-1",
-                "0-0",
-                "1-0"
-              ]
-            },
-            {
-              "label": "客队不败低比分",
-              "chance": 50,
-              "examples": [
-                "1-1",
-                "0-0",
-                "1-2"
-              ]
-            },
-            {
-              "label": "主队胜出覆盖",
-              "chance": 38,
-              "examples": [
-                "1-0",
-                "2-0",
-                "2-1"
-              ]
-            }
-          ],
-          "marketProbabilities": null
-        },
-        {
-          "id": "can-qat-10",
-          "match": "加拿大 vs 卡塔尔",
-          "date": "2026-06-19",
-          "kickoffTime": "06:00",
-          "kickoff": "2026-06-18T22:00:00.000Z",
-          "predictionSource": "current-model",
-          "lockedAt": null,
-          "modelVersion": "retro",
-          "modelVersionLabel": "历史回放基准",
-          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
-          "actualOutcome": "主胜",
-          "predictedOutcome": "平局",
-          "outcomeHit": false,
-          "actualScore": "6-0",
-          "actualScoreBand": "主队大胜",
-          "topScoreHit": false,
-          "scoreBandHit": true,
-          "scoreScenarioHit": false,
-          "confidence": 64,
-          "brier": 0.5222,
-          "logLoss": 0.7985,
-          "marketOutcome": "",
-          "marketHit": null,
-          "probabilities": [
-            45,
-            46,
-            9
-          ],
-          "scoreBands": [
-            {
-              "label": "低比分平局",
-              "chance": 44,
-              "examples": [
-                "0-0",
-                "1-1"
-              ]
-            },
-            {
-              "label": "主队小胜",
-              "chance": 33,
-              "examples": [
-                "1-0",
-                "2-0",
-                "2-1"
-              ]
-            },
-            {
-              "label": "主队大胜",
-              "chance": 9,
-              "examples": [
-                "3-0",
-                "4-0",
-                "4-1"
-              ]
-            }
-          ],
-          "scoreScenarios": [
-            {
-              "label": "主队不败低比分",
-              "chance": 83,
-              "examples": [
-                "0-0",
-                "1-0",
-                "1-1"
-              ]
-            },
-            {
-              "label": "客队不败低比分",
-              "chance": 52,
-              "examples": [
-                "0-0",
-                "1-1",
-                "0-1"
-              ]
-            },
-            {
-              "label": "低比分平局",
-              "chance": 44,
-              "examples": [
-                "0-0",
-                "1-1"
-              ]
-            }
-          ],
-          "marketProbabilities": null
-        },
-        {
-          "id": "sui-bih-9",
-          "match": "瑞士 vs 波黑",
-          "date": "2026-06-19",
-          "kickoffTime": "03:00",
-          "kickoff": "2026-06-18T19:00:00.000Z",
-          "predictionSource": "current-model",
-          "lockedAt": null,
-          "modelVersion": "retro",
-          "modelVersionLabel": "历史回放基准",
-          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
-          "actualOutcome": "主胜",
-          "predictedOutcome": "主胜",
-          "outcomeHit": true,
-          "actualScore": "4-1",
-          "actualScoreBand": "主队大胜",
-          "topScoreHit": false,
-          "scoreBandHit": false,
-          "scoreScenarioHit": false,
-          "confidence": 64,
-          "brier": 0.5096,
-          "logLoss": 0.821,
-          "marketOutcome": "",
-          "marketHit": null,
-          "probabilities": [
-            44,
-            42,
-            14
-          ],
-          "scoreBands": [
-            {
-              "label": "低比分平局",
-              "chance": 37,
-              "examples": [
-                "1-1",
-                "0-0"
-              ]
-            },
-            {
-              "label": "主队小胜",
-              "chance": 28,
-              "examples": [
-                "1-0",
-                "2-0",
-                "2-1"
-              ]
-            },
-            {
-              "label": "客队小胜",
-              "chance": 11,
-              "examples": [
-                "0-1",
-                "1-2",
-                "0-2"
-              ]
-            }
-          ],
-          "scoreScenarios": [
-            {
-              "label": "主队不败低比分",
-              "chance": 70,
-              "examples": [
-                "1-1",
-                "0-0",
-                "1-0"
-              ]
-            },
-            {
-              "label": "客队不败低比分",
-              "chance": 49,
-              "examples": [
-                "1-1",
-                "0-0",
-                "0-1"
-              ]
-            },
-            {
-              "label": "低比分平局",
-              "chance": 37,
-              "examples": [
-                "1-1",
-                "0-0"
-              ]
-            }
-          ],
-          "marketProbabilities": null
-        },
-        {
-          "id": "cze-rsa-3",
-          "match": "捷克 vs 南非",
-          "date": "2026-06-19",
-          "kickoffTime": "00:00",
-          "kickoff": "2026-06-18T16:00:00.000Z",
-          "predictionSource": "current-model",
-          "lockedAt": null,
-          "modelVersion": "retro",
-          "modelVersionLabel": "历史回放基准",
-          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
-          "actualOutcome": "平局",
-          "predictedOutcome": "平局",
-          "outcomeHit": true,
-          "actualScore": "1-1",
-          "actualScoreBand": "低比分平局",
-          "topScoreHit": true,
-          "scoreBandHit": true,
-          "scoreScenarioHit": true,
-          "confidence": 63,
-          "brier": 0.5334,
-          "logLoss": 0.8916,
-          "marketOutcome": "",
-          "marketHit": null,
-          "probabilities": [
-            37,
-            41,
-            22
-          ],
-          "scoreBands": [
-            {
-              "label": "低比分平局",
-              "chance": 37,
-              "examples": [
-                "0-0",
-                "1-1"
-              ]
-            },
-            {
-              "label": "主队小胜",
-              "chance": 28,
-              "examples": [
-                "1-0",
-                "2-0",
-                "2-1"
-              ]
-            },
-            {
-              "label": "客队小胜",
-              "chance": 18,
-              "examples": [
-                "0-1",
-                "1-2",
-                "0-2"
-              ]
-            }
-          ],
-          "scoreScenarios": [
-            {
-              "label": "主队不败低比分",
-              "chance": 69,
-              "examples": [
-                "0-0",
-                "1-1",
-                "1-0"
-              ]
-            },
-            {
-              "label": "客队不败低比分",
-              "chance": 57,
-              "examples": [
-                "0-0",
-                "1-1",
-                "0-1"
-              ]
-            },
-            {
-              "label": "低比分平局",
-              "chance": 37,
-              "examples": [
-                "0-0",
-                "1-1"
-              ]
-            }
-          ],
-          "marketProbabilities": null
-        },
-        {
-          "id": "uzb-col-62",
-          "match": "乌兹别克斯坦 vs 哥伦比亚",
-          "date": "2026-06-18",
-          "kickoffTime": "10:00",
-          "kickoff": "2026-06-18T02:00:00.000Z",
-          "predictionSource": "current-model",
-          "lockedAt": null,
-          "modelVersion": "retro",
-          "modelVersionLabel": "历史回放基准",
-          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
-          "actualOutcome": "客胜",
-          "predictedOutcome": "客胜",
-          "outcomeHit": true,
-          "actualScore": "1-3",
-          "actualScoreBand": "客队对攻胜",
-          "topScoreHit": false,
-          "scoreBandHit": false,
-          "scoreScenarioHit": false,
-          "confidence": 65,
-          "brier": 0.4824,
-          "logLoss": 0.7765,
-          "marketOutcome": "",
-          "marketHit": null,
-          "probabilities": [
-            12,
-            42,
-            46
-          ],
-          "scoreBands": [
-            {
-              "label": "低比分平局",
-              "chance": 38,
-              "examples": [
-                "0-0",
-                "1-1"
-              ]
-            },
-            {
-              "label": "客队小胜",
-              "chance": 30,
-              "examples": [
-                "0-1",
-                "0-2",
-                "1-2"
-              ]
-            },
-            {
-              "label": "客队大胜",
-              "chance": 11,
-              "examples": [
-                "0-3",
-                "0-4",
-                "1-4"
-              ]
-            }
-          ],
-          "scoreScenarios": [
-            {
-              "label": "客队不败低比分",
-              "chance": 73,
-              "examples": [
-                "0-0",
-                "1-1",
-                "0-1"
-              ]
-            },
-            {
-              "label": "主队不败低比分",
-              "chance": 48,
-              "examples": [
-                "0-0",
-                "1-1",
-                "1-0"
-              ]
-            },
-            {
-              "label": "低比分平局",
-              "chance": 38,
-              "examples": [
-                "0-0",
-                "1-1"
-              ]
-            }
-          ],
-          "marketProbabilities": null
-        },
-        {
-          "id": "gha-pan-68",
-          "match": "加纳 vs 巴拿马",
-          "date": "2026-06-18",
-          "kickoffTime": "07:00",
-          "kickoff": "2026-06-17T23:00:00.000Z",
-          "predictionSource": "current-model",
-          "lockedAt": null,
-          "modelVersion": "retro",
-          "modelVersionLabel": "历史回放基准",
-          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
-          "actualOutcome": "主胜",
-          "predictedOutcome": "平局",
-          "outcomeHit": false,
-          "actualScore": "1-0",
-          "actualScoreBand": "主队小胜",
-          "topScoreHit": true,
-          "scoreBandHit": true,
-          "scoreScenarioHit": true,
-          "confidence": 66,
-          "brier": 0.9866,
-          "logLoss": 1.6607,
-          "marketOutcome": "",
-          "marketHit": null,
-          "probabilities": [
-            19,
-            44,
-            37
-          ],
-          "scoreBands": [
-            {
-              "label": "低比分平局",
-              "chance": 42,
-              "examples": [
-                "0-0",
-                "1-1"
-              ]
-            },
-            {
-              "label": "客队小胜",
-              "chance": 30,
-              "examples": [
-                "0-1",
-                "0-2",
-                "1-2"
-              ]
-            },
-            {
-              "label": "主队小胜",
-              "chance": 17,
-              "examples": [
-                "1-0",
-                "2-1",
-                "2-0"
-              ]
-            }
-          ],
-          "scoreScenarios": [
-            {
-              "label": "客队不败低比分",
-              "chance": 74,
-              "examples": [
-                "0-0",
-                "1-1",
-                "0-1"
-              ]
-            },
-            {
-              "label": "主队不败低比分",
-              "chance": 59,
-              "examples": [
-                "0-0",
-                "1-1",
-                "1-0"
-              ]
-            },
-            {
-              "label": "低比分平局",
-              "chance": 42,
-              "examples": [
-                "0-0",
-                "1-1"
-              ]
-            }
-          ],
-          "marketProbabilities": null
-        },
-        {
-          "id": "eng-cro-67",
-          "match": "英格兰 vs 克罗地亚",
-          "date": "2026-06-18",
-          "kickoffTime": "04:00",
-          "kickoff": "2026-06-17T20:00:00.000Z",
-          "predictionSource": "current-model",
-          "lockedAt": null,
-          "modelVersion": "retro",
-          "modelVersionLabel": "历史回放基准",
-          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
-          "actualOutcome": "主胜",
-          "predictedOutcome": "平局",
-          "outcomeHit": false,
-          "actualScore": "4-2",
-          "actualScoreBand": "主队对攻胜",
-          "topScoreHit": false,
-          "scoreBandHit": false,
           "scoreScenarioHit": true,
           "confidence": 64,
           "brier": 0.6008,
@@ -123540,6 +123287,529 @@ window.ANALYSIS_BACKTEST = {
           "marketProbabilities": null
         },
         {
+          "id": "can-qat-10",
+          "match": "加拿大 vs 卡塔尔",
+          "date": "2026-06-19",
+          "kickoffTime": "06:00",
+          "kickoff": "2026-06-18T22:00:00.000Z",
+          "predictionSource": "current-model",
+          "lockedAt": null,
+          "modelVersion": "retro",
+          "modelVersionLabel": "历史回放基准",
+          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
+          "actualOutcome": "主胜",
+          "predictedOutcome": "平局",
+          "outcomeHit": false,
+          "actualScore": "6-0",
+          "actualScoreBand": "主队大胜",
+          "topScoreHit": false,
+          "scoreBandHit": false,
+          "scoreScenarioHit": false,
+          "confidence": 64,
+          "brier": 0.5352,
+          "logLoss": 0.821,
+          "marketOutcome": "",
+          "marketHit": null,
+          "probabilities": [
+            44,
+            46,
+            10
+          ],
+          "scoreBands": [
+            {
+              "label": "低比分平局",
+              "chance": 44,
+              "examples": [
+                "0-0",
+                "1-1"
+              ]
+            },
+            {
+              "label": "主队小胜",
+              "chance": 33,
+              "examples": [
+                "1-0",
+                "2-0",
+                "2-1"
+              ]
+            },
+            {
+              "label": "客队小胜",
+              "chance": 9,
+              "examples": [
+                "0-1",
+                "1-2",
+                "0-2"
+              ]
+            }
+          ],
+          "scoreScenarios": [
+            {
+              "label": "主队不败低比分",
+              "chance": 81,
+              "examples": [
+                "0-0",
+                "1-1",
+                "1-0"
+              ]
+            },
+            {
+              "label": "客队不败低比分",
+              "chance": 53,
+              "examples": [
+                "0-0",
+                "1-1",
+                "0-1"
+              ]
+            },
+            {
+              "label": "低比分平局",
+              "chance": 44,
+              "examples": [
+                "0-0",
+                "1-1"
+              ]
+            }
+          ],
+          "marketProbabilities": null
+        },
+        {
+          "id": "sui-bih-9",
+          "match": "瑞士 vs 波黑",
+          "date": "2026-06-19",
+          "kickoffTime": "03:00",
+          "kickoff": "2026-06-18T19:00:00.000Z",
+          "predictionSource": "current-model",
+          "lockedAt": null,
+          "modelVersion": "retro",
+          "modelVersionLabel": "历史回放基准",
+          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
+          "actualOutcome": "主胜",
+          "predictedOutcome": "主胜",
+          "outcomeHit": true,
+          "actualScore": "4-1",
+          "actualScoreBand": "主队大胜",
+          "topScoreHit": false,
+          "scoreBandHit": true,
+          "scoreScenarioHit": true,
+          "confidence": 67,
+          "brier": 0.4634,
+          "logLoss": 0.755,
+          "marketOutcome": "",
+          "marketHit": null,
+          "probabilities": [
+            47,
+            41,
+            12
+          ],
+          "scoreBands": [
+            {
+              "label": "低比分平局",
+              "chance": 36,
+              "examples": [
+                "1-1",
+                "0-0"
+              ]
+            },
+            {
+              "label": "主队小胜",
+              "chance": 30,
+              "examples": [
+                "1-0",
+                "2-0",
+                "2-1"
+              ]
+            },
+            {
+              "label": "主队大胜",
+              "chance": 12,
+              "examples": [
+                "3-0",
+                "4-0",
+                "4-1"
+              ]
+            }
+          ],
+          "scoreScenarios": [
+            {
+              "label": "主队不败低比分",
+              "chance": 72,
+              "examples": [
+                "1-1",
+                "0-0",
+                "1-0"
+              ]
+            },
+            {
+              "label": "客队不败低比分",
+              "chance": 47,
+              "examples": [
+                "1-1",
+                "0-0",
+                "0-1"
+              ]
+            },
+            {
+              "label": "主队胜出覆盖",
+              "chance": 47,
+              "examples": [
+                "1-0",
+                "2-0",
+                "2-1"
+              ]
+            }
+          ],
+          "marketProbabilities": null
+        },
+        {
+          "id": "cze-rsa-3",
+          "match": "捷克 vs 南非",
+          "date": "2026-06-19",
+          "kickoffTime": "00:00",
+          "kickoff": "2026-06-18T16:00:00.000Z",
+          "predictionSource": "current-model",
+          "lockedAt": null,
+          "modelVersion": "retro",
+          "modelVersionLabel": "历史回放基准",
+          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
+          "actualOutcome": "平局",
+          "predictedOutcome": "平局",
+          "outcomeHit": true,
+          "actualScore": "1-1",
+          "actualScoreBand": "低比分平局",
+          "topScoreHit": true,
+          "scoreBandHit": true,
+          "scoreScenarioHit": true,
+          "confidence": 63,
+          "brier": 0.5334,
+          "logLoss": 0.8916,
+          "marketOutcome": "",
+          "marketHit": null,
+          "probabilities": [
+            37,
+            41,
+            22
+          ],
+          "scoreBands": [
+            {
+              "label": "低比分平局",
+              "chance": 36,
+              "examples": [
+                "1-1",
+                "0-0"
+              ]
+            },
+            {
+              "label": "主队小胜",
+              "chance": 27,
+              "examples": [
+                "1-0",
+                "2-0",
+                "2-1"
+              ]
+            },
+            {
+              "label": "客队小胜",
+              "chance": 17,
+              "examples": [
+                "0-1",
+                "1-2",
+                "0-2"
+              ]
+            }
+          ],
+          "scoreScenarios": [
+            {
+              "label": "主队不败低比分",
+              "chance": 66,
+              "examples": [
+                "1-1",
+                "0-0",
+                "1-0"
+              ]
+            },
+            {
+              "label": "客队不败低比分",
+              "chance": 55,
+              "examples": [
+                "1-1",
+                "0-0",
+                "0-1"
+              ]
+            },
+            {
+              "label": "低比分平局",
+              "chance": 36,
+              "examples": [
+                "1-1",
+                "0-0"
+              ]
+            }
+          ],
+          "marketProbabilities": null
+        },
+        {
+          "id": "uzb-col-62",
+          "match": "乌兹别克斯坦 vs 哥伦比亚",
+          "date": "2026-06-18",
+          "kickoffTime": "10:00",
+          "kickoff": "2026-06-18T02:00:00.000Z",
+          "predictionSource": "current-model",
+          "lockedAt": null,
+          "modelVersion": "retro",
+          "modelVersionLabel": "历史回放基准",
+          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
+          "actualOutcome": "客胜",
+          "predictedOutcome": "平局",
+          "outcomeHit": false,
+          "actualScore": "1-3",
+          "actualScoreBand": "客队对攻胜",
+          "topScoreHit": false,
+          "scoreBandHit": false,
+          "scoreScenarioHit": false,
+          "confidence": 66,
+          "brier": 0.6062,
+          "logLoss": 0.9416,
+          "marketOutcome": "",
+          "marketHit": null,
+          "probabilities": [
+            15,
+            46,
+            39
+          ],
+          "scoreBands": [
+            {
+              "label": "低比分平局",
+              "chance": 42,
+              "examples": [
+                "0-0",
+                "1-1"
+              ]
+            },
+            {
+              "label": "客队小胜",
+              "chance": 27,
+              "examples": [
+                "0-1",
+                "0-2",
+                "1-2"
+              ]
+            },
+            {
+              "label": "主队小胜",
+              "chance": 13,
+              "examples": [
+                "1-0",
+                "2-1",
+                "2-0"
+              ]
+            }
+          ],
+          "scoreScenarios": [
+            {
+              "label": "客队不败低比分",
+              "chance": 73,
+              "examples": [
+                "0-0",
+                "1-1",
+                "0-1"
+              ]
+            },
+            {
+              "label": "主队不败低比分",
+              "chance": 55,
+              "examples": [
+                "0-0",
+                "1-1",
+                "1-0"
+              ]
+            },
+            {
+              "label": "低比分平局",
+              "chance": 42,
+              "examples": [
+                "0-0",
+                "1-1"
+              ]
+            }
+          ],
+          "marketProbabilities": null
+        },
+        {
+          "id": "gha-pan-68",
+          "match": "加纳 vs 巴拿马",
+          "date": "2026-06-18",
+          "kickoffTime": "07:00",
+          "kickoff": "2026-06-17T23:00:00.000Z",
+          "predictionSource": "current-model",
+          "lockedAt": null,
+          "modelVersion": "retro",
+          "modelVersionLabel": "历史回放基准",
+          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
+          "actualOutcome": "主胜",
+          "predictedOutcome": "平局",
+          "outcomeHit": false,
+          "actualScore": "1-0",
+          "actualScoreBand": "主队小胜",
+          "topScoreHit": false,
+          "scoreBandHit": true,
+          "scoreScenarioHit": true,
+          "confidence": 63,
+          "brier": 1.0088,
+          "logLoss": 1.7148,
+          "marketOutcome": "",
+          "marketHit": null,
+          "probabilities": [
+            18,
+            42,
+            40
+          ],
+          "scoreBands": [
+            {
+              "label": "低比分平局",
+              "chance": 39,
+              "examples": [
+                "0-0",
+                "1-1"
+              ]
+            },
+            {
+              "label": "客队小胜",
+              "chance": 31,
+              "examples": [
+                "0-1",
+                "0-2",
+                "1-2"
+              ]
+            },
+            {
+              "label": "主队小胜",
+              "chance": 16,
+              "examples": [
+                "1-0",
+                "2-1",
+                "2-0"
+              ]
+            }
+          ],
+          "scoreScenarios": [
+            {
+              "label": "客队不败低比分",
+              "chance": 74,
+              "examples": [
+                "0-0",
+                "1-1",
+                "0-1"
+              ]
+            },
+            {
+              "label": "主队不败低比分",
+              "chance": 56,
+              "examples": [
+                "0-0",
+                "1-1",
+                "1-0"
+              ]
+            },
+            {
+              "label": "低比分平局",
+              "chance": 39,
+              "examples": [
+                "0-0",
+                "1-1"
+              ]
+            }
+          ],
+          "marketProbabilities": null
+        },
+        {
+          "id": "eng-cro-67",
+          "match": "英格兰 vs 克罗地亚",
+          "date": "2026-06-18",
+          "kickoffTime": "04:00",
+          "kickoff": "2026-06-17T20:00:00.000Z",
+          "predictionSource": "current-model",
+          "lockedAt": null,
+          "modelVersion": "retro",
+          "modelVersionLabel": "历史回放基准",
+          "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
+          "actualOutcome": "主胜",
+          "predictedOutcome": "平局",
+          "outcomeHit": false,
+          "actualScore": "4-2",
+          "actualScoreBand": "主队对攻胜",
+          "topScoreHit": false,
+          "scoreBandHit": false,
+          "scoreScenarioHit": false,
+          "confidence": 65,
+          "brier": 0.6386,
+          "logLoss": 1.0217,
+          "marketOutcome": "",
+          "marketHit": null,
+          "probabilities": [
+            36,
+            43,
+            21
+          ],
+          "scoreBands": [
+            {
+              "label": "低比分平局",
+              "chance": 37,
+              "examples": [
+                "1-1",
+                "0-0"
+              ]
+            },
+            {
+              "label": "主队小胜",
+              "chance": 24,
+              "examples": [
+                "1-0",
+                "2-0",
+                "2-1"
+              ]
+            },
+            {
+              "label": "客队小胜",
+              "chance": 16,
+              "examples": [
+                "0-1",
+                "1-2",
+                "0-2"
+              ]
+            }
+          ],
+          "scoreScenarios": [
+            {
+              "label": "主队不败低比分",
+              "chance": 64,
+              "examples": [
+                "1-1",
+                "0-0",
+                "1-0"
+              ]
+            },
+            {
+              "label": "客队不败低比分",
+              "chance": 54,
+              "examples": [
+                "1-1",
+                "0-0",
+                "0-1"
+              ]
+            },
+            {
+              "label": "低比分平局",
+              "chance": 37,
+              "examples": [
+                "1-1",
+                "0-0"
+              ]
+            }
+          ],
+          "marketProbabilities": null
+        },
+        {
           "id": "por-cod-61",
           "match": "葡萄牙 vs 刚果（金）",
           "date": "2026-06-18",
@@ -123558,37 +123828,37 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 76,
-          "brier": 0.8762,
-          "logLoss": 1.2379,
+          "confidence": 66,
+          "brier": 0.5766,
+          "logLoss": 0.8916,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            60,
-            29,
-            11
+            46,
+            41,
+            13
           ],
           "scoreBands": [
             {
-              "label": "主队小胜",
-              "chance": 35,
-              "examples": [
-                "2-0",
-                "1-0",
-                "2-1"
-              ]
-            },
-            {
               "label": "低比分平局",
-              "chance": 25,
+              "chance": 36,
               "examples": [
                 "1-1",
                 "0-0"
               ]
             },
             {
+              "label": "主队小胜",
+              "chance": 28,
+              "examples": [
+                "1-0",
+                "2-0",
+                "2-1"
+              ]
+            },
+            {
               "label": "主队大胜",
-              "chance": 17,
+              "chance": 12,
               "examples": [
                 "3-0",
                 "4-0",
@@ -123599,29 +123869,29 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 68,
+              "chance": 70,
               "examples": [
                 "1-1",
-                "2-0",
+                "0-0",
                 "1-0"
               ]
             },
             {
-              "label": "主队胜出覆盖",
-              "chance": 60,
+              "label": "客队不败低比分",
+              "chance": 47,
               "examples": [
-                "2-0",
-                "1-0",
-                "2-1"
+                "1-1",
+                "0-0",
+                "0-1"
               ]
             },
             {
-              "label": "主队优势胜",
-              "chance": 38,
+              "label": "主队胜出覆盖",
+              "chance": 46,
               "examples": [
+                "1-0",
                 "2-0",
-                "3-0",
-                "3-1"
+                "2-1"
               ]
             }
           ],
@@ -123647,36 +123917,36 @@ window.ANALYSIS_BACKTEST = {
           "scoreBandHit": false,
           "scoreScenarioHit": true,
           "confidence": 76,
-          "brier": 0.2106,
-          "logLoss": 0.4463,
+          "brier": 0.2234,
+          "logLoss": 0.462,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            64,
-            27,
+            63,
+            28,
             9
           ],
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 37,
+              "chance": 38,
               "examples": [
-                "2-0",
                 "1-0",
+                "2-0",
                 "2-1"
               ]
             },
             {
               "label": "低比分平局",
-              "chance": 24,
+              "chance": 25,
               "examples": [
-                "1-1",
-                "0-0"
+                "0-0",
+                "1-1"
               ]
             },
             {
               "label": "主队大胜",
-              "chance": 19,
+              "chance": 18,
               "examples": [
                 "3-0",
                 "4-0",
@@ -123687,25 +123957,25 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 70,
+              "chance": 72,
               "examples": [
-                "2-0",
                 "1-0",
-                "1-1"
+                "2-0",
+                "0-0"
               ]
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 64,
+              "chance": 63,
               "examples": [
-                "2-0",
                 "1-0",
+                "2-0",
                 "3-0"
               ]
             },
             {
               "label": "主队优势胜",
-              "chance": 42,
+              "chance": 40,
               "examples": [
                 "2-0",
                 "3-0",
@@ -123734,29 +124004,29 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": false,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 74,
-          "brier": 0.3224,
-          "logLoss": 0.6162,
+          "confidence": 76,
+          "brier": 0.2976,
+          "logLoss": 0.5798,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            54,
+            56,
             28,
-            18
+            16
           ],
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 27,
+              "chance": 29,
               "examples": [
-                "2-1",
                 "2-0",
+                "2-1",
                 "1-0"
               ]
             },
             {
               "label": "低比分平局",
-              "chance": 21,
+              "chance": 22,
               "examples": [
                 "1-1",
                 "0-0"
@@ -123764,40 +124034,40 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队大胜",
-              "chance": 15,
+              "chance": 16,
               "examples": [
                 "3-0",
-                "4-1",
-                "4-0"
+                "4-0",
+                "4-1"
               ]
             }
           ],
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 54,
+              "chance": 57,
               "examples": [
                 "1-1",
-                "2-1",
-                "2-0"
+                "2-0",
+                "2-1"
               ]
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 54,
+              "chance": 56,
               "examples": [
-                "2-1",
                 "2-0",
+                "2-1",
                 "1-0"
               ]
             },
             {
               "label": "主队优势胜",
-              "chance": 36,
+              "chance": 38,
               "examples": [
                 "2-0",
-                "3-1",
-                "3-0"
+                "3-0",
+                "3-1"
               ]
             }
           ],
@@ -123815,27 +124085,27 @@ window.ANALYSIS_BACKTEST = {
           "modelVersionLabel": "历史回放基准",
           "modelVersionNote": "未赛前锁定，按当前模型回放，不参与版本成绩混算",
           "actualOutcome": "客胜",
-          "predictedOutcome": "客胜",
-          "outcomeHit": true,
+          "predictedOutcome": "平局",
+          "outcomeHit": false,
           "actualScore": "1-4",
           "actualScoreBand": "客队大胜",
           "topScoreHit": false,
-          "scoreBandHit": true,
+          "scoreBandHit": false,
           "scoreScenarioHit": true,
-          "confidence": 65,
-          "brier": 0.4902,
-          "logLoss": 0.7985,
+          "confidence": 62,
+          "brier": 0.5294,
+          "logLoss": 0.844,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
             14,
-            41,
-            45
+            43,
+            43
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 35,
+              "chance": 38,
               "examples": [
                 "1-1",
                 "0-0"
@@ -123851,19 +124121,19 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
-              "label": "客队大胜",
+              "label": "主队小胜",
               "chance": 11,
               "examples": [
-                "0-3",
-                "0-4",
-                "1-4"
+                "1-0",
+                "2-1",
+                "2-0"
               ]
             }
           ],
           "scoreScenarios": [
             {
               "label": "客队不败低比分",
-              "chance": 68,
+              "chance": 70,
               "examples": [
                 "1-1",
                 "0-0",
@@ -123872,7 +124142,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队不败低比分",
-              "chance": 47,
+              "chance": 50,
               "examples": [
                 "1-1",
                 "0-0",
@@ -123881,7 +124151,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队胜出覆盖",
-              "chance": 45,
+              "chance": 43,
               "examples": [
                 "0-1",
                 "0-2",
@@ -123911,28 +124181,28 @@ window.ANALYSIS_BACKTEST = {
           "scoreBandHit": false,
           "scoreScenarioHit": true,
           "confidence": 76,
-          "brier": 0.2834,
-          "logLoss": 0.5621,
+          "brier": 0.2582,
+          "logLoss": 0.5276,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            57,
-            27,
-            16
+            59,
+            26,
+            15
           ],
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 27,
+              "chance": 28,
               "examples": [
-                "2-1",
                 "2-0",
+                "2-1",
                 "1-0"
               ]
             },
             {
               "label": "低比分平局",
-              "chance": 20,
+              "chance": 19,
               "examples": [
                 "1-1",
                 "0-0"
@@ -123940,40 +124210,40 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队大胜",
-              "chance": 18,
+              "chance": 19,
               "examples": [
                 "3-0",
-                "4-1",
-                "4-0"
+                "4-0",
+                "4-1"
               ]
             }
           ],
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 53,
+              "chance": 54,
               "examples": [
                 "1-1",
-                "2-1",
-                "2-0"
+                "2-0",
+                "2-1"
               ]
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 57,
+              "chance": 59,
               "examples": [
-                "2-1",
                 "2-0",
+                "2-1",
                 "1-0"
               ]
             },
             {
               "label": "主队优势胜",
-              "chance": 39,
+              "chance": 41,
               "examples": [
                 "2-0",
-                "3-1",
-                "3-0"
+                "3-0",
+                "3-1"
               ]
             }
           ],
@@ -123999,19 +124269,19 @@ window.ANALYSIS_BACKTEST = {
           "scoreBandHit": false,
           "scoreScenarioHit": false,
           "confidence": 76,
-          "brier": 0.8966,
-          "logLoss": 1.2379,
+          "brier": 0.8702,
+          "logLoss": 1.204,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            62,
-            29,
+            61,
+            30,
             9
           ],
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 38,
+              "chance": 39,
               "examples": [
                 "1-0",
                 "2-0",
@@ -124020,7 +124290,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 26,
+              "chance": 27,
               "examples": [
                 "0-0",
                 "1-1"
@@ -124028,7 +124298,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队大胜",
-              "chance": 17,
+              "chance": 16,
               "examples": [
                 "3-0",
                 "4-0",
@@ -124039,7 +124309,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 72,
+              "chance": 74,
               "examples": [
                 "1-0",
                 "2-0",
@@ -124048,7 +124318,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 62,
+              "chance": 61,
               "examples": [
                 "1-0",
                 "2-0",
@@ -124057,7 +124327,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队优势胜",
-              "chance": 39,
+              "chance": 37,
               "examples": [
                 "2-0",
                 "3-0",
@@ -124086,20 +124356,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 64,
-          "brier": 0.5096,
-          "logLoss": 0.821,
+          "confidence": 70,
+          "brier": 0.4344,
+          "logLoss": 0.734,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
             14,
-            44,
-            42
+            48,
+            38
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 42,
+              "chance": 45,
               "examples": [
                 "0-0",
                 "1-1"
@@ -124107,7 +124377,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 34,
+              "chance": 29,
               "examples": [
                 "0-1",
                 "0-2",
@@ -124127,16 +124397,16 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "客队不败低比分",
-              "chance": 80,
+              "chance": 79,
               "examples": [
                 "0-0",
-                "0-1",
-                "1-1"
+                "1-1",
+                "0-1"
               ]
             },
             {
               "label": "主队不败低比分",
-              "chance": 55,
+              "chance": 58,
               "examples": [
                 "0-0",
                 "1-1",
@@ -124145,7 +124415,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 42,
+              "chance": 45,
               "examples": [
                 "0-0",
                 "1-1"
@@ -124173,23 +124443,23 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 74,
-          "brier": 0.8424,
-          "logLoss": 1.273,
+          "confidence": 76,
+          "brier": 0.8834,
+          "logLoss": 1.3093,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            54,
-            28,
-            18
+            57,
+            27,
+            16
           ],
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 26,
+              "chance": 28,
               "examples": [
-                "2-1",
                 "2-0",
+                "2-1",
                 "1-0"
               ]
             },
@@ -124203,40 +124473,40 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队大胜",
-              "chance": 16,
+              "chance": 17,
               "examples": [
                 "3-0",
-                "4-1",
-                "4-0"
+                "4-0",
+                "4-1"
               ]
             }
           ],
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 52,
+              "chance": 54,
               "examples": [
                 "1-1",
-                "2-1",
-                "2-0"
+                "2-0",
+                "2-1"
               ]
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 54,
+              "chance": 57,
               "examples": [
-                "2-1",
                 "2-0",
+                "2-1",
                 "1-0"
               ]
             },
             {
               "label": "主队优势胜",
-              "chance": 37,
+              "chance": 39,
               "examples": [
                 "2-0",
-                "3-1",
-                "3-0"
+                "3-0",
+                "3-1"
               ]
             }
           ],
@@ -124274,7 +124544,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 39,
+              "chance": 40,
               "examples": [
                 "1-0",
                 "2-0",
@@ -124283,7 +124553,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 28,
+              "chance": 29,
               "examples": [
                 "0-0",
                 "1-1"
@@ -124302,7 +124572,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 76,
+              "chance": 77,
               "examples": [
                 "1-0",
                 "0-0",
@@ -124320,7 +124590,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队优势胜",
-              "chance": 36,
+              "chance": 35,
               "examples": [
                 "2-0",
                 "3-0",
@@ -124349,20 +124619,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": false,
           "scoreBandHit": false,
           "scoreScenarioHit": false,
-          "confidence": 64,
-          "brier": 0.645,
-          "logLoss": 1.0498,
+          "confidence": 62,
+          "brier": 0.6098,
+          "logLoss": 0.9943,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            35,
+            37,
             40,
-            25
+            23
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 35,
+              "chance": 36,
               "examples": [
                 "1-1",
                 "0-0"
@@ -124370,7 +124640,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队小胜",
-              "chance": 26,
+              "chance": 27,
               "examples": [
                 "1-0",
                 "2-0",
@@ -124379,7 +124649,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 19,
+              "chance": 18,
               "examples": [
                 "0-1",
                 "1-2",
@@ -124390,7 +124660,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 64,
+              "chance": 66,
               "examples": [
                 "1-1",
                 "0-0",
@@ -124399,7 +124669,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队不败低比分",
-              "chance": 56,
+              "chance": 55,
               "examples": [
                 "1-1",
                 "0-0",
@@ -124408,7 +124678,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 35,
+              "chance": 36,
               "examples": [
                 "1-1",
                 "0-0"
@@ -124436,20 +124706,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 66,
-          "brier": 0.6878,
-          "logLoss": 1.1087,
+          "confidence": 61,
+          "brier": 0.6378,
+          "logLoss": 1.0498,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            33,
-            42,
-            25
+            35,
+            37,
+            28
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 35,
+              "chance": 31,
               "examples": [
                 "1-1",
                 "0-0"
@@ -124457,7 +124727,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队小胜",
-              "chance": 21,
+              "chance": 24,
               "examples": [
                 "1-0",
                 "2-1",
@@ -124466,7 +124736,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 18,
+              "chance": 20,
               "examples": [
                 "0-1",
                 "1-2",
@@ -124477,7 +124747,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 59,
+              "chance": 57,
               "examples": [
                 "1-1",
                 "0-0",
@@ -124486,7 +124756,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队不败低比分",
-              "chance": 54,
+              "chance": 52,
               "examples": [
                 "1-1",
                 "0-0",
@@ -124494,11 +124764,12 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
-              "label": "低比分平局",
+              "label": "主队胜出覆盖",
               "chance": 35,
               "examples": [
-                "1-1",
-                "0-0"
+                "1-0",
+                "2-1",
+                "2-0"
               ]
             }
           ],
@@ -124520,23 +124791,23 @@ window.ANALYSIS_BACKTEST = {
           "outcomeHit": true,
           "actualScore": "2-2",
           "actualScoreBand": "高比分平局",
-          "topScoreHit": true,
+          "topScoreHit": false,
           "scoreBandHit": false,
           "scoreScenarioHit": false,
-          "confidence": 65,
-          "brier": 0.5582,
-          "logLoss": 0.9416,
+          "confidence": 61,
+          "brier": 0.6144,
+          "logLoss": 1.0217,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            30,
-            39,
-            31
+            32,
+            36,
+            32
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 28,
+              "chance": 27,
               "examples": [
                 "1-1",
                 "0-0"
@@ -124544,7 +124815,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 18,
+              "chance": 19,
               "examples": [
                 "1-2",
                 "0-1",
@@ -124553,7 +124824,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队小胜",
-              "chance": 17,
+              "chance": 19,
               "examples": [
                 "2-1",
                 "1-0",
@@ -124573,7 +124844,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队不败低比分",
-              "chance": 48,
+              "chance": 49,
               "examples": [
                 "1-1",
                 "0-0",
@@ -124581,12 +124852,12 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
-              "label": "客队胜出覆盖",
-              "chance": 31,
+              "label": "主队胜出覆盖",
+              "chance": 32,
               "examples": [
-                "1-2",
-                "0-1",
-                "0-2"
+                "2-1",
+                "1-0",
+                "2-0"
               ]
             }
           ],
@@ -124612,19 +124883,19 @@ window.ANALYSIS_BACKTEST = {
           "scoreBandHit": true,
           "scoreScenarioHit": true,
           "confidence": 76,
-          "brier": 0.1862,
-          "logLoss": 0.4155,
+          "brier": 0.1634,
+          "logLoss": 0.3857,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            66,
-            25,
+            68,
+            23,
             9
           ],
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 35,
+              "chance": 33,
               "examples": [
                 "2-0",
                 "1-0",
@@ -124633,7 +124904,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队大胜",
-              "chance": 22,
+              "chance": 25,
               "examples": [
                 "3-0",
                 "4-0",
@@ -124642,7 +124913,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 21,
+              "chance": 19,
               "examples": [
                 "1-1",
                 "0-0"
@@ -124652,16 +124923,16 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 66,
+              "chance": 61,
               "examples": [
                 "2-0",
-                "1-0",
-                "1-1"
+                "1-1",
+                "1-0"
               ]
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 66,
+              "chance": 68,
               "examples": [
                 "2-0",
                 "1-0",
@@ -124670,7 +124941,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队优势胜",
-              "chance": 45,
+              "chance": 48,
               "examples": [
                 "2-0",
                 "3-0",
@@ -124700,19 +124971,19 @@ window.ANALYSIS_BACKTEST = {
           "scoreBandHit": true,
           "scoreScenarioHit": true,
           "confidence": 64,
-          "brier": 0.7586,
-          "logLoss": 1.2379,
+          "brier": 0.7794,
+          "logLoss": 1.273,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            29,
+            28,
             39,
-            32
+            33
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 33,
+              "chance": 34,
               "examples": [
                 "1-1",
                 "0-0"
@@ -124720,7 +124991,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 23,
+              "chance": 24,
               "examples": [
                 "0-1",
                 "1-2",
@@ -124740,7 +125011,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "客队不败低比分",
-              "chance": 59,
+              "chance": 60,
               "examples": [
                 "1-1",
                 "0-0",
@@ -124758,7 +125029,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 33,
+              "chance": 34,
               "examples": [
                 "1-1",
                 "0-0"
@@ -124786,20 +125057,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 66,
-          "brier": 0.5624,
+          "confidence": 65,
+          "brier": 0.5558,
           "logLoss": 0.8675,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            12,
-            46,
+            13,
+            45,
             42
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 43,
+              "chance": 41,
               "examples": [
                 "0-0",
                 "1-1"
@@ -124807,7 +125078,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 32,
+              "chance": 29,
               "examples": [
                 "0-1",
                 "0-2",
@@ -124827,7 +125098,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "客队不败低比分",
-              "chance": 80,
+              "chance": 76,
               "examples": [
                 "0-0",
                 "1-1",
@@ -124836,7 +125107,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队不败低比分",
-              "chance": 55,
+              "chance": 53,
               "examples": [
                 "0-0",
                 "1-1",
@@ -124845,7 +125116,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 43,
+              "chance": 41,
               "examples": [
                 "0-0",
                 "1-1"
@@ -124873,20 +125144,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 64,
-          "brier": 0.5766,
+          "confidence": 63,
+          "brier": 0.5768,
           "logLoss": 0.9676,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            31,
+            32,
             38,
-            31
+            30
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 26,
+              "chance": 27,
               "examples": [
                 "1-1",
                 "0-0"
@@ -124897,13 +125168,13 @@ window.ANALYSIS_BACKTEST = {
               "chance": 17,
               "examples": [
                 "1-2",
-                "0-2",
-                "0-1"
+                "0-1",
+                "0-2"
               ]
             },
             {
               "label": "主队小胜",
-              "chance": 16,
+              "chance": 17,
               "examples": [
                 "2-1",
                 "2-0",
@@ -124913,17 +125184,8 @@ window.ANALYSIS_BACKTEST = {
           ],
           "scoreScenarios": [
             {
-              "label": "客队不败低比分",
-              "chance": 45,
-              "examples": [
-                "1-1",
-                "0-0",
-                "1-2"
-              ]
-            },
-            {
               "label": "主队不败低比分",
-              "chance": 45,
+              "chance": 46,
               "examples": [
                 "1-1",
                 "0-0",
@@ -124931,8 +125193,17 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
+              "label": "客队不败低比分",
+              "chance": 46,
+              "examples": [
+                "1-1",
+                "0-0",
+                "1-2"
+              ]
+            },
+            {
               "label": "开放对攻",
-              "chance": 33,
+              "chance": 32,
               "examples": [
                 "2-2",
                 "3-1",
@@ -124961,20 +125232,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 64,
-          "brier": 0.4952,
-          "logLoss": 0.7765,
+          "confidence": 63,
+          "brier": 0.515,
+          "logLoss": 0.7985,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
             10,
-            46,
-            44
+            45,
+            45
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 44,
+              "chance": 42,
               "examples": [
                 "0-0",
                 "1-1"
@@ -124990,28 +125261,28 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
-              "label": "主队小胜",
+              "label": "客队大胜",
               "chance": 9,
               "examples": [
-                "1-0",
-                "2-1",
-                "2-0"
+                "0-3",
+                "0-4",
+                "1-4"
               ]
             }
           ],
           "scoreScenarios": [
             {
               "label": "客队不败低比分",
-              "chance": 82,
+              "chance": 80,
               "examples": [
                 "0-0",
-                "0-1",
-                "1-1"
+                "1-1",
+                "0-1"
               ]
             },
             {
               "label": "主队不败低比分",
-              "chance": 53,
+              "chance": 52,
               "examples": [
                 "0-0",
                 "1-1",
@@ -125019,11 +125290,12 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
-              "label": "低比分平局",
-              "chance": 44,
+              "label": "客队胜出覆盖",
+              "chance": 45,
               "examples": [
-                "0-0",
-                "1-1"
+                "0-1",
+                "0-2",
+                "0-3"
               ]
             }
           ],
@@ -125047,21 +125319,21 @@ window.ANALYSIS_BACKTEST = {
           "actualScoreBand": "主队大胜",
           "topScoreHit": false,
           "scoreBandHit": false,
-          "scoreScenarioHit": false,
-          "confidence": 66,
-          "brier": 0.6386,
-          "logLoss": 1.0217,
+          "scoreScenarioHit": true,
+          "confidence": 63,
+          "brier": 0.5966,
+          "logLoss": 0.9676,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            36,
-            43,
+            38,
+            41,
             21
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 35,
+              "chance": 34,
               "examples": [
                 "1-1",
                 "0-0"
@@ -125069,7 +125341,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队小胜",
-              "chance": 22,
+              "chance": 24,
               "examples": [
                 "1-0",
                 "2-0",
@@ -125080,8 +125352,8 @@ window.ANALYSIS_BACKTEST = {
               "label": "客队小胜",
               "chance": 15,
               "examples": [
-                "1-2",
                 "0-1",
+                "1-2",
                 "0-2"
               ]
             }
@@ -125089,7 +125361,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 60,
+              "chance": 61,
               "examples": [
                 "1-1",
                 "0-0",
@@ -125098,19 +125370,20 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队不败低比分",
-              "chance": 51,
+              "chance": 50,
               "examples": [
                 "1-1",
                 "0-0",
-                "1-2"
+                "0-1"
               ]
             },
             {
-              "label": "低比分平局",
-              "chance": 35,
+              "label": "主队胜出覆盖",
+              "chance": 38,
               "examples": [
-                "1-1",
-                "0-0"
+                "1-0",
+                "2-0",
+                "2-1"
               ]
             }
           ],
@@ -125135,28 +125408,28 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 66,
-          "brier": 0.5694,
+          "confidence": 64,
+          "brier": 0.5496,
           "logLoss": 0.8675,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            47,
+            44,
             42,
-            11
+            14
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 38,
+              "chance": 37,
               "examples": [
-                "0-0",
-                "1-1"
+                "1-1",
+                "0-0"
               ]
             },
             {
               "label": "主队小胜",
-              "chance": 31,
+              "chance": 28,
               "examples": [
                 "1-0",
                 "2-0",
@@ -125164,40 +125437,40 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
-              "label": "主队大胜",
+              "label": "客队小胜",
               "chance": 11,
               "examples": [
-                "3-0",
-                "4-0",
-                "4-1"
+                "0-1",
+                "1-2",
+                "0-2"
               ]
             }
           ],
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 75,
+              "chance": 70,
               "examples": [
-                "0-0",
                 "1-1",
+                "0-0",
                 "1-0"
               ]
             },
             {
               "label": "客队不败低比分",
-              "chance": 48,
+              "chance": 49,
               "examples": [
-                "0-0",
                 "1-1",
+                "0-0",
                 "0-1"
               ]
             },
             {
               "label": "低比分平局",
-              "chance": 38,
+              "chance": 37,
               "examples": [
-                "0-0",
-                "1-1"
+                "1-1",
+                "0-0"
               ]
             }
           ],
@@ -125223,19 +125496,19 @@ window.ANALYSIS_BACKTEST = {
           "scoreBandHit": true,
           "scoreScenarioHit": true,
           "confidence": 63,
-          "brier": 0.6272,
-          "logLoss": 1.0217,
+          "brier": 0.6134,
+          "logLoss": 0.9943,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            36,
-            40,
-            24
+            37,
+            41,
+            22
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 35,
+              "chance": 36,
               "examples": [
                 "1-1",
                 "0-0"
@@ -125243,7 +125516,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队小胜",
-              "chance": 25,
+              "chance": 27,
               "examples": [
                 "1-0",
                 "2-0",
@@ -125252,7 +125525,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 18,
+              "chance": 17,
               "examples": [
                 "0-1",
                 "1-2",
@@ -125263,7 +125536,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 63,
+              "chance": 66,
               "examples": [
                 "1-1",
                 "0-0",
@@ -125272,7 +125545,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队不败低比分",
-              "chance": 54,
+              "chance": 55,
               "examples": [
                 "1-1",
                 "0-0",
@@ -125281,7 +125554,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 35,
+              "chance": 36,
               "examples": [
                 "1-1",
                 "0-0"
@@ -125310,19 +125583,19 @@ window.ANALYSIS_BACKTEST = {
           "scoreBandHit": true,
           "scoreScenarioHit": true,
           "confidence": 76,
-          "brier": 0.2106,
-          "logLoss": 0.4463,
+          "brier": 0.1862,
+          "logLoss": 0.4155,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            64,
-            27,
+            66,
+            25,
             9
           ],
           "scoreBands": [
             {
               "label": "主队小胜",
-              "chance": 37,
+              "chance": 36,
               "examples": [
                 "2-0",
                 "1-0",
@@ -125331,7 +125604,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 24,
+              "chance": 22,
               "examples": [
                 "1-1",
                 "0-0"
@@ -125339,7 +125612,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队大胜",
-              "chance": 19,
+              "chance": 21,
               "examples": [
                 "3-0",
                 "4-0",
@@ -125350,7 +125623,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 70,
+              "chance": 67,
               "examples": [
                 "2-0",
                 "1-0",
@@ -125359,7 +125632,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 64,
+              "chance": 66,
               "examples": [
                 "2-0",
                 "1-0",
@@ -125368,7 +125641,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队优势胜",
-              "chance": 41,
+              "chance": 44,
               "examples": [
                 "2-0",
                 "3-0",
@@ -125397,8 +125670,8 @@ window.ANALYSIS_BACKTEST = {
     {
       "outcome": "客胜",
       "actualCount": 29,
-      "hitCount": 22,
-      "hitRate": 76
+      "hitCount": 20,
+      "hitRate": 69
     }
   ],
   "predictedBreakdown": [
@@ -125410,29 +125683,29 @@ window.ANALYSIS_BACKTEST = {
     },
     {
       "outcome": "平局",
-      "predictedCount": 23,
+      "predictedCount": 25,
       "hitCount": 7,
-      "precision": 30
+      "precision": 28
     },
     {
       "outcome": "客胜",
-      "predictedCount": 31,
-      "hitCount": 22,
-      "precision": 71
+      "predictedCount": 29,
+      "hitCount": 20,
+      "precision": 69
     }
   ],
   "confidenceBuckets": [
     {
       "label": "低信心",
-      "count": 20,
-      "hitRate": 45,
-      "averageBrier": 0.6244
+      "count": 22,
+      "hitRate": 36,
+      "averageBrier": 0.6446
     },
     {
       "label": "中信心",
-      "count": 83,
+      "count": 81,
       "hitRate": 63,
-      "averageBrier": 0.4961
+      "averageBrier": 0.4836
     },
     {
       "label": "高信心",
