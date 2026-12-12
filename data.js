@@ -1,8 +1,8 @@
 window.ANALYSIS_META = {
-  "updatedAt": "2026-12-12T01:22:31.012Z",
+  "updatedAt": "2026-12-12T22:59:40.535Z",
   "runDate": "2026-12-12",
   "source": "openfootball-worldcup-json",
-  "externalFetchedAt": "2026-12-12T01:22:31.012Z",
+  "externalFetchedAt": "2026-12-12T22:59:40.535Z",
   "externalMatchCount": 104,
   "model": "six-factor-dixon-coles-v6",
   "modelVersion": "v3",
@@ -21,8 +21,8 @@ window.ANALYSIS_META = {
   "oddsSportKey": "soccer_fifa_world_cup",
   "oddsEventCount": 0,
   "expertProvider": "public-rss+gdelt-doc+google-news-rss",
-  "expertArticleCount": 22,
-  "expertArticleBodyCount": 0,
+  "expertArticleCount": 18,
+  "expertArticleBodyCount": 2,
   "weatherProvider": "Open-Meteo",
   "weatherForecastCount": 0,
   "liveTeamNewsProvider": "API-Football",
@@ -360,7 +360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-11",
       "rawTime": "13:00 UTC-6",
       "homeName": "Mexico",
@@ -572,7 +572,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -803,9 +803,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -822,19 +822,10 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
-          "pubDate": "Tue, 08 Dec 2026 22:00:49 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -1060,9 +1051,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -1459,7 +1450,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-11",
       "rawTime": "20:00 UTC-6",
       "homeName": "South Korea",
@@ -2051,9 +2042,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -2461,7 +2452,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-12",
       "rawTime": "15:00 UTC-4",
       "homeName": "Canada",
@@ -3152,9 +3143,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -3562,7 +3553,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-12",
       "rawTime": "18:00 UTC-7",
       "homeName": "USA",
@@ -4250,9 +4241,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -4660,7 +4651,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-13",
       "rawTime": "12:00 UTC-7",
       "homeName": "Qatar",
@@ -5347,9 +5338,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -5757,7 +5748,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-13",
       "rawTime": "18:00 UTC-4",
       "homeName": "Brazil",
@@ -5969,7 +5960,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -6222,19 +6213,13 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
-        },
-        {
-          "title": "BBC Women's Football Weekly",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 22:08:00 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
         },
         {
           "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
@@ -6243,7 +6228,7 @@ window.MATCHES = [
           "pubDate": "Fri, 11 Dec 2026 22:42:40 GMT"
         }
       ],
-      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -6466,9 +6451,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6876,7 +6861,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-4",
       "homeName": "Haiti",
@@ -7563,9 +7548,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -7962,7 +7947,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-7",
       "homeName": "Australia",
@@ -8595,9 +8580,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -8994,7 +8979,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-14",
       "rawTime": "12:00 UTC-5",
       "homeName": "Germany",
@@ -9590,9 +9575,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -10000,7 +9985,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-14",
       "rawTime": "15:00 UTC-5",
       "homeName": "Netherlands",
@@ -10212,7 +10197,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -10443,9 +10428,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -10462,10 +10447,19 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+          "pubDate": "Mon, 07 Dec 2026 13:00:24 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -10685,12 +10679,22 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": []
+          "articles": [
+            {
+              "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+              "pubDate": "Mon, 07 Dec 2026 13:00:24 GMT",
+              "description": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have been tasked with deciding this year’s top 100. After 12 months of unrelenting action which saw Barcelona regain supremacy in Europe, Manchester City win their first WSL title in 10 years, Japan regain the Asia Cup and Cameroon secure a shock Africa Cup of Nations triumph, it’s been another year of standout performances across the globe. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11087,7 +11091,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-14",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ivory Coast",
@@ -11682,9 +11686,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -12093,7 +12097,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-14",
       "rawTime": "20:00 UTC-6",
       "homeName": "Sweden",
@@ -12780,9 +12784,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13180,7 +13184,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -13776,9 +13780,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -14186,7 +14190,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -14877,9 +14881,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -15287,7 +15291,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-4",
       "homeName": "Saudi Arabia",
@@ -15300,7 +15304,7 @@ window.MATCHES = [
       46,
       40
     ],
-    "confidence": 67,
+    "confidence": 66,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 1-1。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -15490,7 +15494,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -15498,7 +15502,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -15737,8 +15741,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -15751,8 +15755,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+          "pubDate": "Sat, 12 Dec 2026 06:00:33 GMT"
+        },
         {
           "title": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, warns trade union",
           "source": "www.theguardian.com",
@@ -15760,7 +15770,7 @@ window.MATCHES = [
           "pubDate": "Fri, 11 Dec 2026 12:00:04 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -15773,9 +15783,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "沙特阿拉伯",
@@ -15968,7 +15978,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+              "pubDate": "Sat, 12 Dec 2026 06:00:33 GMT",
+              "description": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while someone films you and puts it on YouTube. You might be in a hospital bed and suddenly a strangely formal language is being used. The doctor is explaining in a soft voice that you’re getting tired now, and you think, yeah, fine, I can just have a nap and watch Super Sunday, until slowly you start to realise he’s just told you you’re going to die, that the figure at the back of the room isn’t here to give you a blancmange, he’s holding a scythe and doing the “cut” gesture with his horrible bony hand. You know those times? Great times. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -15993,9 +16013,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -16041,7 +16061,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -16403,7 +16423,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-7",
       "homeName": "Iran",
@@ -17100,9 +17120,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -17510,7 +17530,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-16",
       "rawTime": "15:00 UTC-4",
       "homeName": "France",
@@ -17722,7 +17742,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -17953,9 +17973,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -17972,10 +17992,19 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -18198,9 +18227,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -18608,7 +18637,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-16",
       "rawTime": "18:00 UTC-4",
       "homeName": "Iraq",
@@ -19295,9 +19324,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -19544,8 +19573,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 27.8,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Enzo Fernández"
+        ],
         "lastStarters": null
       }
     },
@@ -19684,7 +19715,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 75,
+        "home": 70,
         "away": 70
       },
       {
@@ -19694,7 +19725,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 77,
+        "home": 72,
         "away": 55
       },
       {
@@ -19705,7 +19736,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-16",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -19714,35 +19745,43 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      57,
-      28,
-      15
+      45,
+      39,
+      16
     ],
-    "confidence": 76,
+    "confidence": 66,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 3-0。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "2-0",
-        "chance": 11
+        "chance": 8
       },
       {
         "score": "1-1",
-        "chance": 13
+        "chance": 19
+      },
+      {
+        "score": "0-0",
+        "chance": 12
       },
       {
         "score": "2-1",
-        "chance": 10
-      },
-      {
-        "score": "1-0",
-        "chance": 9
+        "chance": 8
       }
     ],
     "scoreBands": [
       {
+        "label": "低比分平局",
+        "chance": 31,
+        "examples": [
+          "1-1",
+          "0-0"
+        ]
+      },
+      {
         "label": "主队小胜",
-        "chance": 29,
+        "chance": 24,
         "examples": [
           "2-0",
           "2-1",
@@ -19750,16 +19789,8 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "低比分平局",
-        "chance": 22,
-        "examples": [
-          "1-1",
-          "0-0"
-        ]
-      },
-      {
         "label": "主队大胜",
-        "chance": 17,
+        "chance": 13,
         "examples": [
           "3-0",
           "4-0",
@@ -19770,63 +19801,63 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 58,
+        "chance": 60,
         "examples": [
           "1-1",
-          "2-0",
-          "2-1"
+          "0-0",
+          "2-0"
+        ]
+      },
+      {
+        "label": "客队不败低比分",
+        "chance": 43,
+        "examples": [
+          "1-1",
+          "0-0",
+          "1-2"
         ]
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 57,
+        "chance": 45,
         "examples": [
           "2-0",
           "2-1",
           "1-0"
         ]
-      },
-      {
-        "label": "主队优势胜",
-        "chance": 38,
-        "examples": [
-          "2-0",
-          "3-0",
-          "3-1"
-        ]
       }
     ],
     "expandedMarkets": {
-      "over25": 52,
-      "under25": 48,
-      "bttsYes": 53,
-      "bttsNo": 47,
-      "homeWinBy2Plus": 35,
-      "awayWinBy2Plus": 5,
-      "lowScoreDraw": 22,
-      "expectedTotalGoals": 2.83,
+      "over25": 47,
+      "under25": 53,
+      "bttsYes": 55,
+      "bttsNo": 45,
+      "homeWinBy2Plus": 27,
+      "awayWinBy2Plus": 6,
+      "lowScoreDraw": 31,
+      "expectedTotalGoals": 2.77,
       "totalGoalsLean": "大小球均衡",
-      "bttsLean": "双方进球均衡",
+      "bttsLean": "双方进球",
       "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        57,
-        28,
-        15
+        55,
+        29,
+        16
       ],
       "market": null,
       "blended": [
-        57,
-        28,
-        15
+        45,
+        39,
+        16
       ],
       "blendWeight": 0,
-      "drawGuardApplied": false,
-      "drawGuardReason": null,
+      "drawGuardApplied": true,
+      "drawGuardReason": "低总进球 + 平局概率接近热门方向，模型将平局作为主方向保护。",
       "deltas": null,
-      "summary": "暂无可用市场概率，模型未进行赔率校准。"
+      "summary": "暂无可用市场概率，模型未进行赔率校准。已触发低进球僵局保护。"
     },
     "motivation": {
       "phase": "group",
@@ -19866,10 +19897,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 81,
+        "homeScore": 78,
         "awayScore": 72,
-        "contribution": 2.16,
-        "evidence": "阿根廷 进攻75/防守92/中场77，综合81；阿尔及利亚 进攻70/防守92/中场55，综合72。"
+        "contribution": 1.44,
+        "evidence": "阿根廷 进攻70/防守92/中场72，综合78；阿尔及利亚 进攻70/防守92/中场55，综合72。"
       },
       {
         "name": "近期状态",
@@ -19917,14 +19948,14 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
       "teamStrength": {
         "homeRank": 1,
         "awayRank": 28,
-        "homeAverageMetric": 85.5,
+        "homeAverageMetric": 83,
         "awayAverageMetric": 74.8
       },
       "recentForm": {
@@ -20132,7 +20163,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 75,
+        "homeAttack": 70,
         "homeDefense": 92,
         "awayAttack": 70,
         "awayDefense": 92
@@ -20148,9 +20179,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -20167,19 +20198,10 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -20402,22 +20424,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20486,11 +20498,11 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "阿根廷属于防守控制型，场均进球参考值 1.88，大胜倾向 38%。阿尔及利亚属于防守控制型，场均进球参考值 1.25，大胜倾向 0%。",
-      "阿根廷 进攻指数 75，阿尔及利亚 防守指数 92；阿尔及利亚 进攻指数 70，阿根廷 防守指数 92。",
+      "阿根廷 进攻指数 70，阿尔及利亚 防守指数 92；阿尔及利亚 进攻指数 70，阿根廷 防守指数 92。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.92,
+      "home": 1.86,
       "away": 0.91
     },
     "analysisUpdated": "2026-12-12",
@@ -20825,7 +20837,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-16",
       "rawTime": "21:00 UTC-7",
       "homeName": "Austria",
@@ -21522,9 +21534,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -21932,7 +21944,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-17",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -22144,7 +22156,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -22375,9 +22387,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -22394,10 +22406,19 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -22623,9 +22644,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -22872,8 +22893,11 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 26.9,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Declan Rice",
+          "Jude Bellingham"
+        ],
         "lastStarters": null
       }
     },
@@ -23012,7 +23036,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 77,
+        "home": 72,
         "away": 71
       },
       {
@@ -23022,7 +23046,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 75,
+        "home": 70,
         "away": 59
       },
       {
@@ -23033,7 +23057,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-17",
       "rawTime": "15:00 UTC-5",
       "homeName": "England",
@@ -23042,17 +23066,17 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      38,
-      42,
-      20
+      36,
+      43,
+      21
     ],
-    "confidence": 64,
+    "confidence": 66,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 4-2。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "1-1",
-        "chance": 20
+        "chance": 21
       },
       {
         "score": "0-0",
@@ -23070,7 +23094,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 34,
+        "chance": 35,
         "examples": [
           "1-1",
           "0-0"
@@ -23078,7 +23102,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 22,
+        "chance": 21,
         "examples": [
           "1-0",
           "2-0",
@@ -23087,7 +23111,7 @@ window.MATCHES = [
       },
       {
         "label": "客队小胜",
-        "chance": 14,
+        "chance": 15,
         "examples": [
           "1-2",
           "0-1",
@@ -23107,7 +23131,7 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 49,
+        "chance": 51,
         "examples": [
           "1-1",
           "0-0",
@@ -23115,40 +23139,39 @@ window.MATCHES = [
         ]
       },
       {
-        "label": "主队胜出覆盖",
-        "chance": 38,
+        "label": "低比分平局",
+        "chance": 35,
         "examples": [
-          "1-0",
-          "2-0",
-          "2-1"
+          "1-1",
+          "0-0"
         ]
       }
     ],
     "expandedMarkets": {
-      "over25": 43,
-      "under25": 57,
+      "over25": 42,
+      "under25": 58,
       "bttsYes": 55,
       "bttsNo": 45,
-      "homeWinBy2Plus": 21,
+      "homeWinBy2Plus": 19,
       "awayWinBy2Plus": 8,
-      "lowScoreDraw": 34,
-      "expectedTotalGoals": 2.61,
+      "lowScoreDraw": 35,
+      "expectedTotalGoals": 2.56,
       "totalGoalsLean": "小于2.5球",
-      "bttsLean": "双方进球",
+      "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        48,
-        32,
-        20
+        46,
+        33,
+        21
       ],
       "market": null,
       "blended": [
-        38,
-        42,
-        20
+        36,
+        43,
+        21
       ],
       "blendWeight": 0,
       "drawGuardApplied": true,
@@ -23166,7 +23189,7 @@ window.MATCHES = [
     },
     "tacticalProfile": {
       "home": {
-        "tempo": "均衡型",
+        "tempo": "防守控制型",
         "avgGoalsFor": 2.38,
         "avgGoalsAgainst": 1.5,
         "bigWinRate": 38,
@@ -23194,10 +23217,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 81,
+        "homeScore": 77,
         "awayScore": 69,
-        "contribution": 2.88,
-        "evidence": "英格兰 进攻77/防守90/中场75，综合81；克罗地亚 进攻71/防守78/中场59，综合69。"
+        "contribution": 1.92,
+        "evidence": "英格兰 进攻72/防守90/中场70，综合77；克罗地亚 进攻71/防守78/中场59，综合69。"
       },
       {
         "name": "近期状态",
@@ -23245,14 +23268,14 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
       "teamStrength": {
         "homeRank": 4,
         "awayRank": 11,
-        "homeAverageMetric": 83,
+        "homeAverageMetric": 80.5,
         "awayAverageMetric": 70.5
       },
       "recentForm": {
@@ -23460,7 +23483,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 77,
+        "homeAttack": 72,
         "homeDefense": 90,
         "awayAttack": 71,
         "awayDefense": 78
@@ -23498,16 +23521,22 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
+        },
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -23730,9 +23759,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -23800,13 +23829,13 @@ window.MATCHES = [
     },
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
-      "英格兰属于均衡型，场均进球参考值 2.38，大胜倾向 38%。克罗地亚属于均衡型，场均进球参考值 1.5，大胜倾向 0%。",
-      "英格兰 进攻指数 77，克罗地亚 防守指数 78；克罗地亚 进攻指数 71，英格兰 防守指数 90。",
+      "英格兰属于防守控制型，场均进球参考值 2.38，大胜倾向 38%。克罗地亚属于均衡型，场均进球参考值 1.5，大胜倾向 0%。",
+      "英格兰 进攻指数 72，克罗地亚 防守指数 78；克罗地亚 进攻指数 71，英格兰 防守指数 90。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.63,
-      "away": 0.99
+      "home": 1.57,
+      "away": 1
     },
     "analysisUpdated": "2026-12-12",
     "matchAutopsy": {
@@ -24140,7 +24169,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-17",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ghana",
@@ -24830,9 +24859,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -25241,7 +25270,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-17",
       "rawTime": "20:00 UTC-6",
       "homeName": "Uzbekistan",
@@ -25452,7 +25481,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -25683,9 +25712,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -25702,19 +25731,10 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -25940,9 +25960,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -26350,7 +26370,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-4",
       "homeName": "Czech Republic",
@@ -27041,9 +27061,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27451,7 +27471,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -28139,9 +28159,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -28549,7 +28569,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-18",
       "rawTime": "15:00 UTC-7",
       "homeName": "Canada",
@@ -29239,9 +29259,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -29638,7 +29658,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-18",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -29849,7 +29869,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -30080,9 +30100,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -30099,19 +30119,10 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
-          "pubDate": "Tue, 08 Dec 2026 22:00:49 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -30239,9 +30250,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -30650,7 +30661,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-19",
       "rawTime": "12:00 UTC-7",
       "homeName": "USA",
@@ -31378,9 +31389,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -31789,7 +31800,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-19",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -32001,7 +32012,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -32232,9 +32243,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -32251,19 +32262,10 @@ window.MATCHES = [
       "note": "已连接赔率接口，但本场暂未匹配到可用赔率。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -32486,9 +32488,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32896,7 +32898,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:30 UTC-4",
       "homeName": "Brazil",
@@ -33364,10 +33366,10 @@ window.MATCHES = [
       "articleCount": 2,
       "articles": [
         {
-          "title": "BBC Women's Football Weekly",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 22:08:00 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
         },
         {
           "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
@@ -33602,9 +33604,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -34001,7 +34003,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:00 UTC-7",
       "homeName": "Turkey",
@@ -34593,9 +34595,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -35003,7 +35005,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-20",
       "rawTime": "12:00 UTC-5",
       "homeName": "Netherlands",
@@ -35716,9 +35718,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -36123,7 +36125,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-20",
       "rawTime": "16:00 UTC-4",
       "homeName": "Germany",
@@ -36741,9 +36743,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -37148,7 +37150,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-20",
       "rawTime": "19:00 UTC-5",
       "homeName": "Ecuador",
@@ -37765,9 +37767,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -38183,7 +38185,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-20",
       "rawTime": "22:00 UTC-6",
       "homeName": "Tunisia",
@@ -38402,7 +38404,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -38633,9 +38635,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -38666,10 +38668,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，48 家公司均值：主 6.66 / 平 4.06 / 客 1.53。市场倾向 日本。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+          "pubDate": "Mon, 07 Dec 2026 13:00:24 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -38889,12 +38900,22 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": []
+          "articles": [
+            {
+              "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+              "pubDate": "Mon, 07 Dec 2026 13:00:24 GMT",
+              "description": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have been tasked with deciding this year’s top 100. After 12 months of unrelenting action which saw Barcelona regain supremacy in Europe, Manchester City win their first WSL title in 10 years, Japan regain the Asia Cup and Cameroon secure a shock Africa Cup of Nations triumph, it’s been another year of standout performances across the globe. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -39310,7 +39331,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -39522,7 +39543,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -39530,7 +39551,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -39769,8 +39790,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -39798,8 +39819,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+          "pubDate": "Sat, 12 Dec 2026 06:00:33 GMT"
+        },
         {
           "title": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, warns trade union",
           "source": "www.theguardian.com",
@@ -39807,7 +39834,7 @@ window.MATCHES = [
           "pubDate": "Fri, 11 Dec 2026 12:00:04 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -39823,9 +39850,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "西班牙",
@@ -40018,7 +40045,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+              "pubDate": "Sat, 12 Dec 2026 06:00:33 GMT",
+              "description": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while someone films you and puts it on YouTube. You might be in a hospital bed and suddenly a strangely formal language is being used. The doctor is explaining in a soft voice that you’re getting tired now, and you think, yeah, fine, I can just have a nap and watch Super Sunday, until slowly you start to realise he’s just told you you’re going to die, that the figure at the back of the room isn’t here to give you a blancmange, he’s holding a scythe and doing the “cut” gesture with his horrible bony hand. You know those times? Great times. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -40043,9 +40080,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -40091,7 +40128,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -40461,7 +40498,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -41172,9 +41209,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -41579,7 +41616,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-4",
       "homeName": "Uruguay",
@@ -42195,9 +42232,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -42613,7 +42650,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-7",
       "homeName": "New Zealand",
@@ -43336,9 +43373,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -43593,8 +43630,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 27.8,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Enzo Fernández"
+        ],
         "lastStarters": null
       }
     },
@@ -43733,7 +43772,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 75,
+        "home": 70,
         "away": 74
       },
       {
@@ -43743,7 +43782,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 77,
+        "home": 72,
         "away": 66
       },
       {
@@ -43754,7 +43793,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-22",
       "rawTime": "12:00 UTC-5",
       "homeName": "Argentina",
@@ -43847,14 +43886,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 60,
-      "under25": 40,
+      "over25": 59,
+      "under25": 41,
       "bttsYes": 63,
       "bttsNo": 37,
-      "homeWinBy2Plus": 28,
-      "awayWinBy2Plus": 10,
+      "homeWinBy2Plus": 27,
+      "awayWinBy2Plus": 11,
       "lowScoreDraw": 20,
-      "expectedTotalGoals": 3.16,
+      "expectedTotalGoals": 3.11,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -43924,10 +43963,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 81,
+        "homeScore": 78,
         "awayScore": 76,
-        "contribution": 1.2,
-        "evidence": "阿根廷 进攻75/防守92/中场77，综合81；奥地利 进攻74/防守88/中场66，综合76。"
+        "contribution": 0.48,
+        "evidence": "阿根廷 进攻70/防守92/中场72，综合78；奥地利 进攻74/防守88/中场66，综合76。"
       },
       {
         "name": "近期状态",
@@ -43975,14 +44014,14 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
       "teamStrength": {
         "homeRank": 1,
         "awayRank": 24,
-        "homeAverageMetric": 85.5,
+        "homeAverageMetric": 83,
         "awayAverageMetric": 79.5
       },
       "recentForm": {
@@ -44190,7 +44229,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 75,
+        "homeAttack": 70,
         "homeDefense": 92,
         "awayAttack": 74,
         "awayDefense": 88
@@ -44243,22 +44282,16 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 1,
       "articles": [
         {
           "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
           "source": "www.theguardian.com",
           "link": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
           "pubDate": "Fri, 11 Dec 2026 22:42:40 GMT"
-        },
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -44478,22 +44511,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -44562,7 +44585,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "阿根廷属于防守控制型，场均进球参考值 1.88，大胜倾向 38%。奥地利属于防守控制型，场均进球参考值 1.5，大胜倾向 25%。",
-      "阿根廷 进攻指数 75，奥地利 防守指数 88；奥地利 进攻指数 74，阿根廷 防守指数 92。",
+      "阿根廷 进攻指数 70，奥地利 防守指数 88；奥地利 进攻指数 74，阿根廷 防守指数 92。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -44910,7 +44933,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-22",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -45131,7 +45154,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -45362,9 +45385,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -45396,10 +45419,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，48 家公司均值：主 1.07 / 平 12.6 / 客 31.51。市场倾向 法国。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -45625,9 +45657,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -46043,7 +46075,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-4",
       "homeName": "Norway",
@@ -46754,9 +46786,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -47173,7 +47205,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-7",
       "homeName": "Jordan",
@@ -47884,9 +47916,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -48302,7 +48334,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-23",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -48522,7 +48554,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -48753,9 +48785,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -48787,10 +48819,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，49 家公司均值：主 1.2 / 平 6.78 / 客 14.69。市场倾向 葡萄牙。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -49016,9 +49057,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -49273,8 +49314,11 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 26.9,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Declan Rice",
+          "Jude Bellingham"
+        ],
         "lastStarters": null
       }
     },
@@ -49413,7 +49457,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 77,
+        "home": 72,
         "away": 62
       },
       {
@@ -49423,7 +49467,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 75,
+        "home": 70,
         "away": 49
       },
       {
@@ -49434,7 +49478,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-23",
       "rawTime": "16:00 UTC-4",
       "homeName": "England",
@@ -49527,14 +49571,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 32,
-      "under25": 68,
-      "bttsYes": 33,
-      "bttsNo": 67,
+      "over25": 31,
+      "under25": 69,
+      "bttsYes": 32,
+      "bttsNo": 68,
       "homeWinBy2Plus": 33,
       "awayWinBy2Plus": 2,
       "lowScoreDraw": 30,
-      "expectedTotalGoals": 2.05,
+      "expectedTotalGoals": 2,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -49576,7 +49620,7 @@ window.MATCHES = [
     },
     "tacticalProfile": {
       "home": {
-        "tempo": "均衡型",
+        "tempo": "防守控制型",
         "avgGoalsFor": 2.38,
         "avgGoalsAgainst": 1.5,
         "bigWinRate": 38,
@@ -49604,10 +49648,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 81,
+        "homeScore": 77,
         "awayScore": 63,
-        "contribution": 4.32,
-        "evidence": "英格兰 进攻77/防守90/中场75，综合81；加纳 进攻62/防守79/中场49，综合63。"
+        "contribution": 3.36,
+        "evidence": "英格兰 进攻72/防守90/中场70，综合77；加纳 进攻62/防守79/中场49，综合63。"
       },
       {
         "name": "近期状态",
@@ -49655,14 +49699,14 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
       "teamStrength": {
         "homeRank": 4,
         "awayRank": 73,
-        "homeAverageMetric": 83,
+        "homeAverageMetric": 80.5,
         "awayAverageMetric": 62
       },
       "recentForm": {
@@ -49870,7 +49914,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 77,
+        "homeAttack": 72,
         "homeDefense": 90,
         "awayAttack": 62,
         "awayDefense": 79
@@ -49923,16 +49967,22 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
+        },
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -50155,9 +50205,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -50225,8 +50275,8 @@ window.MATCHES = [
     },
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
-      "英格兰属于均衡型，场均进球参考值 2.38，大胜倾向 38%。加纳属于均衡型，场均进球参考值 0.5，大胜倾向 0%。",
-      "英格兰 进攻指数 77，加纳 防守指数 79；加纳 进攻指数 62，英格兰 防守指数 90。",
+      "英格兰属于防守控制型，场均进球参考值 2.38，大胜倾向 38%。加纳属于均衡型，场均进球参考值 0.5，大胜倾向 0%。",
+      "英格兰 进攻指数 72，加纳 防守指数 79；加纳 进攻指数 62，英格兰 防守指数 90。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -50573,7 +50623,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-23",
       "rawTime": "19:00 UTC-4",
       "homeName": "Panama",
@@ -51286,9 +51336,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -51704,7 +51754,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-23",
       "rawTime": "20:00 UTC-6",
       "homeName": "Colombia",
@@ -51924,7 +51974,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -52155,9 +52205,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -52189,19 +52239,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，46 家公司均值：主 1.51 / 平 4.11 / 客 6.87。市场倾向 哥伦比亚。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -52424,9 +52465,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -52842,7 +52883,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -53556,9 +53597,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -53974,7 +54015,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Bosnia & Herzegovina",
@@ -54687,9 +54728,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55106,7 +55147,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -55597,10 +55638,10 @@ window.MATCHES = [
       "articleCount": 2,
       "articles": [
         {
-          "title": "BBC Women's Football Weekly",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 22:08:00 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
         },
         {
           "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
@@ -55832,9 +55873,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -56250,7 +56291,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Morocco",
@@ -56470,7 +56511,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -56701,9 +56742,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -56735,19 +56776,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，48 家公司均值：主 1.19 / 平 6.84 / 客 15.78。市场倾向 摩洛哥。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -56973,9 +57005,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -57391,7 +57423,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "Czech Republic",
@@ -57611,7 +57643,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -57842,9 +57874,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -57876,19 +57908,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，48 家公司均值：主 3.69 / 平 3.73 / 客 1.96。市场倾向 墨西哥。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
-          "pubDate": "Tue, 08 Dec 2026 22:00:49 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -58114,9 +58137,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -58521,7 +58544,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "South Africa",
@@ -59137,9 +59160,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59533,7 +59556,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Curaçao",
@@ -60052,9 +60075,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 1 项，缺口 4 项。",
         "counts": {
@@ -60471,7 +60494,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Ecuador",
@@ -61183,9 +61206,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -61601,7 +61624,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Japan",
@@ -61821,7 +61844,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -62052,9 +62075,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -62086,10 +62109,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，43 家公司均值：主 2.07 / 平 3.34 / 客 3.67。市场倾向 日本。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+          "pubDate": "Mon, 07 Dec 2026 13:00:24 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -62309,12 +62341,22 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": []
+          "articles": [
+            {
+              "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+              "pubDate": "Mon, 07 Dec 2026 13:00:24 GMT",
+              "description": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have been tasked with deciding this year’s top 100. After 12 months of unrelenting action which saw Barcelona regain supremacy in Europe, Manchester City win their first WSL title in 10 years, Japan regain the Asia Cup and Cameroon secure a shock Africa Cup of Nations triumph, it’s been another year of standout performances across the globe. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -62730,7 +62772,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Tunisia",
@@ -63444,9 +63486,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -63851,7 +63893,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Turkey",
@@ -64467,9 +64509,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -64885,7 +64927,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Paraguay",
@@ -65633,9 +65675,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -66051,7 +66093,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Norway",
@@ -66272,7 +66314,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -66503,9 +66545,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -66537,10 +66579,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，43 家公司均值：主 4.26 / 平 3.75 / 客 1.8。市场倾向 法国。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -66763,9 +66814,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -67181,7 +67232,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Senegal",
@@ -67895,9 +67946,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68302,7 +68353,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-26",
       "rawTime": "19:00 UTC-5",
       "homeName": "Cape Verde",
@@ -68513,7 +68564,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -68521,7 +68572,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -68760,8 +68811,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -68789,8 +68840,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+          "pubDate": "Sat, 12 Dec 2026 06:00:33 GMT"
+        },
         {
           "title": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, warns trade union",
           "source": "www.theguardian.com",
@@ -68798,7 +68855,7 @@ window.MATCHES = [
           "pubDate": "Fri, 11 Dec 2026 12:00:04 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -68814,9 +68871,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "沙特阿拉伯",
@@ -68914,7 +68971,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+              "pubDate": "Sat, 12 Dec 2026 06:00:33 GMT",
+              "description": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while someone films you and puts it on YouTube. You might be in a hospital bed and suddenly a strangely formal language is being used. The doctor is explaining in a soft voice that you’re getting tired now, and you think, yeah, fine, I can just have a nap and watch Super Sunday, until slowly you start to realise he’s just told you you’re going to die, that the figure at the back of the room isn’t here to give you a blancmange, he’s holding a scythe and doing the “cut” gesture with his horrible bony hand. You know those times? Great times. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -68939,9 +69006,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68987,7 +69054,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -69357,7 +69424,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-26",
       "rawTime": "18:00 UTC-6",
       "homeName": "Uruguay",
@@ -70067,9 +70134,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -70485,7 +70552,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "Egypt",
@@ -71199,9 +71266,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -71617,7 +71684,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "New Zealand",
@@ -72340,9 +72407,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -72729,8 +72796,11 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 26.9,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Declan Rice",
+          "Jude Bellingham"
+        ],
         "lastStarters": null
       }
     },
@@ -72738,7 +72808,7 @@ window.MATCHES = [
       {
         "label": "进攻",
         "home": 66,
-        "away": 77
+        "away": 72
       },
       {
         "label": "防守",
@@ -72748,7 +72818,7 @@ window.MATCHES = [
       {
         "label": "中场",
         "home": 49,
-        "away": 75
+        "away": 70
       },
       {
         "label": "近期状态",
@@ -72758,7 +72828,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Panama",
@@ -72851,14 +72921,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 40,
-      "under25": 60,
+      "over25": 39,
+      "under25": 61,
       "bttsYes": 39,
       "bttsNo": 61,
       "homeWinBy2Plus": 3,
-      "awayWinBy2Plus": 38,
-      "lowScoreDraw": 25,
-      "expectedTotalGoals": 2.35,
+      "awayWinBy2Plus": 35,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 2.29,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -72908,7 +72978,7 @@ window.MATCHES = [
         "failedToScoreRate": 100
       },
       "away": {
-        "tempo": "均衡型",
+        "tempo": "防守控制型",
         "avgGoalsFor": 2.38,
         "avgGoalsAgainst": 1.5,
         "bigWinRate": 38,
@@ -72929,9 +72999,9 @@ window.MATCHES = [
         "name": "攻防综合",
         "weight": 24,
         "homeScore": 63,
-        "awayScore": 81,
-        "contribution": -4.32,
-        "evidence": "巴拿马 进攻66/防守74/中场49，综合63；英格兰 进攻77/防守90/中场75，综合81。"
+        "awayScore": 77,
+        "contribution": -3.36,
+        "evidence": "巴拿马 进攻66/防守74/中场49，综合63；英格兰 进攻72/防守90/中场70，综合77。"
       },
       {
         "name": "近期状态",
@@ -72979,7 +73049,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -72987,7 +73057,7 @@ window.MATCHES = [
         "homeRank": 34,
         "awayRank": 4,
         "homeAverageMetric": 61.8,
-        "awayAverageMetric": 83
+        "awayAverageMetric": 80.5
       },
       "recentForm": {
         "home": {
@@ -73196,7 +73266,7 @@ window.MATCHES = [
       "attackDefense": {
         "homeAttack": 66,
         "homeDefense": 74,
-        "awayAttack": 77,
+        "awayAttack": 72,
         "awayDefense": 90
       },
       "motivation": {
@@ -73247,16 +73317,22 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
+        },
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -73479,9 +73555,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -73549,8 +73625,8 @@ window.MATCHES = [
     },
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
-      "巴拿马属于均衡型，场均进球参考值 0，大胜倾向 0%。英格兰属于均衡型，场均进球参考值 2.38，大胜倾向 38%。",
-      "巴拿马 进攻指数 66，英格兰 防守指数 90；英格兰 进攻指数 77，巴拿马 防守指数 74。",
+      "巴拿马属于均衡型，场均进球参考值 0，大胜倾向 0%。英格兰属于防守控制型，场均进球参考值 2.38，大胜倾向 38%。",
+      "巴拿马 进攻指数 66，英格兰 防守指数 90；英格兰 进攻指数 72，巴拿马 防守指数 74。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -73897,7 +73973,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Croatia",
@@ -74611,9 +74687,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -75029,7 +75105,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "Colombia",
@@ -75520,10 +75596,10 @@ window.MATCHES = [
       "articleCount": 1,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
         }
       ],
       "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
@@ -75749,9 +75825,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -76167,7 +76243,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "DR Congo",
@@ -76880,9 +76956,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -77298,7 +77374,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Algeria",
@@ -78021,9 +78097,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -78410,8 +78486,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 27.8,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Enzo Fernández"
+        ],
         "lastStarters": null
       }
     },
@@ -78419,7 +78497,7 @@ window.MATCHES = [
       {
         "label": "进攻",
         "home": 65,
-        "away": 75
+        "away": 70
       },
       {
         "label": "防守",
@@ -78429,7 +78507,7 @@ window.MATCHES = [
       {
         "label": "中场",
         "home": 48,
-        "away": 77
+        "away": 72
       },
       {
         "label": "近期状态",
@@ -78439,7 +78517,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Jordan",
@@ -78532,14 +78610,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 48,
-      "under25": 52,
-      "bttsYes": 43,
-      "bttsNo": 57,
+      "over25": 47,
+      "under25": 53,
+      "bttsYes": 42,
+      "bttsNo": 58,
       "homeWinBy2Plus": 3,
-      "awayWinBy2Plus": 43,
+      "awayWinBy2Plus": 42,
       "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.65,
+      "expectedTotalGoals": 2.6,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -78610,9 +78688,9 @@ window.MATCHES = [
         "name": "攻防综合",
         "weight": 24,
         "homeScore": 62,
-        "awayScore": 81,
-        "contribution": -4.56,
-        "evidence": "约旦 进攻65/防守74/中场48，综合62；阿根廷 进攻75/防守92/中场77，综合81。"
+        "awayScore": 78,
+        "contribution": -3.84,
+        "evidence": "约旦 进攻65/防守74/中场48，综合62；阿根廷 进攻70/防守92/中场72，综合78。"
       },
       {
         "name": "近期状态",
@@ -78660,7 +78738,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -78668,7 +78746,7 @@ window.MATCHES = [
         "homeRank": 63,
         "awayRank": 1,
         "homeAverageMetric": 61.3,
-        "awayAverageMetric": 85.5
+        "awayAverageMetric": 83
       },
       "recentForm": {
         "home": {
@@ -78877,7 +78955,7 @@ window.MATCHES = [
       "attackDefense": {
         "homeAttack": 65,
         "homeDefense": 74,
-        "awayAttack": 75,
+        "awayAttack": 70,
         "awayDefense": 92
       },
       "motivation": {
@@ -78891,9 +78969,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -78925,19 +79003,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，42 家公司均值：主 13.66 / 平 6.85 / 客 1.19。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -79157,22 +79226,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79241,7 +79300,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "约旦属于均衡型，场均进球参考值 1，大胜倾向 0%。阿根廷属于防守控制型，场均进球参考值 1.88，大胜倾向 38%。",
-      "约旦 进攻指数 65，阿根廷 防守指数 92；阿根廷 进攻指数 75，约旦 防守指数 74。",
+      "约旦 进攻指数 65，阿根廷 防守指数 92；阿根廷 进攻指数 70，约旦 防守指数 74。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -79588,7 +79647,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-28",
       "rawTime": "12:00 UTC-7",
       "homeName": "South Africa",
@@ -80299,9 +80358,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -80717,7 +80776,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-29",
       "rawTime": "12:00 UTC-5",
       "homeName": "Brazil",
@@ -80938,7 +80997,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -81206,13 +81265,19 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
         {
-          "title": "BBC Women's Football Weekly",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 22:08:00 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
+        },
+        {
+          "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+          "pubDate": "Mon, 07 Dec 2026 13:00:24 GMT"
         },
         {
           "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
@@ -81221,7 +81286,7 @@ window.MATCHES = [
           "pubDate": "Fri, 11 Dec 2026 22:42:40 GMT"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -81444,12 +81509,22 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": []
+          "articles": [
+            {
+              "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+              "pubDate": "Mon, 07 Dec 2026 13:00:24 GMT",
+              "description": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have been tasked with deciding this year’s top 100. After 12 months of unrelenting action which saw Barcelona regain supremacy in Europe, Manchester City win their first WSL title in 10 years, Japan regain the Asia Cup and Cameroon secure a shock Africa Cup of Nations triumph, it’s been another year of standout performances across the globe. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -81865,7 +81940,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-29",
       "rawTime": "16:30 UTC-4",
       "homeName": "Germany",
@@ -82577,9 +82652,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -82995,7 +83070,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-29",
       "rawTime": "19:00 UTC-6",
       "homeName": "Netherlands",
@@ -83216,7 +83291,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -83447,9 +83522,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -83481,19 +83556,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，45 家公司均值：主 2.13 / 平 3.27 / 客 3.64。市场倾向 荷兰。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -83716,9 +83782,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -84123,7 +84189,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-30",
       "rawTime": "12:00 UTC-5",
       "homeName": "Ivory Coast",
@@ -84739,9 +84805,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -85157,7 +85223,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-30",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -85378,7 +85444,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -85609,9 +85675,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -85643,10 +85709,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，48 家公司均值：主 1.27 / 平 5.93 / 客 11。市场倾向 法国。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -85869,9 +85944,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -86287,7 +86362,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-06-30",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -86507,7 +86582,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -86738,9 +86813,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -86772,19 +86847,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，46 家公司均值：主 2.19 / 平 3.01 / 客 3.8。市场倾向 墨西哥。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
-          "pubDate": "Tue, 08 Dec 2026 22:00:49 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -87010,9 +87076,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -87267,8 +87333,11 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 26.9,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Declan Rice",
+          "Jude Bellingham"
+        ],
         "lastStarters": null
       }
     },
@@ -87407,7 +87476,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 77,
+        "home": 72,
         "away": 63
       },
       {
@@ -87417,7 +87486,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 75,
+        "home": 70,
         "away": 49
       },
       {
@@ -87428,7 +87497,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-01",
       "rawTime": "12:00 UTC-4",
       "homeName": "England",
@@ -87520,14 +87589,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 48,
-      "under25": 52,
-      "bttsYes": 43,
-      "bttsNo": 57,
-      "homeWinBy2Plus": 43,
+      "over25": 47,
+      "under25": 53,
+      "bttsYes": 42,
+      "bttsNo": 58,
+      "homeWinBy2Plus": 42,
       "awayWinBy2Plus": 3,
       "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.66,
+      "expectedTotalGoals": 2.61,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -87569,7 +87638,7 @@ window.MATCHES = [
     },
     "tacticalProfile": {
       "home": {
-        "tempo": "均衡型",
+        "tempo": "防守控制型",
         "avgGoalsFor": 2.38,
         "avgGoalsAgainst": 1.5,
         "bigWinRate": 38,
@@ -87597,10 +87666,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 81,
+        "homeScore": 77,
         "awayScore": 64,
-        "contribution": 4.08,
-        "evidence": "英格兰 进攻77/防守90/中场75，综合81；刚果（金） 进攻63/防守80/中场49，综合64。"
+        "contribution": 3.12,
+        "evidence": "英格兰 进攻72/防守90/中场70，综合77；刚果（金） 进攻63/防守80/中场49，综合64。"
       },
       {
         "name": "近期状态",
@@ -87648,14 +87717,14 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
       "teamStrength": {
         "homeRank": 4,
         "awayRank": 46,
-        "homeAverageMetric": 83,
+        "homeAverageMetric": 80.5,
         "awayAverageMetric": 62.5
       },
       "recentForm": {
@@ -87863,7 +87932,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 77,
+        "homeAttack": 72,
         "homeDefense": 90,
         "awayAttack": 63,
         "awayDefense": 80
@@ -87916,16 +87985,22 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
+        },
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -88151,9 +88226,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -88221,8 +88296,8 @@ window.MATCHES = [
     },
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
-      "英格兰属于均衡型，场均进球参考值 2.38，大胜倾向 38%。刚果（金）属于均衡型，场均进球参考值 1.25，大胜倾向 25%。",
-      "英格兰 进攻指数 77，刚果（金） 防守指数 80；刚果（金） 进攻指数 63，英格兰 防守指数 90。",
+      "英格兰属于防守控制型，场均进球参考值 2.38，大胜倾向 38%。刚果（金）属于均衡型，场均进球参考值 1.25，大胜倾向 25%。",
+      "英格兰 进攻指数 72，刚果（金） 防守指数 80；刚果（金） 进攻指数 63，英格兰 防守指数 90。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -88569,7 +88644,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-01",
       "rawTime": "13:00 UTC-7",
       "homeName": "Belgium",
@@ -89284,9 +89359,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -89702,7 +89777,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-01",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -90414,9 +90489,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -90832,7 +90907,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-02",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -91553,9 +91628,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -91972,7 +92047,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-02",
       "rawTime": "19:00 UTC-4",
       "homeName": "Portugal",
@@ -92192,7 +92267,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -92423,9 +92498,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -92457,10 +92532,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，43 家公司均值：主 1.83 / 平 3.46 / 客 4.67。市场倾向 葡萄牙。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -92686,9 +92770,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -93104,7 +93188,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-02",
       "rawTime": "20:00 UTC-7",
       "homeName": "Switzerland",
@@ -93818,9 +93902,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -94236,7 +94320,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-03",
       "rawTime": "13:00 UTC-5",
       "homeName": "Australia",
@@ -94985,9 +95069,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -95242,8 +95326,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 27.8,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Enzo Fernández"
+        ],
         "lastStarters": null
       }
     },
@@ -95371,7 +95457,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 75,
+        "home": 70,
         "away": 63
       },
       {
@@ -95381,7 +95467,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 77,
+        "home": 72,
         "away": 46
       },
       {
@@ -95392,7 +95478,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-03",
       "rawTime": "18:00 UTC-4",
       "homeName": "Argentina",
@@ -95485,14 +95571,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 48,
-      "under25": 52,
-      "bttsYes": 43,
-      "bttsNo": 57,
-      "homeWinBy2Plus": 43,
+      "over25": 47,
+      "under25": 53,
+      "bttsYes": 42,
+      "bttsNo": 58,
+      "homeWinBy2Plus": 42,
       "awayWinBy2Plus": 3,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.63,
+      "lowScoreDraw": 22,
+      "expectedTotalGoals": 2.57,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -95562,10 +95648,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 81,
+        "homeScore": 78,
         "awayScore": 62,
-        "contribution": 4.56,
-        "evidence": "阿根廷 进攻75/防守92/中场77，综合81；佛得角 进攻63/防守78/中场46，综合62。"
+        "contribution": 3.84,
+        "evidence": "阿根廷 进攻70/防守92/中场72，综合78；佛得角 进攻63/防守78/中场46，综合62。"
       },
       {
         "name": "近期状态",
@@ -95613,14 +95699,14 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
       "teamStrength": {
         "homeRank": 1,
         "awayRank": 67,
-        "homeAverageMetric": 85.5,
+        "homeAverageMetric": 83,
         "awayAverageMetric": 59.3
       },
       "recentForm": {
@@ -95828,7 +95914,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 75,
+        "homeAttack": 70,
         "homeDefense": 92,
         "awayAttack": 63,
         "awayDefense": 78
@@ -95844,9 +95930,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -95878,19 +95964,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，45 家公司均值：主 1.14 / 平 8.27 / 客 20.6。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -96015,22 +96092,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96099,7 +96166,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "阿根廷属于防守控制型，场均进球参考值 1.88，大胜倾向 38%。佛得角属于均衡型，场均进球参考值 0.75，大胜倾向 0%。",
-      "阿根廷 进攻指数 75，佛得角 防守指数 78；佛得角 进攻指数 63，阿根廷 防守指数 92。",
+      "阿根廷 进攻指数 70，佛得角 防守指数 78；佛得角 进攻指数 63，阿根廷 防守指数 92。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -96446,7 +96513,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-03",
       "rawTime": "20:30 UTC-5",
       "homeName": "Colombia",
@@ -96666,7 +96733,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -96897,9 +96964,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -96931,19 +96998,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，43 家公司均值：主 1.6 / 平 3.7 / 客 6.39。市场倾向 哥伦比亚。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -97169,9 +97227,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -97587,7 +97645,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-04",
       "rawTime": "12:00 UTC-5",
       "homeName": "Canada",
@@ -97808,7 +97866,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -98039,9 +98097,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -98073,19 +98131,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，46 家公司均值：主 4.81 / 平 3.47 / 客 1.81。市场倾向 摩洛哥。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -98311,9 +98360,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -98729,7 +98778,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-04",
       "rawTime": "17:00 UTC-4",
       "homeName": "Paraguay",
@@ -98950,7 +98999,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -99181,9 +99230,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -99215,10 +99264,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，44 家公司均值：主 16.77 / 平 6.98 / 客 1.18。市场倾向 法国。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -99444,9 +99502,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -99862,7 +99920,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-05",
       "rawTime": "16:00 UTC-4",
       "homeName": "Brazil",
@@ -100354,10 +100412,10 @@ window.MATCHES = [
       "articleCount": 2,
       "articles": [
         {
-          "title": "BBC Women's Football Weekly",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 22:08:00 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
         },
         {
           "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
@@ -100589,9 +100647,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100978,8 +101036,11 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 26.9,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Declan Rice",
+          "Jude Bellingham"
+        ],
         "lastStarters": null
       }
     },
@@ -100987,7 +101048,7 @@ window.MATCHES = [
       {
         "label": "进攻",
         "home": 68,
-        "away": 77
+        "away": 72
       },
       {
         "label": "防守",
@@ -100997,7 +101058,7 @@ window.MATCHES = [
       {
         "label": "中场",
         "home": 69,
-        "away": 75
+        "away": 70
       },
       {
         "label": "近期状态",
@@ -101007,7 +101068,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-05",
       "rawTime": "18:00 UTC-6",
       "homeName": "Mexico",
@@ -101100,14 +101161,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 53,
-      "under25": 47,
+      "over25": 51,
+      "under25": 49,
       "bttsYes": 63,
       "bttsNo": 37,
       "homeWinBy2Plus": 15,
-      "awayWinBy2Plus": 16,
-      "lowScoreDraw": 27,
-      "expectedTotalGoals": 2.96,
+      "awayWinBy2Plus": 15,
+      "lowScoreDraw": 28,
+      "expectedTotalGoals": 2.91,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -101157,7 +101218,7 @@ window.MATCHES = [
         "failedToScoreRate": 0
       },
       "away": {
-        "tempo": "均衡型",
+        "tempo": "防守控制型",
         "avgGoalsFor": 2.38,
         "avgGoalsAgainst": 1.5,
         "bigWinRate": 38,
@@ -101178,9 +101239,9 @@ window.MATCHES = [
         "name": "攻防综合",
         "weight": 24,
         "homeScore": 76,
-        "awayScore": 81,
-        "contribution": -1.2,
-        "evidence": "墨西哥 进攻68/防守92/中场69，综合76；英格兰 进攻77/防守90/中场75，综合81。"
+        "awayScore": 77,
+        "contribution": -0.24,
+        "evidence": "墨西哥 进攻68/防守92/中场69，综合76；英格兰 进攻72/防守90/中场70，综合77。"
       },
       {
         "name": "近期状态",
@@ -101236,7 +101297,7 @@ window.MATCHES = [
         "homeRank": 14,
         "awayRank": 4,
         "homeAverageMetric": 79.8,
-        "awayAverageMetric": 83
+        "awayAverageMetric": 80.5
       },
       "recentForm": {
         "home": {
@@ -101445,7 +101506,7 @@ window.MATCHES = [
       "attackDefense": {
         "homeAttack": 68,
         "homeDefense": 92,
-        "awayAttack": 77,
+        "awayAttack": 72,
         "awayDefense": 90
       },
       "motivation": {
@@ -101499,16 +101560,16 @@ window.MATCHES = [
       "articleCount": 2,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
         },
         {
-          "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
           "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
-          "pubDate": "Tue, 08 Dec 2026 22:00:49 GMT"
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
         }
       ],
       "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
@@ -101737,9 +101798,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -101807,8 +101868,8 @@ window.MATCHES = [
     },
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
-      "墨西哥属于防守控制型，场均进球参考值 2，大胜倾向 60%。英格兰属于均衡型，场均进球参考值 2.38，大胜倾向 38%。",
-      "墨西哥 进攻指数 68，英格兰 防守指数 90；英格兰 进攻指数 77，墨西哥 防守指数 92。",
+      "墨西哥属于防守控制型，场均进球参考值 2，大胜倾向 60%。英格兰属于防守控制型，场均进球参考值 2.38，大胜倾向 38%。",
+      "墨西哥 进攻指数 68，英格兰 防守指数 90；英格兰 进攻指数 72，墨西哥 防守指数 92。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -102156,7 +102217,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-06",
       "rawTime": "14:00 UTC-5",
       "homeName": "Portugal",
@@ -102376,7 +102437,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -102607,9 +102668,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -102641,10 +102702,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，47 家公司均值：主 4.04 / 平 3.6 / 客 1.91。市场倾向 西班牙。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -102867,9 +102937,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -103286,7 +103356,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-06",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -104001,9 +104071,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -104258,8 +104328,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 27.8,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Enzo Fernández"
+        ],
         "lastStarters": null
       }
     },
@@ -104398,7 +104470,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 75,
+        "home": 70,
         "away": 68
       },
       {
@@ -104408,7 +104480,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 77,
+        "home": 72,
         "away": 56
       },
       {
@@ -104419,7 +104491,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-07",
       "rawTime": "12:00 UTC-4",
       "homeName": "Argentina",
@@ -104512,14 +104584,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 52,
-      "under25": 48,
+      "over25": 51,
+      "under25": 49,
       "bttsYes": 50,
       "bttsNo": 50,
-      "homeWinBy2Plus": 39,
+      "homeWinBy2Plus": 37,
       "awayWinBy2Plus": 4,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.8,
+      "lowScoreDraw": 22,
+      "expectedTotalGoals": 2.75,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "低"
@@ -104589,10 +104661,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 81,
+        "homeScore": 78,
         "awayScore": 68,
-        "contribution": 3.12,
-        "evidence": "阿根廷 进攻75/防守92/中场77，综合81；埃及 进攻68/防守80/中场56，综合68。"
+        "contribution": 2.4,
+        "evidence": "阿根廷 进攻70/防守92/中场72，综合78；埃及 进攻68/防守80/中场56，综合68。"
       },
       {
         "name": "近期状态",
@@ -104640,14 +104712,14 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
       "teamStrength": {
         "homeRank": 1,
         "awayRank": 29,
-        "homeAverageMetric": 85.5,
+        "homeAverageMetric": 83,
         "awayAverageMetric": 65.5
       },
       "recentForm": {
@@ -104855,7 +104927,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 75,
+        "homeAttack": 70,
         "homeDefense": 92,
         "awayAttack": 68,
         "awayDefense": 80
@@ -104871,9 +104943,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -104905,19 +104977,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，45 家公司均值：主 1.37 / 平 4.74 / 客 9.25。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -105140,22 +105203,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105224,7 +105277,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "阿根廷属于防守控制型，场均进球参考值 1.88，大胜倾向 38%。埃及属于均衡型，场均进球参考值 1.6，大胜倾向 20%。",
-      "阿根廷 进攻指数 75，埃及 防守指数 80；埃及 进攻指数 68，阿根廷 防守指数 92。",
+      "阿根廷 进攻指数 70，埃及 防守指数 80；埃及 进攻指数 68，阿根廷 防守指数 92。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -105571,7 +105624,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-07",
       "rawTime": "13:00 UTC-7",
       "homeName": "Switzerland",
@@ -105791,7 +105844,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -106022,9 +106075,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -106056,19 +106109,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，45 家公司均值：主 3.52 / 平 3.09 / 客 2.26。市场倾向 哥伦比亚。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -106294,9 +106338,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -106712,7 +106756,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-09",
       "rawTime": "16:00 UTC-4",
       "homeName": "France",
@@ -107204,10 +107248,10 @@ window.MATCHES = [
       "articleCount": 1,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
         }
       ],
       "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
@@ -107433,9 +107477,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -107851,7 +107895,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-10",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -108562,9 +108606,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -108952,8 +108996,11 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 26.9,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Declan Rice",
+          "Jude Bellingham"
+        ],
         "lastStarters": null
       }
     },
@@ -108961,7 +109008,7 @@ window.MATCHES = [
       {
         "label": "进攻",
         "home": 80,
-        "away": 77
+        "away": 72
       },
       {
         "label": "防守",
@@ -108971,7 +109018,7 @@ window.MATCHES = [
       {
         "label": "中场",
         "home": 66,
-        "away": 75
+        "away": 70
       },
       {
         "label": "近期状态",
@@ -108981,7 +109028,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-11",
       "rawTime": "17:00 UTC-4",
       "homeName": "Norway",
@@ -109074,14 +109121,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 54,
-      "under25": 46,
+      "over25": 53,
+      "under25": 47,
       "bttsYes": 56,
       "bttsNo": 44,
       "homeWinBy2Plus": 7,
-      "awayWinBy2Plus": 33,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.91,
+      "awayWinBy2Plus": 32,
+      "lowScoreDraw": 22,
+      "expectedTotalGoals": 2.85,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
@@ -109131,7 +109178,7 @@ window.MATCHES = [
         "failedToScoreRate": 0
       },
       "away": {
-        "tempo": "均衡型",
+        "tempo": "防守控制型",
         "avgGoalsFor": 2.38,
         "avgGoalsAgainst": 1.5,
         "bigWinRate": 38,
@@ -109152,9 +109199,9 @@ window.MATCHES = [
         "name": "攻防综合",
         "weight": 24,
         "homeScore": 76,
-        "awayScore": 81,
-        "contribution": -1.2,
-        "evidence": "挪威 进攻80/防守83/中场66，综合76；英格兰 进攻77/防守90/中场75，综合81。"
+        "awayScore": 77,
+        "contribution": -0.24,
+        "evidence": "挪威 进攻80/防守83/中场66，综合76；英格兰 进攻72/防守90/中场70，综合77。"
       },
       {
         "name": "近期状态",
@@ -109202,7 +109249,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -109210,7 +109257,7 @@ window.MATCHES = [
         "homeRank": 31,
         "awayRank": 4,
         "homeAverageMetric": 75.8,
-        "awayAverageMetric": 83
+        "awayAverageMetric": 80.5
       },
       "recentForm": {
         "home": {
@@ -109419,7 +109466,7 @@ window.MATCHES = [
       "attackDefense": {
         "homeAttack": 80,
         "homeDefense": 83,
-        "awayAttack": 77,
+        "awayAttack": 72,
         "awayDefense": 90
       },
       "motivation": {
@@ -109470,16 +109517,22 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
+        },
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -109702,9 +109755,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -109772,8 +109825,8 @@ window.MATCHES = [
     },
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
-      "挪威属于主动压迫型，场均进球参考值 2.17，大胜倾向 17%。英格兰属于均衡型，场均进球参考值 2.38，大胜倾向 38%。",
-      "挪威 进攻指数 80，英格兰 防守指数 90；英格兰 进攻指数 77，挪威 防守指数 83。",
+      "挪威属于主动压迫型，场均进球参考值 2.17，大胜倾向 17%。英格兰属于防守控制型，场均进球参考值 2.38，大胜倾向 38%。",
+      "挪威 进攻指数 80，英格兰 防守指数 90；英格兰 进攻指数 72，挪威 防守指数 83。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -109959,8 +110012,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 27.8,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Enzo Fernández"
+        ],
         "lastStarters": null
       }
     },
@@ -110099,7 +110154,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 75,
+        "home": 70,
         "away": 72
       },
       {
@@ -110109,7 +110164,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 77,
+        "home": 72,
         "away": 56
       },
       {
@@ -110120,7 +110175,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-11",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -110214,15 +110269,15 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 55,
-      "under25": 45,
+      "over25": 54,
+      "under25": 46,
       "bttsYes": 57,
       "bttsNo": 43,
-      "homeWinBy2Plus": 33,
+      "homeWinBy2Plus": 32,
       "awayWinBy2Plus": 7,
-      "lowScoreDraw": 21,
-      "expectedTotalGoals": 2.94,
-      "totalGoalsLean": "大于2.5球",
+      "lowScoreDraw": 22,
+      "expectedTotalGoals": 2.89,
+      "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "低"
     },
@@ -110291,10 +110346,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 81,
+        "homeScore": 78,
         "awayScore": 70,
-        "contribution": 2.64,
-        "evidence": "阿根廷 进攻75/防守92/中场77，综合81；瑞士 进攻72/防守82/中场56，综合70。"
+        "contribution": 1.92,
+        "evidence": "阿根廷 进攻70/防守92/中场72，综合78；瑞士 进攻72/防守82/中场56，综合70。"
       },
       {
         "name": "近期状态",
@@ -110342,14 +110397,14 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
       "teamStrength": {
         "homeRank": 1,
         "awayRank": 19,
-        "homeAverageMetric": 85.5,
+        "homeAverageMetric": 83,
         "awayAverageMetric": 67
       },
       "recentForm": {
@@ -110557,7 +110612,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 75,
+        "homeAttack": 70,
         "homeDefense": 92,
         "awayAttack": 72,
         "awayDefense": 82
@@ -110573,9 +110628,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -110607,19 +110662,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，47 家公司均值：主 1.7 / 平 3.57 / 客 5.58。市场倾向 阿根廷。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -110842,22 +110888,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -110926,7 +110962,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "阿根廷属于防守控制型，场均进球参考值 1.88，大胜倾向 38%。瑞士属于防守控制型，场均进球参考值 1.67，大胜倾向 33%。",
-      "阿根廷 进攻指数 75，瑞士 防守指数 82；瑞士 进攻指数 72，阿根廷 防守指数 92。",
+      "阿根廷 进攻指数 70，瑞士 防守指数 82；瑞士 进攻指数 72，阿根廷 防守指数 92。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -111273,7 +111309,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-14",
       "rawTime": "14:00 UTC-5",
       "homeName": "France",
@@ -111493,7 +111529,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "暂无可用赔率或专业球评信号。"
+        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -111724,9 +111760,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "no-match",
+        "expertStatus": "connected",
         "marketWeight": 0,
-        "expertWeight": 0
+        "expertWeight": 0.08
       },
       "newsImpact": {
         "homeScore": 50,
@@ -111758,10 +111794,19 @@ window.MATCHES = [
       "note": "已接入赔率市场，49 家公司均值：主 2.31 / 平 3.24 / 客 3.26。市场倾向 法国。"
     },
     "expertSignals": {
-      "status": "no-match",
+      "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0,
-      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
+      "weight": 0.08,
+      "articleCount": 1,
+      "articles": [
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
+        }
+      ],
+      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -111984,9 +112029,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -112241,8 +112286,11 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 26.9,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Declan Rice",
+          "Jude Bellingham"
+        ],
         "lastStarters": null
       }
     },
@@ -112373,16 +112421,18 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 27.8,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Enzo Fernández"
+        ],
         "lastStarters": null
       }
     },
     "metrics": [
       {
         "label": "进攻",
-        "home": 77,
-        "away": 75
+        "home": 72,
+        "away": 70
       },
       {
         "label": "防守",
@@ -112391,8 +112441,8 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 75,
-        "away": 77
+        "home": 70,
+        "away": 72
       },
       {
         "label": "近期状态",
@@ -112402,7 +112452,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-15",
       "rawTime": "15:00 UTC-4",
       "homeName": "England",
@@ -112495,14 +112545,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 58,
-      "under25": 42,
-      "bttsYes": 67,
-      "bttsNo": 33,
-      "homeWinBy2Plus": 16,
+      "over25": 56,
+      "under25": 44,
+      "bttsYes": 66,
+      "bttsNo": 34,
+      "homeWinBy2Plus": 15,
       "awayWinBy2Plus": 17,
-      "lowScoreDraw": 25,
-      "expectedTotalGoals": 3.2,
+      "lowScoreDraw": 26,
+      "expectedTotalGoals": 3.1,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
@@ -112544,7 +112594,7 @@ window.MATCHES = [
     },
     "tacticalProfile": {
       "home": {
-        "tempo": "均衡型",
+        "tempo": "防守控制型",
         "avgGoalsFor": 2.38,
         "avgGoalsAgainst": 1.5,
         "bigWinRate": 38,
@@ -112572,10 +112622,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 81,
-        "awayScore": 81,
-        "contribution": 0,
-        "evidence": "英格兰 进攻77/防守90/中场75，综合81；阿根廷 进攻75/防守92/中场77，综合81。"
+        "homeScore": 77,
+        "awayScore": 78,
+        "contribution": -0.24,
+        "evidence": "英格兰 进攻72/防守90/中场70，综合77；阿根廷 进攻70/防守92/中场72，综合78。"
       },
       {
         "name": "近期状态",
@@ -112630,8 +112680,8 @@ window.MATCHES = [
       "teamStrength": {
         "homeRank": 4,
         "awayRank": 1,
-        "homeAverageMetric": 83,
-        "awayAverageMetric": 85.5
+        "homeAverageMetric": 80.5,
+        "awayAverageMetric": 83
       },
       "recentForm": {
         "home": {
@@ -112838,9 +112888,9 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 77,
+        "homeAttack": 72,
         "homeDefense": 90,
-        "awayAttack": 75,
+        "awayAttack": 70,
         "awayDefense": 92
       },
       "motivation": {
@@ -112894,16 +112944,16 @@ window.MATCHES = [
       "articleCount": 2,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
         },
         {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
           "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
         }
       ],
       "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
@@ -113129,22 +113179,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -113212,8 +113252,8 @@ window.MATCHES = [
     },
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
-      "英格兰属于均衡型，场均进球参考值 2.38，大胜倾向 38%。阿根廷属于防守控制型，场均进球参考值 1.88，大胜倾向 38%。",
-      "英格兰 进攻指数 77，阿根廷 防守指数 92；阿根廷 进攻指数 75，英格兰 防守指数 90。",
+      "英格兰属于防守控制型，场均进球参考值 2.38，大胜倾向 38%。阿根廷属于防守控制型，场均进球参考值 1.88，大胜倾向 38%。",
+      "英格兰 进攻指数 72，阿根廷 防守指数 92；阿根廷 进攻指数 70，英格兰 防守指数 90。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -113532,8 +113572,11 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 26.9,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Declan Rice",
+          "Jude Bellingham"
+        ],
         "lastStarters": null
       }
     },
@@ -113541,7 +113584,7 @@ window.MATCHES = [
       {
         "label": "进攻",
         "home": 76,
-        "away": 77
+        "away": 72
       },
       {
         "label": "防守",
@@ -113551,7 +113594,7 @@ window.MATCHES = [
       {
         "label": "中场",
         "home": 69,
-        "away": 75
+        "away": 70
       },
       {
         "label": "近期状态",
@@ -113561,7 +113604,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-18",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -113653,14 +113696,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 62,
-      "under25": 38,
-      "bttsYes": 70,
-      "bttsNo": 30,
-      "homeWinBy2Plus": 16,
-      "awayWinBy2Plus": 18,
-      "lowScoreDraw": 23,
-      "expectedTotalGoals": 3.37,
+      "over25": 59,
+      "under25": 41,
+      "bttsYes": 68,
+      "bttsNo": 32,
+      "homeWinBy2Plus": 17,
+      "awayWinBy2Plus": 16,
+      "lowScoreDraw": 24,
+      "expectedTotalGoals": 3.26,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "高"
@@ -113710,7 +113753,7 @@ window.MATCHES = [
         "failedToScoreRate": 13
       },
       "away": {
-        "tempo": "均衡型",
+        "tempo": "防守控制型",
         "avgGoalsFor": 2.38,
         "avgGoalsAgainst": 1.5,
         "bigWinRate": 38,
@@ -113731,9 +113774,9 @@ window.MATCHES = [
         "name": "攻防综合",
         "weight": 24,
         "homeScore": 76,
-        "awayScore": 81,
-        "contribution": -1.2,
-        "evidence": "法国 进攻76/防守82/中场69，综合76；英格兰 进攻77/防守90/中场75，综合81。"
+        "awayScore": 77,
+        "contribution": -0.24,
+        "evidence": "法国 进攻76/防守82/中场69，综合76；英格兰 进攻72/防守90/中场70，综合77。"
       },
       {
         "name": "近期状态",
@@ -113770,10 +113813,10 @@ window.MATCHES = [
       {
         "name": "临场新闻",
         "weight": 6,
-        "homeScore": 50,
-        "awayScore": 50,
+        "homeScore": 48,
+        "awayScore": 48,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 1 条。"
       },
       {
         "name": "赔率市场",
@@ -113781,7 +113824,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -113789,7 +113832,7 @@ window.MATCHES = [
         "homeRank": 3,
         "awayRank": 4,
         "homeAverageMetric": 79.3,
-        "awayAverageMetric": 83
+        "awayAverageMetric": 80.5
       },
       "recentForm": {
         "home": {
@@ -113998,7 +114041,7 @@ window.MATCHES = [
       "attackDefense": {
         "homeAttack": 76,
         "homeDefense": 82,
-        "awayAttack": 77,
+        "awayAttack": 72,
         "awayDefense": 90
       },
       "motivation": {
@@ -114017,11 +114060,11 @@ window.MATCHES = [
         "expertWeight": 0.08
       },
       "newsImpact": {
-        "homeScore": 50,
-        "awayScore": 50,
-        "goalLift": 0,
+        "homeScore": 48,
+        "awayScore": 48,
+        "goalLift": -0.06,
         "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "预计首发身价差折算 0 分。 公开新闻伤停线索：主队 1 条，客队 1 条。"
       }
     },
     "marketSignals": {
@@ -114049,16 +114092,22 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
         {
-          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-          "source": "feeds.bbci.co.uk",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-          "pubDate": "Fri, 11 Dec 2026 17:44:45 GMT"
+          "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+          "pubDate": "Sat, 12 Dec 2026 16:23:43 GMT"
+        },
+        {
+          "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+          "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -114273,17 +114322,37 @@ window.MATCHES = [
           "text": "未采集到可核验伤停数据；本场伤停信息作为缺口上报。",
           "source": "API-Football",
           "players": [],
-          "articles": []
+          "articles": [
+            {
+              "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+              "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT",
+              "description": "The defender on life in France, at Bayern, his hopes of winning a 50th cap and coaching Monaco’s youth team By Get French Football News Eric Dier has fond memories of the only time he has played in England since leaving Tottenham in 2024 . It was for Bayern Munich, against Arsenal , in the Champions League. A smile breaks out as he recalls: “We knocked them out.” Dier made 365 appearances for Spurs and his delight at beating the old rival shows his affection for the club remains undimmed. But it’s not his club. Nor are Brighton, who he will face on Thursday in the Europa League. “But Brighton is my family’s club,” says Dier, who remains loyal to Sporting having joined the club at the age of eight following his family’s move to Portugal. His father is a Brighton supporter, his uncle a season-ticket holder. Loyalties will be split within the Dier household when Monaco visit the Amex. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": []
+          "articles": [
+            {
+              "title": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+              "pubDate": "Thu, 10 Dec 2026 08:00:23 GMT",
+              "description": "The defender on life in France, at Bayern, his hopes of winning a 50th cap and coaching Monaco’s youth team By Get French Football News Eric Dier has fond memories of the only time he has played in England since leaving Tottenham in 2024 . It was for Bayern Munich, against Arsenal , in the Champions League. A smile breaks out as he recalls: “We knocked them out.” Dier made 365 appearances for Spurs and his delight at beating the old rival shows his affection for the club remains undimmed. But it’s not his club. Nor are Brighton, who he will face on Thursday in the Europa League. “But Brighton is my family’s club,” says Dier, who remains loyal to Sporting having joined the club at the age of eight following his family’s move to Portugal. His father is a Brighton supporter, his uncle a season-ticket holder. Loyalties will be split within the Dier household when Monaco visit the Amex. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -114351,8 +114420,8 @@ window.MATCHES = [
     },
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
-      "法国属于防守控制型，场均进球参考值 2.5，大胜倾向 63%。英格兰属于均衡型，场均进球参考值 2.38，大胜倾向 38%。",
-      "法国 进攻指数 76，英格兰 防守指数 90；英格兰 进攻指数 77，法国 防守指数 82。",
+      "法国属于防守控制型，场均进球参考值 2.5，大胜倾向 63%。英格兰属于防守控制型，场均进球参考值 2.38，大胜倾向 38%。",
+      "法国 进攻指数 76，英格兰 防守指数 90；英格兰 进攻指数 72，法国 防守指数 82。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -114671,8 +114740,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 8,
         "avgAge": 27.8,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Enzo Fernández"
+        ],
         "lastStarters": null
       }
     },
@@ -114680,7 +114751,7 @@ window.MATCHES = [
       {
         "label": "进攻",
         "home": 76,
-        "away": 75
+        "away": 70
       },
       {
         "label": "防守",
@@ -114690,7 +114761,7 @@ window.MATCHES = [
       {
         "label": "中场",
         "home": 71,
-        "away": 77
+        "away": 72
       },
       {
         "label": "近期状态",
@@ -114700,7 +114771,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-12T01:22:31.012Z",
+      "fetchedAt": "2026-12-12T22:59:40.535Z",
       "rawDate": "2026-07-19",
       "rawTime": "15:00 UTC-4",
       "homeName": "Spain",
@@ -114795,15 +114866,15 @@ window.MATCHES = [
     "expandedMarkets": {
       "over25": 49,
       "under25": 51,
-      "bttsYes": 61,
-      "bttsNo": 39,
-      "homeWinBy2Plus": 14,
-      "awayWinBy2Plus": 16,
+      "bttsYes": 60,
+      "bttsNo": 40,
+      "homeWinBy2Plus": 15,
+      "awayWinBy2Plus": 15,
       "lowScoreDraw": 30,
-      "expectedTotalGoals": 2.82,
+      "expectedTotalGoals": 2.77,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
-      "upsetRisk": "中"
+      "upsetRisk": "高"
     },
     "marketCalibration": {
       "status": "connected",
@@ -114871,9 +114942,9 @@ window.MATCHES = [
         "name": "攻防综合",
         "weight": 24,
         "homeScore": 79,
-        "awayScore": 81,
-        "contribution": -0.48,
-        "evidence": "西班牙 进攻76/防守90/中场71，综合79；阿根廷 进攻75/防守92/中场77，综合81。"
+        "awayScore": 78,
+        "contribution": 0.24,
+        "evidence": "西班牙 进攻76/防守90/中场71，综合79；阿根廷 进攻70/防守92/中场72，综合78。"
       },
       {
         "name": "近期状态",
@@ -114921,7 +114992,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "暂无可用赔率或专业球评信号。"
       }
     ],
     "modelInputs": {
@@ -114929,7 +115000,7 @@ window.MATCHES = [
         "homeRank": 2,
         "awayRank": 1,
         "homeAverageMetric": 77.8,
-        "awayAverageMetric": 85.5
+        "awayAverageMetric": 83
       },
       "recentForm": {
         "home": {
@@ -115138,7 +115209,7 @@ window.MATCHES = [
       "attackDefense": {
         "homeAttack": 76,
         "homeDefense": 90,
-        "awayAttack": 75,
+        "awayAttack": 70,
         "awayDefense": 92
       },
       "motivation": {
@@ -115152,9 +115223,9 @@ window.MATCHES = [
       },
       "externalSignals": {
         "marketStatus": "no-match",
-        "expertStatus": "connected",
+        "expertStatus": "no-match",
         "marketWeight": 0,
-        "expertWeight": 0.08
+        "expertWeight": 0
       },
       "newsImpact": {
         "homeScore": 50,
@@ -115186,19 +115257,10 @@ window.MATCHES = [
       "note": "已接入赔率市场，47 家公司均值：主 2.3 / 平 2.99 / 客 3.58。市场倾向 西班牙。"
     },
     "expertSignals": {
-      "status": "connected",
+      "status": "no-match",
       "provider": "public-rss+gdelt-doc+google-news-rss",
-      "weight": 0.08,
-      "articleCount": 1,
-      "articles": [
-        {
-          "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-          "source": "www.theguardian.com",
-          "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-          "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT"
-        }
-      ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "weight": 0,
+      "note": "已连接公开球评/新闻源，但本场暂未匹配到相关文章。"
     },
     "matchIntelligence": {
       "weather": {
@@ -115418,22 +115480,12 @@ window.MATCHES = [
         "tactical": {
           "status": "projection-derived",
           "text": "当前以预计首发的阵型、位置结构和球队攻防风格推断战术倾向。",
-          "articles": [
-            {
-              "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
-              "source": "www.theguardian.com",
-              "link": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
-              "pubDate": "Tue, 08 Dec 2026 11:50:54 GMT",
-              "description": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
-              "bodyText": "",
-              "bodyError": ""
-            }
-          ]
+          "articles": []
         }
       },
-      "updatedAt": "2026-12-12T01:22:31.012Z",
+      "updatedAt": "2026-12-12T22:59:40.535Z",
       "dataQuality": {
-        "updatedAt": "2026-12-12T01:22:31.012Z",
+        "updatedAt": "2026-12-12T22:59:40.535Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -115502,7 +115554,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "西班牙属于防守控制型，场均进球参考值 1.63，大胜倾向 38%。阿根廷属于防守控制型，场均进球参考值 1.88，大胜倾向 38%。",
-      "西班牙 进攻指数 76，阿根廷 防守指数 92；阿根廷 进攻指数 75，西班牙 防守指数 90。",
+      "西班牙 进攻指数 76，阿根廷 防守指数 92；阿根廷 进攻指数 70，西班牙 防守指数 90。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -115554,16 +115606,16 @@ window.MATCHES = [
 ];
 
 window.ANALYSIS_BACKTEST = {
-  "updatedAt": "2026-12-12T01:22:31.012Z",
+  "updatedAt": "2026-12-12T22:59:40.535Z",
   "completedCount": 104,
   "outcomeHitRate": 58,
   "highConfidenceCount": 1,
   "highConfidenceHitRate": 0,
   "topScoreCoverage": 39,
   "scoreBandCoverage": 68,
-  "scoreScenarioCoverage": 85,
-  "averageBrier": 0.5311,
-  "averageLogLoss": 0.8853,
+  "scoreScenarioCoverage": 84,
+  "averageBrier": 0.5334,
+  "averageLogLoss": 0.8881,
   "drawRecall": 21,
   "lockedPredictionCount": 72,
   "versionBreakdown": [
@@ -122244,9 +122296,9 @@ window.ANALYSIS_BACKTEST = {
       "outcomeHitRate": 44,
       "topScoreCoverage": 44,
       "scoreBandCoverage": 72,
-      "scoreScenarioCoverage": 81,
-      "averageBrier": 0.5832,
-      "averageLogLoss": 0.943,
+      "scoreScenarioCoverage": 78,
+      "averageBrier": 0.5905,
+      "averageLogLoss": 0.9521,
       "lockedCount": 0,
       "rows": [
         {
@@ -123142,21 +123194,21 @@ window.ANALYSIS_BACKTEST = {
           "actualScoreBand": "主队对攻胜",
           "topScoreHit": false,
           "scoreBandHit": false,
-          "scoreScenarioHit": true,
-          "confidence": 64,
-          "brier": 0.6008,
-          "logLoss": 0.9676,
+          "scoreScenarioHit": false,
+          "confidence": 66,
+          "brier": 0.6386,
+          "logLoss": 1.0217,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            38,
-            42,
-            20
+            36,
+            43,
+            21
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 34,
+              "chance": 35,
               "examples": [
                 "1-1",
                 "0-0"
@@ -123164,7 +123216,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队小胜",
-              "chance": 22,
+              "chance": 21,
               "examples": [
                 "1-0",
                 "2-0",
@@ -123173,7 +123225,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队小胜",
-              "chance": 14,
+              "chance": 15,
               "examples": [
                 "1-2",
                 "0-1",
@@ -123193,7 +123245,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队不败低比分",
-              "chance": 49,
+              "chance": 51,
               "examples": [
                 "1-1",
                 "0-0",
@@ -123201,12 +123253,11 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
-              "label": "主队胜出覆盖",
-              "chance": 38,
+              "label": "低比分平局",
+              "chance": 35,
               "examples": [
-                "1-0",
-                "2-0",
-                "2-1"
+                "1-1",
+                "0-0"
               ]
             }
           ],
@@ -123407,20 +123458,28 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": false,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 76,
-          "brier": 0.2858,
-          "logLoss": 0.5621,
+          "confidence": 66,
+          "brier": 0.4802,
+          "logLoss": 0.7985,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            57,
-            28,
-            15
+            45,
+            39,
+            16
           ],
           "scoreBands": [
             {
+              "label": "低比分平局",
+              "chance": 31,
+              "examples": [
+                "1-1",
+                "0-0"
+              ]
+            },
+            {
               "label": "主队小胜",
-              "chance": 29,
+              "chance": 24,
               "examples": [
                 "2-0",
                 "2-1",
@@ -123428,16 +123487,8 @@ window.ANALYSIS_BACKTEST = {
               ]
             },
             {
-              "label": "低比分平局",
-              "chance": 22,
-              "examples": [
-                "1-1",
-                "0-0"
-              ]
-            },
-            {
               "label": "主队大胜",
-              "chance": 17,
+              "chance": 13,
               "examples": [
                 "3-0",
                 "4-0",
@@ -123448,29 +123499,29 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 58,
+              "chance": 60,
               "examples": [
                 "1-1",
-                "2-0",
-                "2-1"
+                "0-0",
+                "2-0"
+              ]
+            },
+            {
+              "label": "客队不败低比分",
+              "chance": 43,
+              "examples": [
+                "1-1",
+                "0-0",
+                "1-2"
               ]
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 57,
+              "chance": 45,
               "examples": [
                 "2-0",
                 "2-1",
                 "1-0"
-              ]
-            },
-            {
-              "label": "主队优势胜",
-              "chance": 38,
-              "examples": [
-                "2-0",
-                "3-0",
-                "3-1"
               ]
             }
           ],
@@ -123758,7 +123809,7 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 67,
+          "confidence": 66,
           "brier": 0.4712,
           "logLoss": 0.7765,
           "marketOutcome": "",
@@ -125099,15 +125150,15 @@ window.ANALYSIS_BACKTEST = {
   "confidenceBuckets": [
     {
       "label": "低信心",
-      "count": 16,
-      "hitRate": 44,
-      "averageBrier": 0.6382
+      "count": 15,
+      "hitRate": 47,
+      "averageBrier": 0.6407
     },
     {
       "label": "中信心",
-      "count": 87,
-      "hitRate": 61,
-      "averageBrier": 0.504
+      "count": 88,
+      "hitRate": 60,
+      "averageBrier": 0.5078
     },
     {
       "label": "高信心",
