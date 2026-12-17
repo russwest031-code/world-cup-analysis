@@ -1,8 +1,8 @@
 window.ANALYSIS_META = {
-  "updatedAt": "2026-12-17T14:07:09.878Z",
+  "updatedAt": "2026-12-17T14:11:16.550Z",
   "runDate": "2026-12-17",
   "source": "openfootball-worldcup-json",
-  "externalFetchedAt": "2026-12-17T14:07:09.878Z",
+  "externalFetchedAt": "2026-12-17T14:11:16.550Z",
   "externalMatchCount": 104,
   "model": "six-factor-dixon-coles-v6",
   "modelVersion": "v3",
@@ -360,7 +360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-11",
       "rawTime": "13:00 UTC-6",
       "homeName": "Mexico",
@@ -1051,9 +1051,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -1160,7 +1160,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了主胜方向（主胜概率62%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。  南非场均射门15.5次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了主胜方向（主胜概率65%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。  南非场均射门15.5次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -1450,7 +1450,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-11",
       "rawTime": "20:00 UTC-6",
       "homeName": "South Korea",
@@ -2042,9 +2042,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -2151,7 +2151,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率41%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率44%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -2452,7 +2452,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-12",
       "rawTime": "15:00 UTC-4",
       "homeName": "Canada",
@@ -3142,9 +3142,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -3251,7 +3251,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向主胜（概率59%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：球员质量、出线动机、天气/场地、临场新闻。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向主胜（概率46%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：球员质量、出线动机、天气/场地、临场新闻。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -3552,7 +3552,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-12",
       "rawTime": "18:00 UTC-7",
       "homeName": "USA",
@@ -4240,9 +4240,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -4349,7 +4349,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率43%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、攻防综合、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率41%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、攻防综合、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -4650,7 +4650,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-13",
       "rawTime": "12:00 UTC-7",
       "homeName": "Qatar",
@@ -5346,9 +5346,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -5451,11 +5451,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "暂无可用赔率或专业球评信号。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了平局方向（平局概率46%），与实际结果一致。 判断正确的因素：出线动机、天气/场地、临场新闻。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了平局方向（平局概率47%），与实际结果一致。 判断正确的因素：出线动机、天气/场地、临场新闻。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -5756,7 +5756,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-13",
       "rawTime": "18:00 UTC-4",
       "homeName": "Brazil",
@@ -6453,9 +6453,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6558,11 +6558,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "暂无可用赔率或专业球评信号。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了平局方向（平局概率36%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、球员质量、出线动机、天气/场地、临场新闻。  摩洛哥场均射门15.4次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了平局方向（平局概率37%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、球员质量、出线动机、天气/场地、临场新闻。  摩洛哥场均射门15.4次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -6863,7 +6863,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-4",
       "homeName": "Haiti",
@@ -7570,9 +7570,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -7675,11 +7675,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "暂无可用赔率或专业球评信号。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率46%），但实际结果为客胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率44%），但实际结果为客胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -7969,7 +7969,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-7",
       "homeName": "Australia",
@@ -8596,9 +8596,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -8705,7 +8705,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率38%），但实际结果为主胜。模型对本场判断存在偏差。 判断错误的因素：世界排名、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率37%），但实际结果为主胜。模型对本场判断存在偏差。 判断错误的因素：世界排名、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -8995,7 +8995,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-14",
       "rawTime": "12:00 UTC-5",
       "homeName": "Germany",
@@ -9591,9 +9591,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -9700,7 +9700,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了主胜方向（主胜概率68%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了主胜方向（主胜概率67%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -10001,7 +10001,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-14",
       "rawTime": "15:00 UTC-5",
       "homeName": "Netherlands",
@@ -10708,9 +10708,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11107,7 +11107,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-14",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ivory Coast",
@@ -11702,9 +11702,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11812,7 +11812,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率37%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：近期状态。判断错误的因素：世界排名。  科特迪瓦场均射门16.6次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率39%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：近期状态。判断错误的因素：世界排名。  科特迪瓦场均射门16.6次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -12113,7 +12113,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-14",
       "rawTime": "20:00 UTC-6",
       "homeName": "Sweden",
@@ -12800,9 +12800,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -12910,7 +12910,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率41%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、近期状态、球员质量。判断错误的因素：攻防综合。  突尼斯场均射门7次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率43%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、近期状态、球员质量。判断错误的因素：攻防综合。  突尼斯场均射门7次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -13050,8 +13050,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 7,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Marc Cucurella"
+        ],
         "lastStarters": null
       }
     },
@@ -13179,7 +13181,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 76,
+        "home": 71,
         "away": 63
       },
       {
@@ -13189,7 +13191,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 71,
+        "home": 66,
         "away": 46
       },
       {
@@ -13200,7 +13202,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -13209,8 +13211,8 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      62,
-      29,
+      61,
+      30,
       9
     ],
     "confidence": 76,
@@ -13246,7 +13248,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 26,
+        "chance": 27,
         "examples": [
           "0-0",
           "1-1"
@@ -13254,7 +13256,7 @@ window.MATCHES = [
       },
       {
         "label": "主队大胜",
-        "chance": 17,
+        "chance": 16,
         "examples": [
           "3-0",
           "4-0",
@@ -13265,7 +13267,7 @@ window.MATCHES = [
     "scoreScenarios": [
       {
         "label": "主队不败低比分",
-        "chance": 73,
+        "chance": 74,
         "examples": [
           "1-0",
           "2-0",
@@ -13274,7 +13276,7 @@ window.MATCHES = [
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 62,
+        "chance": 61,
         "examples": [
           "1-0",
           "2-0",
@@ -13283,7 +13285,7 @@ window.MATCHES = [
       },
       {
         "label": "主队优势胜",
-        "chance": 38,
+        "chance": 37,
         "examples": [
           "2-0",
           "3-0",
@@ -13292,14 +13294,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 38,
-      "under25": 62,
-      "bttsYes": 37,
-      "bttsNo": 63,
-      "homeWinBy2Plus": 37,
+      "over25": 37,
+      "under25": 63,
+      "bttsYes": 36,
+      "bttsNo": 64,
+      "homeWinBy2Plus": 36,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 26,
-      "expectedTotalGoals": 2.26,
+      "lowScoreDraw": 27,
+      "expectedTotalGoals": 2.21,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -13307,14 +13309,14 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        62,
-        29,
+        61,
+        30,
         9
       ],
       "market": null,
       "blended": [
-        62,
-        29,
+        61,
+        30,
         9
       ],
       "blendWeight": 0,
@@ -13361,10 +13363,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 79,
+        "homeScore": 76,
         "awayScore": 62,
-        "contribution": 4.08,
-        "evidence": "西班牙 进攻76/防守90/中场71，综合79；佛得角 进攻63/防守78/中场46，综合62。"
+        "contribution": 3.36,
+        "evidence": "西班牙 进攻71/防守90/中场66，综合76；佛得角 进攻63/防守78/中场46，综合62。"
       },
       {
         "name": "近期状态",
@@ -13419,7 +13421,7 @@ window.MATCHES = [
       "teamStrength": {
         "homeRank": 2,
         "awayRank": 67,
-        "homeAverageMetric": 77.8,
+        "homeAverageMetric": 75.3,
         "awayAverageMetric": 59.3
       },
       "recentForm": {
@@ -13627,7 +13629,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 76,
+        "homeAttack": 71,
         "homeDefense": 90,
         "awayAttack": 63,
         "awayDefense": 78
@@ -13796,9 +13798,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13867,12 +13869,12 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "西班牙属于防守控制型，场均进球参考值 1.63，大胜倾向 38%。佛得角属于均衡型，场均进球参考值 0.75，大胜倾向 0%。",
-      "西班牙 进攻指数 76，佛得角 防守指数 78；佛得角 进攻指数 63，西班牙 防守指数 90。",
+      "西班牙 进攻指数 71，佛得角 防守指数 78；佛得角 进攻指数 63，西班牙 防守指数 90。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.72,
-      "away": 0.54
+      "home": 1.68,
+      "away": 0.53
     },
     "analysisUpdated": "2026-12-17",
     "matchAutopsy": {
@@ -13905,7 +13907,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向主胜（概率60%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：出线动机、天气/场地、临场新闻。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向主胜（概率62%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：出线动机、天气/场地、临场新闻。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -14206,7 +14208,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -14897,9 +14899,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -15006,7 +15008,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向主胜（概率57%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：出线动机、天气/场地、临场新闻。  埃及场均射门10.3次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向主胜（概率56%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：出线动机、天气/场地、临场新闻。  埃及场均射门10.3次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -15307,7 +15309,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-4",
       "homeName": "Saudi Arabia",
@@ -15994,9 +15996,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -16404,7 +16406,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-7",
       "homeName": "Iran",
@@ -17092,9 +17094,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -17201,7 +17203,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向主胜（概率60%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：球员质量、出线动机、天气/场地、临场新闻。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向主胜（概率63%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：球员质量、出线动机、天气/场地、临场新闻。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -17502,7 +17504,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-16",
       "rawTime": "15:00 UTC-4",
       "homeName": "France",
@@ -18190,9 +18192,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -18299,7 +18301,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了主胜方向（主胜概率59%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。  塞内加尔场均射门11.4次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了主胜方向（主胜概率61%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。  塞内加尔场均射门11.4次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -18600,7 +18602,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-16",
       "rawTime": "18:00 UTC-4",
       "homeName": "Iraq",
@@ -19287,9 +19289,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -19697,7 +19699,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-16",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -20388,9 +20390,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20497,7 +20499,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了主胜方向（主胜概率57%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。  阿尔及利亚场均射门8.6次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了主胜方向（主胜概率56%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。  阿尔及利亚场均射门8.6次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -20798,7 +20800,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-16",
       "rawTime": "21:00 UTC-7",
       "homeName": "Austria",
@@ -21486,9 +21488,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -21595,7 +21597,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了主胜方向（主胜概率64%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了主胜方向（主胜概率63%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -21896,7 +21898,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-17",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -22587,9 +22589,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -22696,7 +22698,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向主胜（概率47%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：出线动机、天气/场地、临场新闻。  刚果（金）场均射门6.3次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向主胜（概率48%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：出线动机、天气/场地、临场新闻。  刚果（金）场均射门6.3次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -22997,7 +22999,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-17",
       "rawTime": "15:00 UTC-5",
       "homeName": "England",
@@ -23711,9 +23713,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -23797,8 +23799,8 @@ window.MATCHES = [
       "away": "克罗地亚",
       "actualScore": "4-2",
       "actualResult": "主胜",
-      "predictedResult": "平局",
-      "correct": false,
+      "predictedResult": "主胜",
+      "correct": true,
       "rightFactors": [
         "世界排名",
         "攻防综合",
@@ -23816,11 +23818,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率43%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了主胜方向（主胜概率41%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -24121,7 +24123,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-17",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ghana",
@@ -24811,9 +24813,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -24921,7 +24923,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率43%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：球员质量。判断错误的因素：世界排名、近期状态。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率44%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：球员质量。判断错误的因素：世界排名、近期状态。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -25222,7 +25224,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-17",
       "rawTime": "20:00 UTC-6",
       "homeName": "Uzbekistan",
@@ -25912,9 +25914,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -26021,7 +26023,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率44%），但实际结果为客胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率45%），但实际结果为客胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -26322,7 +26324,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-4",
       "homeName": "Czech Republic",
@@ -27012,9 +27014,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27121,7 +27123,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了平局方向（平局概率41%），与实际结果一致。 判断正确的因素：攻防综合、出线动机、天气/场地、临场新闻。  南非场均射门15.5次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了平局方向（平局概率42%），与实际结果一致。 判断正确的因素：攻防综合、出线动机、天气/场地、临场新闻。  南非场均射门15.5次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -27422,7 +27424,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -28110,9 +28112,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -28219,7 +28221,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了主胜方向（主胜概率47%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了主胜方向（主胜概率48%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -28520,7 +28522,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-18",
       "rawTime": "15:00 UTC-7",
       "homeName": "Canada",
@@ -29219,9 +29221,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -29324,11 +29326,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "暂无可用赔率或专业球评信号。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率48%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率46%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -29618,7 +29620,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-18",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -30210,9 +30212,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -30621,7 +30623,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-19",
       "rawTime": "12:00 UTC-7",
       "homeName": "USA",
@@ -31342,9 +31344,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -31452,7 +31454,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率41%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、球员质量。判断错误的因素：近期状态。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率42%），但实际结果为主胜。模型对本场判断存在偏差。 判断正确的因素：世界排名、球员质量。判断错误的因素：近期状态。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -31753,7 +31755,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-19",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -32460,9 +32462,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32565,11 +32567,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "暂无可用赔率或专业球评信号。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了客胜方向（客胜概率46%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。  摩洛哥场均射门15.4次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了客胜方向（客胜概率59%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。  摩洛哥场均射门15.4次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -32870,7 +32872,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:30 UTC-4",
       "homeName": "Brazil",
@@ -33570,9 +33572,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -33675,11 +33677,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "暂无可用赔率或专业球评信号。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了主胜方向（主胜概率64%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了主胜方向（主胜概率65%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、近期状态、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -33969,7 +33971,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:00 UTC-7",
       "homeName": "Turkey",
@@ -34561,9 +34563,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -34670,7 +34672,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向平局（概率43%），但实际结果为客胜。模型对本场判断存在偏差。 判断错误的因素：世界排名、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向平局（概率44%），但实际结果为客胜。模型对本场判断存在偏差。 判断错误的因素：世界排名、球员质量。   比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -34971,7 +34973,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-20",
       "rawTime": "12:00 UTC-5",
       "homeName": "Netherlands",
@@ -35684,9 +35686,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -36091,7 +36093,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-20",
       "rawTime": "16:00 UTC-4",
       "homeName": "Germany",
@@ -36709,9 +36711,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -37116,7 +37118,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-20",
       "rawTime": "19:00 UTC-5",
       "homeName": "Ecuador",
@@ -37733,9 +37735,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -38151,7 +38153,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-20",
       "rawTime": "22:00 UTC-6",
       "homeName": "Tunisia",
@@ -38879,9 +38881,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -39136,8 +39138,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 7,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Marc Cucurella"
+        ],
         "lastStarters": null
       }
     },
@@ -39276,7 +39280,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 76,
+        "home": 71,
         "away": 61
       },
       {
@@ -39286,7 +39290,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 71,
+        "home": 66,
         "away": 49
       },
       {
@@ -39297,7 +39301,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -39389,14 +39393,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 33,
-      "under25": 67,
-      "bttsYes": 34,
-      "bttsNo": 66,
-      "homeWinBy2Plus": 34,
+      "over25": 32,
+      "under25": 68,
+      "bttsYes": 33,
+      "bttsNo": 67,
+      "homeWinBy2Plus": 33,
       "awayWinBy2Plus": 2,
-      "lowScoreDraw": 29,
-      "expectedTotalGoals": 2.08,
+      "lowScoreDraw": 30,
+      "expectedTotalGoals": 2.03,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -39466,10 +39470,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 79,
+        "homeScore": 76,
         "awayScore": 63,
-        "contribution": 3.84,
-        "evidence": "西班牙 进攻76/防守90/中场71，综合79；沙特阿拉伯 进攻61/防守78/中场49，综合63。"
+        "contribution": 3.12,
+        "evidence": "西班牙 进攻71/防守90/中场66，综合76；沙特阿拉伯 进攻61/防守78/中场49，综合63。"
       },
       {
         "name": "近期状态",
@@ -39524,7 +39528,7 @@ window.MATCHES = [
       "teamStrength": {
         "homeRank": 2,
         "awayRank": 61,
-        "homeAverageMetric": 77.8,
+        "homeAverageMetric": 75.3,
         "awayAverageMetric": 59.5
       },
       "recentForm": {
@@ -39732,7 +39736,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 76,
+        "homeAttack": 71,
         "homeDefense": 90,
         "awayAttack": 61,
         "awayDefense": 78
@@ -40011,9 +40015,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -40082,7 +40086,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "西班牙属于防守控制型，场均进球参考值 1.63，大胜倾向 38%。沙特阿拉伯属于均衡型，场均进球参考值 0.33，大胜倾向 0%。",
-      "西班牙 进攻指数 76，沙特阿拉伯 防守指数 78；沙特阿拉伯 进攻指数 61，西班牙 防守指数 90。",
+      "西班牙 进攻指数 71，沙特阿拉伯 防守指数 78；沙特阿拉伯 进攻指数 61，西班牙 防守指数 90。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -40429,7 +40433,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -41140,9 +41144,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -41547,7 +41551,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-4",
       "homeName": "Uruguay",
@@ -42163,9 +42167,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -42581,7 +42585,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-7",
       "homeName": "New Zealand",
@@ -43295,9 +43299,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -43713,7 +43717,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-22",
       "rawTime": "12:00 UTC-5",
       "homeName": "Argentina",
@@ -44425,9 +44429,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -44523,13 +44527,13 @@ window.MATCHES = [
       "correct": true,
       "rightFactors": [
         "世界排名",
+        "攻防综合",
         "球员质量"
       ],
       "wrongFactors": [
         "近期状态"
       ],
       "neutralFactors": [
-        "攻防综合",
         "出线动机",
         "天气/场地",
         "临场新闻",
@@ -44543,7 +44547,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": true,
-      "text": "模型正确预测了主胜方向（主胜概率60%），与实际结果一致。 判断正确的因素：世界排名、球员质量。判断错误的因素：近期状态。 赔率市场正确预判了主胜方向。  比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了主胜方向（主胜概率60%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、球员质量。判断错误的因素：近期状态。 赔率市场正确预判了主胜方向。  比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -44844,7 +44848,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-22",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -45559,9 +45563,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -45977,7 +45981,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-4",
       "homeName": "Norway",
@@ -46688,9 +46692,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -47107,7 +47111,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-7",
       "homeName": "Jordan",
@@ -47818,9 +47822,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -48236,7 +48240,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-23",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -48950,9 +48954,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -49368,7 +49372,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-23",
       "rawTime": "16:00 UTC-4",
       "homeName": "England",
@@ -50107,9 +50111,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -50220,7 +50224,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -50525,7 +50529,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-23",
       "rawTime": "19:00 UTC-4",
       "homeName": "Panama",
@@ -51238,9 +51242,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -51656,7 +51660,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-23",
       "rawTime": "20:00 UTC-6",
       "homeName": "Colombia",
@@ -52367,9 +52371,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -52785,7 +52789,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -53499,9 +53503,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -53917,7 +53921,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Bosnia & Herzegovina",
@@ -54639,9 +54643,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -54753,7 +54757,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "暂无可用赔率或专业球评信号。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -55058,7 +55062,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -55794,9 +55798,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55907,7 +55911,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "暂无可用赔率或专业球评信号。"
+          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -56212,7 +56216,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Morocco",
@@ -56926,9 +56930,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -57344,7 +57348,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "Czech Republic",
@@ -58058,9 +58062,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -58465,7 +58469,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "South Africa",
@@ -59081,9 +59085,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59477,7 +59481,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Curaçao",
@@ -59996,9 +60000,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 1 项，缺口 4 项。",
         "counts": {
@@ -60415,7 +60419,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Ecuador",
@@ -61127,9 +61131,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -61545,7 +61549,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Japan",
@@ -62275,9 +62279,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -62693,7 +62697,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Tunisia",
@@ -63407,9 +63411,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -63814,7 +63818,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Turkey",
@@ -64430,9 +64434,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -64848,7 +64852,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Paraguay",
@@ -65590,9 +65594,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -66008,7 +66012,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Norway",
@@ -66720,9 +66724,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -67138,7 +67142,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Senegal",
@@ -67852,9 +67856,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68259,7 +68263,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-26",
       "rawTime": "19:00 UTC-5",
       "homeName": "Cape Verde",
@@ -68877,9 +68881,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -69266,8 +69270,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 7,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Marc Cucurella"
+        ],
         "lastStarters": null
       }
     },
@@ -69275,7 +69281,7 @@ window.MATCHES = [
       {
         "label": "进攻",
         "home": 62,
-        "away": 76
+        "away": 71
       },
       {
         "label": "防守",
@@ -69285,7 +69291,7 @@ window.MATCHES = [
       {
         "label": "中场",
         "home": 58,
-        "away": 71
+        "away": 66
       },
       {
         "label": "近期状态",
@@ -69295,7 +69301,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-26",
       "rawTime": "18:00 UTC-6",
       "homeName": "Uruguay",
@@ -69386,16 +69392,16 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 32,
-      "under25": 68,
-      "bttsYes": 46,
-      "bttsNo": 54,
+      "over25": 31,
+      "under25": 69,
+      "bttsYes": 45,
+      "bttsNo": 55,
       "homeWinBy2Plus": 7,
-      "awayWinBy2Plus": 18,
+      "awayWinBy2Plus": 17,
       "lowScoreDraw": 39,
-      "expectedTotalGoals": 2.14,
+      "expectedTotalGoals": 2.08,
       "totalGoalsLean": "小于2.5球",
-      "bttsLean": "双方进球均衡",
+      "bttsLean": "至少一方零封",
       "upsetRisk": "低"
     },
     "marketCalibration": {
@@ -69464,9 +69470,9 @@ window.MATCHES = [
         "name": "攻防综合",
         "weight": 24,
         "homeScore": 68,
-        "awayScore": 79,
-        "contribution": -2.64,
-        "evidence": "乌拉圭 进攻62/防守85/中场58，综合68；西班牙 进攻76/防守90/中场71，综合79。"
+        "awayScore": 76,
+        "contribution": -1.92,
+        "evidence": "乌拉圭 进攻62/防守85/中场58，综合68；西班牙 进攻71/防守90/中场66，综合76。"
       },
       {
         "name": "近期状态",
@@ -69522,7 +69528,7 @@ window.MATCHES = [
         "homeRank": 16,
         "awayRank": 2,
         "homeAverageMetric": 65.8,
-        "awayAverageMetric": 77.8
+        "awayAverageMetric": 75.3
       },
       "recentForm": {
         "home": {
@@ -69731,7 +69737,7 @@ window.MATCHES = [
       "attackDefense": {
         "homeAttack": 62,
         "homeDefense": 85,
-        "awayAttack": 76,
+        "awayAttack": 71,
         "awayDefense": 90
       },
       "motivation": {
@@ -70005,9 +70011,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -70076,7 +70082,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "乌拉圭属于防守控制型，场均进球参考值 1，大胜倾向 0%。西班牙属于防守控制型，场均进球参考值 1.63，大胜倾向 38%。",
-      "乌拉圭 进攻指数 62，西班牙 防守指数 90；西班牙 进攻指数 76，乌拉圭 防守指数 85。",
+      "乌拉圭 进攻指数 62，西班牙 防守指数 90；西班牙 进攻指数 71，乌拉圭 防守指数 85。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -70423,7 +70429,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "Egypt",
@@ -71137,9 +71143,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -71555,7 +71561,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "New Zealand",
@@ -72269,9 +72275,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -72687,7 +72693,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Panama",
@@ -73426,9 +73432,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -73539,7 +73545,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -73844,7 +73850,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Croatia",
@@ -74558,9 +74564,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -74976,7 +74982,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "Colombia",
@@ -75687,9 +75693,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -76105,7 +76111,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "DR Congo",
@@ -76818,9 +76824,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -77236,7 +77242,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Algeria",
@@ -77950,9 +77956,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -78368,7 +78374,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Jordan",
@@ -79080,9 +79086,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79498,7 +79504,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-28",
       "rawTime": "12:00 UTC-7",
       "homeName": "South Africa",
@@ -80209,9 +80215,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -80627,7 +80633,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-29",
       "rawTime": "12:00 UTC-5",
       "homeName": "Brazil",
@@ -81367,9 +81373,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -81480,7 +81486,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -81785,7 +81791,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-29",
       "rawTime": "16:30 UTC-4",
       "homeName": "Germany",
@@ -82497,9 +82503,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -82915,7 +82921,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-29",
       "rawTime": "19:00 UTC-6",
       "homeName": "Netherlands",
@@ -83627,9 +83633,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -84034,7 +84040,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-30",
       "rawTime": "12:00 UTC-5",
       "homeName": "Ivory Coast",
@@ -84650,9 +84656,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -85068,7 +85074,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-30",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -85780,9 +85786,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -86198,7 +86204,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-06-30",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -86912,9 +86918,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -87330,7 +87336,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-01",
       "rawTime": "12:00 UTC-4",
       "homeName": "England",
@@ -88071,9 +88077,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -88184,7 +88190,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -88489,7 +88495,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-01",
       "rawTime": "13:00 UTC-7",
       "homeName": "Belgium",
@@ -89204,9 +89210,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -89622,7 +89628,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-01",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -90334,9 +90340,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -90591,8 +90597,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 7,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Marc Cucurella"
+        ],
         "lastStarters": null
       }
     },
@@ -90731,7 +90739,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 76,
+        "home": 71,
         "away": 74
       },
       {
@@ -90741,7 +90749,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 71,
+        "home": 66,
         "away": 66
       },
       {
@@ -90752,7 +90760,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-02",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -90845,14 +90853,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 45,
-      "under25": 55,
-      "bttsYes": 57,
-      "bttsNo": 43,
-      "homeWinBy2Plus": 20,
+      "over25": 43,
+      "under25": 57,
+      "bttsYes": 56,
+      "bttsNo": 44,
+      "homeWinBy2Plus": 18,
       "awayWinBy2Plus": 10,
-      "lowScoreDraw": 32,
-      "expectedTotalGoals": 2.64,
+      "lowScoreDraw": 33,
+      "expectedTotalGoals": 2.59,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -90922,10 +90930,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 79,
+        "homeScore": 76,
         "awayScore": 76,
-        "contribution": 0.72,
-        "evidence": "西班牙 进攻76/防守90/中场71，综合79；奥地利 进攻74/防守88/中场66，综合76。"
+        "contribution": 0,
+        "evidence": "西班牙 进攻71/防守90/中场66，综合76；奥地利 进攻74/防守88/中场66，综合76。"
       },
       {
         "name": "近期状态",
@@ -90980,7 +90988,7 @@ window.MATCHES = [
       "teamStrength": {
         "homeRank": 2,
         "awayRank": 24,
-        "homeAverageMetric": 77.8,
+        "homeAverageMetric": 75.3,
         "awayAverageMetric": 79.5
       },
       "recentForm": {
@@ -91188,7 +91196,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 76,
+        "homeAttack": 71,
         "homeDefense": 90,
         "awayAttack": 74,
         "awayDefense": 88
@@ -91464,9 +91472,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -91535,7 +91543,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "西班牙属于防守控制型，场均进球参考值 1.63，大胜倾向 38%。奥地利属于防守控制型，场均进球参考值 1.5，大胜倾向 25%。",
-      "西班牙 进攻指数 76，奥地利 防守指数 88；奥地利 进攻指数 74，西班牙 防守指数 90。",
+      "西班牙 进攻指数 71，奥地利 防守指数 88；奥地利 进攻指数 74，西班牙 防守指数 90。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -91883,7 +91891,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-02",
       "rawTime": "19:00 UTC-4",
       "homeName": "Portugal",
@@ -92597,9 +92605,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -93015,7 +93023,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-02",
       "rawTime": "20:00 UTC-7",
       "homeName": "Switzerland",
@@ -93729,9 +93737,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -94147,7 +94155,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-03",
       "rawTime": "13:00 UTC-5",
       "homeName": "Australia",
@@ -94890,9 +94898,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -95297,7 +95305,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-03",
       "rawTime": "18:00 UTC-4",
       "homeName": "Argentina",
@@ -95914,9 +95922,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96332,7 +96340,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-03",
       "rawTime": "20:30 UTC-5",
       "homeName": "Colombia",
@@ -97046,9 +97054,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -97464,7 +97472,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-04",
       "rawTime": "12:00 UTC-5",
       "homeName": "Canada",
@@ -98179,9 +98187,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -98597,7 +98605,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-04",
       "rawTime": "17:00 UTC-4",
       "homeName": "Paraguay",
@@ -99312,9 +99320,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -99730,7 +99738,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-05",
       "rawTime": "16:00 UTC-4",
       "homeName": "Brazil",
@@ -100451,9 +100459,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100564,7 +100572,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "暂无可用赔率或专业球评信号。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -100869,7 +100877,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-05",
       "rawTime": "18:00 UTC-6",
       "homeName": "Mexico",
@@ -101611,9 +101619,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -101709,13 +101717,13 @@ window.MATCHES = [
       "correct": true,
       "rightFactors": [
         "世界排名",
+        "攻防综合",
         "球员质量"
       ],
       "wrongFactors": [
         "近期状态"
       ],
       "neutralFactors": [
-        "攻防综合",
         "出线动机",
         "天气/场地",
         "临场新闻",
@@ -101725,11 +101733,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
-      "text": "模型正确预测了客胜方向（客胜概率40%），与实际结果一致。 判断正确的因素：世界排名、球员质量。判断错误的因素：近期状态。 赔率市场正确预判了客胜方向。  比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了客胜方向（客胜概率40%），与实际结果一致。 判断正确的因素：世界排名、攻防综合、球员质量。判断错误的因素：近期状态。 赔率市场正确预判了客胜方向。  比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -102001,8 +102009,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 7,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Marc Cucurella"
+        ],
         "lastStarters": null
       }
     },
@@ -102010,7 +102020,7 @@ window.MATCHES = [
       {
         "label": "进攻",
         "home": 72,
-        "away": 76
+        "away": 71
       },
       {
         "label": "防守",
@@ -102020,7 +102030,7 @@ window.MATCHES = [
       {
         "label": "中场",
         "home": 63,
-        "away": 71
+        "away": 66
       },
       {
         "label": "近期状态",
@@ -102030,7 +102040,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-06",
       "rawTime": "14:00 UTC-5",
       "homeName": "Portugal",
@@ -102122,14 +102132,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 44,
-      "under25": 56,
-      "bttsYes": 54,
-      "bttsNo": 46,
+      "over25": 43,
+      "under25": 57,
+      "bttsYes": 53,
+      "bttsNo": 47,
       "homeWinBy2Plus": 15,
-      "awayWinBy2Plus": 15,
-      "lowScoreDraw": 29,
-      "expectedTotalGoals": 2.5,
+      "awayWinBy2Plus": 14,
+      "lowScoreDraw": 30,
+      "expectedTotalGoals": 2.45,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
       "upsetRisk": "高"
@@ -102200,9 +102210,9 @@ window.MATCHES = [
         "name": "攻防综合",
         "weight": 24,
         "homeScore": 72,
-        "awayScore": 79,
-        "contribution": -1.68,
-        "evidence": "葡萄牙 进攻72/防守81/中场63，综合72；西班牙 进攻76/防守90/中场71，综合79。"
+        "awayScore": 76,
+        "contribution": -0.96,
+        "evidence": "葡萄牙 进攻72/防守81/中场63，综合72；西班牙 进攻71/防守90/中场66，综合76。"
       },
       {
         "name": "近期状态",
@@ -102258,7 +102268,7 @@ window.MATCHES = [
         "homeRank": 5,
         "awayRank": 2,
         "homeAverageMetric": 72.5,
-        "awayAverageMetric": 77.8
+        "awayAverageMetric": 75.3
       },
       "recentForm": {
         "home": {
@@ -102467,7 +102477,7 @@ window.MATCHES = [
       "attackDefense": {
         "homeAttack": 72,
         "homeDefense": 81,
-        "awayAttack": 76,
+        "awayAttack": 71,
         "awayDefense": 90
       },
       "motivation": {
@@ -102741,9 +102751,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -102812,7 +102822,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "葡萄牙属于均衡型，场均进球参考值 1.6，大胜倾向 20%。西班牙属于防守控制型，场均进球参考值 1.63，大胜倾向 38%。",
-      "葡萄牙 进攻指数 72，西班牙 防守指数 90；西班牙 进攻指数 76，葡萄牙 防守指数 81。",
+      "葡萄牙 进攻指数 72，西班牙 防守指数 90；西班牙 进攻指数 71，葡萄牙 防守指数 81。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -102838,6 +102848,7 @@ window.MATCHES = [
       "predictedResult": "客胜",
       "correct": true,
       "rightFactors": [
+        "攻防综合",
         "球员质量"
       ],
       "wrongFactors": [
@@ -102845,7 +102856,6 @@ window.MATCHES = [
       ],
       "neutralFactors": [
         "世界排名",
-        "攻防综合",
         "出线动机",
         "天气/场地",
         "临场新闻",
@@ -102859,7 +102869,7 @@ window.MATCHES = [
         }
       ],
       "marketCorrect": true,
-      "text": "模型正确预测了客胜方向（客胜概率45%），与实际结果一致。 判断正确的因素：球员质量。判断错误的因素：近期状态。 赔率市场正确预判了客胜方向。  比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了客胜方向（客胜概率45%），与实际结果一致。 判断正确的因素：攻防综合、球员质量。判断错误的因素：近期状态。 赔率市场正确预判了客胜方向。  比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -103160,7 +103170,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-06",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -103875,9 +103885,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -104293,7 +104303,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-07",
       "rawTime": "12:00 UTC-4",
       "homeName": "Argentina",
@@ -105008,9 +105018,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105426,7 +105436,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-07",
       "rawTime": "13:00 UTC-7",
       "homeName": "Switzerland",
@@ -106140,9 +106150,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -106558,7 +106568,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-09",
       "rawTime": "16:00 UTC-4",
       "homeName": "France",
@@ -107270,9 +107280,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -107527,8 +107537,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 7,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Marc Cucurella"
+        ],
         "lastStarters": null
       }
     },
@@ -107667,7 +107679,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 76,
+        "home": 71,
         "away": 81
       },
       {
@@ -107677,7 +107689,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 71,
+        "home": 66,
         "away": 68
       },
       {
@@ -107688,7 +107700,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-10",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -107782,15 +107794,15 @@ window.MATCHES = [
     "expandedMarkets": {
       "over25": 54,
       "under25": 46,
-      "bttsYes": 64,
-      "bttsNo": 36,
+      "bttsYes": 63,
+      "bttsNo": 37,
       "homeWinBy2Plus": 15,
       "awayWinBy2Plus": 17,
-      "lowScoreDraw": 27,
-      "expectedTotalGoals": 3.02,
+      "lowScoreDraw": 26,
+      "expectedTotalGoals": 2.97,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
-      "upsetRisk": "中"
+      "upsetRisk": "高"
     },
     "marketCalibration": {
       "status": "connected",
@@ -107857,10 +107869,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 79,
+        "homeScore": 76,
         "awayScore": 78,
-        "contribution": 0.24,
-        "evidence": "西班牙 进攻76/防守90/中场71，综合79；比利时 进攻81/防守86/中场68，综合78。"
+        "contribution": -0.48,
+        "evidence": "西班牙 进攻71/防守90/中场66，综合76；比利时 进攻81/防守86/中场68，综合78。"
       },
       {
         "name": "近期状态",
@@ -107915,7 +107927,7 @@ window.MATCHES = [
       "teamStrength": {
         "homeRank": 2,
         "awayRank": 9,
-        "homeAverageMetric": 77.8,
+        "homeAverageMetric": 75.3,
         "awayAverageMetric": 77.3
       },
       "recentForm": {
@@ -108123,7 +108135,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 76,
+        "homeAttack": 71,
         "homeDefense": 90,
         "awayAttack": 81,
         "awayDefense": 86
@@ -108399,9 +108411,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -108470,7 +108482,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "西班牙属于防守控制型，场均进球参考值 1.63，大胜倾向 38%。比利时属于主动压迫型，场均进球参考值 2.17，大胜倾向 33%。",
-      "西班牙 进攻指数 76，比利时 防守指数 86；比利时 进攻指数 81，西班牙 防守指数 90。",
+      "西班牙 进攻指数 71，比利时 防守指数 86；比利时 进攻指数 81，西班牙 防守指数 90。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -108818,7 +108830,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-11",
       "rawTime": "17:00 UTC-4",
       "homeName": "Norway",
@@ -109557,9 +109569,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -109654,7 +109666,6 @@ window.MATCHES = [
       "predictedResult": "客胜",
       "correct": false,
       "rightFactors": [
-        "攻防综合",
         "近期状态",
         "出线动机",
         "天气/场地",
@@ -109663,6 +109674,7 @@ window.MATCHES = [
       "wrongFactors": [],
       "neutralFactors": [
         "世界排名",
+        "攻防综合",
         "球员质量",
         {
           "name": "赔率市场",
@@ -109670,11 +109682,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向客胜（概率54%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：攻防综合、近期状态、出线动机、天气/场地、临场新闻。 赔率市场倾向客胜，实际结果为平局，市场也判断错了。  比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向客胜（概率54%），但实际结果为平局。模型对本场判断存在偏差。 判断正确的因素：近期状态、出线动机、天气/场地、临场新闻。 赔率市场倾向客胜，实际结果为平局，市场也判断错了。  比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -109975,7 +109987,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-11",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -110691,9 +110703,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111080,8 +111092,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 7,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Marc Cucurella"
+        ],
         "lastStarters": null
       }
     },
@@ -111089,7 +111103,7 @@ window.MATCHES = [
       {
         "label": "进攻",
         "home": 76,
-        "away": 76
+        "away": 71
       },
       {
         "label": "防守",
@@ -111099,7 +111113,7 @@ window.MATCHES = [
       {
         "label": "中场",
         "home": 69,
-        "away": 71
+        "away": 66
       },
       {
         "label": "近期状态",
@@ -111109,7 +111123,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-14",
       "rawTime": "14:00 UTC-5",
       "homeName": "France",
@@ -111201,14 +111215,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 55,
-      "under25": 45,
-      "bttsYes": 61,
-      "bttsNo": 39,
+      "over25": 54,
+      "under25": 46,
+      "bttsYes": 59,
+      "bttsNo": 41,
       "homeWinBy2Plus": 24,
-      "awayWinBy2Plus": 12,
+      "awayWinBy2Plus": 11,
       "lowScoreDraw": 23,
-      "expectedTotalGoals": 2.92,
+      "expectedTotalGoals": 2.87,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -111279,9 +111293,9 @@ window.MATCHES = [
         "name": "攻防综合",
         "weight": 24,
         "homeScore": 76,
-        "awayScore": 79,
-        "contribution": -0.72,
-        "evidence": "法国 进攻76/防守82/中场69，综合76；西班牙 进攻76/防守90/中场71，综合79。"
+        "awayScore": 76,
+        "contribution": 0,
+        "evidence": "法国 进攻76/防守82/中场69，综合76；西班牙 进攻71/防守90/中场66，综合76。"
       },
       {
         "name": "近期状态",
@@ -111337,7 +111351,7 @@ window.MATCHES = [
         "homeRank": 3,
         "awayRank": 2,
         "homeAverageMetric": 79.3,
-        "awayAverageMetric": 77.8
+        "awayAverageMetric": 75.3
       },
       "recentForm": {
         "home": {
@@ -111546,7 +111560,7 @@ window.MATCHES = [
       "attackDefense": {
         "homeAttack": 76,
         "homeDefense": 82,
-        "awayAttack": 76,
+        "awayAttack": 71,
         "awayDefense": 90
       },
       "motivation": {
@@ -111820,9 +111834,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111891,7 +111905,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "法国属于防守控制型，场均进球参考值 2.5，大胜倾向 63%。西班牙属于防守控制型，场均进球参考值 1.63，大胜倾向 38%。",
-      "法国 进攻指数 76，西班牙 防守指数 90；西班牙 进攻指数 76，法国 防守指数 82。",
+      "法国 进攻指数 76，西班牙 防守指数 90；西班牙 进攻指数 71，法国 防守指数 82。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -112238,7 +112252,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-15",
       "rawTime": "15:00 UTC-4",
       "homeName": "England",
@@ -112980,9 +112994,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -113094,7 +113108,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -113399,7 +113413,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-18",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -114137,9 +114151,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -114234,6 +114248,7 @@ window.MATCHES = [
       "predictedResult": "主胜",
       "correct": false,
       "rightFactors": [
+        "攻防综合",
         "球员质量"
       ],
       "wrongFactors": [
@@ -114241,7 +114256,6 @@ window.MATCHES = [
       ],
       "neutralFactors": [
         "世界排名",
-        "攻防综合",
         "出线动机",
         "天气/场地",
         "临场新闻",
@@ -114251,11 +114265,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
-      "text": "模型预测倾向主胜（概率47%），但实际结果为客胜。模型对本场判断存在偏差。 判断正确的因素：球员质量。判断错误的因素：近期状态。 赔率市场倾向主胜，实际结果为客胜，市场也判断错了。  比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型预测倾向主胜（概率47%），但实际结果为客胜。模型对本场判断存在偏差。 判断正确的因素：攻防综合、球员质量。判断错误的因素：近期状态。 赔率市场倾向主胜，实际结果为客胜，市场也判断错了。  比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -114395,8 +114409,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 7,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Marc Cucurella"
+        ],
         "lastStarters": null
       }
     },
@@ -114535,7 +114551,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 76,
+        "home": 71,
         "away": 75
       },
       {
@@ -114545,7 +114561,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 71,
+        "home": 66,
         "away": 77
       },
       {
@@ -114556,7 +114572,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-17T14:07:09.878Z",
+      "fetchedAt": "2026-12-17T14:11:16.550Z",
       "rawDate": "2026-07-19",
       "rawTime": "15:00 UTC-4",
       "homeName": "Spain",
@@ -114649,14 +114665,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 53,
-      "under25": 47,
-      "bttsYes": 63,
-      "bttsNo": 37,
+      "over25": 52,
+      "under25": 48,
+      "bttsYes": 62,
+      "bttsNo": 38,
       "homeWinBy2Plus": 13,
       "awayWinBy2Plus": 18,
-      "lowScoreDraw": 27,
-      "expectedTotalGoals": 2.97,
+      "lowScoreDraw": 28,
+      "expectedTotalGoals": 2.92,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -114726,10 +114742,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 79,
+        "homeScore": 76,
         "awayScore": 81,
-        "contribution": -0.48,
-        "evidence": "西班牙 进攻76/防守90/中场71，综合79；阿根廷 进攻75/防守92/中场77，综合81。"
+        "contribution": -1.2,
+        "evidence": "西班牙 进攻71/防守90/中场66，综合76；阿根廷 进攻75/防守92/中场77，综合81。"
       },
       {
         "name": "近期状态",
@@ -114784,7 +114800,7 @@ window.MATCHES = [
       "teamStrength": {
         "homeRank": 2,
         "awayRank": 1,
-        "homeAverageMetric": 77.8,
+        "homeAverageMetric": 75.3,
         "awayAverageMetric": 85.5
       },
       "recentForm": {
@@ -114992,7 +115008,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 76,
+        "homeAttack": 71,
         "homeDefense": 90,
         "awayAttack": 75,
         "awayDefense": 92
@@ -115268,9 +115284,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-17T14:07:09.878Z",
+      "updatedAt": "2026-12-17T14:11:16.550Z",
       "dataQuality": {
-        "updatedAt": "2026-12-17T14:07:09.878Z",
+        "updatedAt": "2026-12-17T14:11:16.550Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -115339,7 +115355,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "西班牙属于防守控制型，场均进球参考值 1.63，大胜倾向 38%。阿根廷属于防守控制型，场均进球参考值 1.88，大胜倾向 38%。",
-      "西班牙 进攻指数 76，阿根廷 防守指数 92；阿根廷 进攻指数 75，西班牙 防守指数 90。",
+      "西班牙 进攻指数 71，阿根廷 防守指数 92；阿根廷 进攻指数 75，西班牙 防守指数 90。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -115391,7 +115407,7 @@ window.MATCHES = [
 ];
 
 window.ANALYSIS_BACKTEST = {
-  "updatedAt": "2026-12-17T14:07:09.878Z",
+  "updatedAt": "2026-12-17T14:11:16.550Z",
   "completedCount": 104,
   "outcomeHitRate": 58,
   "highConfidenceCount": 1,
@@ -115399,8 +115415,8 @@ window.ANALYSIS_BACKTEST = {
   "topScoreCoverage": 41,
   "scoreBandCoverage": 67,
   "scoreScenarioCoverage": 84,
-  "averageBrier": 0.524,
-  "averageLogLoss": 0.8754,
+  "averageBrier": 0.5237,
+  "averageLogLoss": 0.8751,
   "drawRecall": 24,
   "lockedPredictionCount": 72,
   "versionBreakdown": [
@@ -122082,8 +122098,8 @@ window.ANALYSIS_BACKTEST = {
       "topScoreCoverage": 50,
       "scoreBandCoverage": 69,
       "scoreScenarioCoverage": 78,
-      "averageBrier": 0.56,
-      "averageLogLoss": 0.9111,
+      "averageBrier": 0.5592,
+      "averageLogLoss": 0.9101,
       "lockedCount": 0,
       "rows": [
         {
@@ -123768,13 +123784,13 @@ window.ANALYSIS_BACKTEST = {
           "scoreBandHit": true,
           "scoreScenarioHit": true,
           "confidence": 76,
-          "brier": 0.8966,
-          "logLoss": 1.2379,
+          "brier": 0.8702,
+          "logLoss": 1.204,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            62,
-            29,
+            61,
+            30,
             9
           ],
           "scoreBands": [
@@ -123789,7 +123805,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 26,
+              "chance": 27,
               "examples": [
                 "0-0",
                 "1-1"
@@ -123797,7 +123813,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队大胜",
-              "chance": 17,
+              "chance": 16,
               "examples": [
                 "3-0",
                 "4-0",
@@ -123808,7 +123824,7 @@ window.ANALYSIS_BACKTEST = {
           "scoreScenarios": [
             {
               "label": "主队不败低比分",
-              "chance": 73,
+              "chance": 74,
               "examples": [
                 "1-0",
                 "2-0",
@@ -123817,7 +123833,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 62,
+              "chance": 61,
               "examples": [
                 "1-0",
                 "2-0",
@@ -123826,7 +123842,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队优势胜",
-              "chance": 38,
+              "chance": 37,
               "examples": [
                 "2-0",
                 "3-0",
@@ -124941,7 +124957,7 @@ window.ANALYSIS_BACKTEST = {
       "label": "中信心",
       "count": 87,
       "hitRate": 60,
-      "averageBrier": 0.4984
+      "averageBrier": 0.4981
     },
     {
       "label": "高信心",
@@ -128282,13 +128298,13 @@ window.ANALYSIS_BACKTEST = {
     }
   ],
   "learningLoop": {
-    "accuracy": 56.7,
-    "correct": 59,
+    "accuracy": 57.7,
+    "correct": 60,
     "totalMatches": 104,
     "needsAdjust": false,
     "factorAccuracy": {
       "世界排名": 62,
-      "攻防综合": 57,
+      "攻防综合": 60,
       "近期状态": 55,
       "球员质量": 63,
       "出线动机": 28,
