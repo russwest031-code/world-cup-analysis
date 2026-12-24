@@ -1,8 +1,8 @@
 window.ANALYSIS_META = {
-  "updatedAt": "2026-12-24T15:05:25.808Z",
+  "updatedAt": "2026-12-24T15:36:50.118Z",
   "runDate": "2026-12-24",
   "source": "openfootball-worldcup-json",
-  "externalFetchedAt": "2026-12-24T15:05:25.808Z",
+  "externalFetchedAt": "2026-12-24T15:36:50.118Z",
   "externalMatchCount": 104,
   "model": "six-factor-dixon-coles-v6",
   "modelVersion": "v3",
@@ -360,7 +360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-11",
       "rawTime": "13:00 UTC-6",
       "homeName": "Mexico",
@@ -1051,9 +1051,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -1450,7 +1450,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-11",
       "rawTime": "20:00 UTC-6",
       "homeName": "South Korea",
@@ -2042,9 +2042,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -2452,7 +2452,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-12",
       "rawTime": "15:00 UTC-4",
       "homeName": "Canada",
@@ -3142,9 +3142,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -3552,7 +3552,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-12",
       "rawTime": "18:00 UTC-7",
       "homeName": "USA",
@@ -4239,9 +4239,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -4649,7 +4649,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-13",
       "rawTime": "12:00 UTC-7",
       "homeName": "Qatar",
@@ -5336,9 +5336,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -5746,7 +5746,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-13",
       "rawTime": "18:00 UTC-4",
       "homeName": "Brazil",
@@ -6449,9 +6449,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6859,7 +6859,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-4",
       "homeName": "Haiti",
@@ -7546,9 +7546,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -7945,7 +7945,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-7",
       "homeName": "Australia",
@@ -8578,9 +8578,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -8977,7 +8977,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-14",
       "rawTime": "12:00 UTC-5",
       "homeName": "Germany",
@@ -9573,9 +9573,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -9983,7 +9983,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-14",
       "rawTime": "15:00 UTC-5",
       "homeName": "Netherlands",
@@ -10696,9 +10696,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11095,7 +11095,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-14",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ivory Coast",
@@ -11690,9 +11690,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -12101,7 +12101,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-14",
       "rawTime": "20:00 UTC-6",
       "homeName": "Sweden",
@@ -12788,9 +12788,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13188,7 +13188,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -13201,7 +13201,7 @@ window.MATCHES = [
       30,
       9
     ],
-    "confidence": 76,
+    "confidence": 75,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 0-0。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
@@ -13392,7 +13392,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -13400,7 +13400,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -13639,8 +13639,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -13653,8 +13653,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "The 100 best male footballers 2026: what we learned from the data",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+          "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT"
+        },
         {
           "title": "Harry Kane and the gamble that paid off to make him the best in the world",
           "source": "www.theguardian.com",
@@ -13662,7 +13668,7 @@ window.MATCHES = [
           "pubDate": "Thu, 24 Dec 2026 08:05:55 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -13678,9 +13684,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "西班牙",
@@ -13778,7 +13784,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "The 100 best male footballers 2026: what we learned from the data",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+              "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT",
+              "description": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City at the end of 2027? Having the most money has not given English football a divine right to monopolise the top tier of elite talent. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -13793,9 +13809,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13841,7 +13857,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -14203,7 +14219,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -14894,9 +14910,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -15304,7 +15320,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-4",
       "homeName": "Saudi Arabia",
@@ -16000,9 +16016,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -16410,7 +16426,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-7",
       "homeName": "Iran",
@@ -17107,9 +17123,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -17517,7 +17533,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-16",
       "rawTime": "15:00 UTC-4",
       "homeName": "France",
@@ -18214,9 +18230,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -18624,7 +18640,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-16",
       "rawTime": "18:00 UTC-4",
       "homeName": "Iraq",
@@ -19312,9 +19328,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -19722,7 +19738,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-16",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -20413,9 +20429,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20823,7 +20839,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-16",
       "rawTime": "21:00 UTC-7",
       "homeName": "Austria",
@@ -21511,9 +21527,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -21921,7 +21937,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-17",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -22612,9 +22628,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -23025,7 +23041,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-17",
       "rawTime": "15:00 UTC-5",
       "homeName": "England",
@@ -23734,9 +23750,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -24144,7 +24160,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-17",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ghana",
@@ -24834,9 +24850,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -25245,7 +25261,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-17",
       "rawTime": "20:00 UTC-6",
       "homeName": "Uzbekistan",
@@ -25935,9 +25951,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -26345,7 +26361,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-4",
       "homeName": "Czech Republic",
@@ -27035,9 +27051,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27445,7 +27461,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -28133,9 +28149,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -28543,7 +28559,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-18",
       "rawTime": "15:00 UTC-7",
       "homeName": "Canada",
@@ -29233,9 +29249,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -29632,7 +29648,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-18",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -30225,9 +30241,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -30636,7 +30652,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-19",
       "rawTime": "12:00 UTC-7",
       "homeName": "USA",
@@ -31363,9 +31379,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -31774,7 +31790,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-19",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -32462,9 +32478,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32872,7 +32888,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:30 UTC-4",
       "homeName": "Brazil",
@@ -33578,9 +33594,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -33977,7 +33993,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:00 UTC-7",
       "homeName": "Turkey",
@@ -34569,9 +34585,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -34979,7 +34995,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-20",
       "rawTime": "12:00 UTC-5",
       "homeName": "Netherlands",
@@ -35701,9 +35717,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -36108,7 +36124,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-20",
       "rawTime": "16:00 UTC-4",
       "homeName": "Germany",
@@ -36726,9 +36742,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -37133,7 +37149,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-20",
       "rawTime": "19:00 UTC-5",
       "homeName": "Ecuador",
@@ -37750,9 +37766,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -38168,7 +38184,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-20",
       "rawTime": "22:00 UTC-6",
       "homeName": "Tunisia",
@@ -38896,9 +38912,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -39314,7 +39330,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -39526,7 +39542,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -39534,7 +39550,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -39773,8 +39789,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -39802,8 +39818,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "The 100 best male footballers 2026: what we learned from the data",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+          "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT"
+        },
         {
           "title": "Harry Kane and the gamble that paid off to make him the best in the world",
           "source": "www.theguardian.com",
@@ -39811,7 +39833,7 @@ window.MATCHES = [
           "pubDate": "Thu, 24 Dec 2026 08:05:55 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -39827,9 +39849,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "西班牙",
@@ -40022,7 +40044,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "The 100 best male footballers 2026: what we learned from the data",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+              "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT",
+              "description": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City at the end of 2027? Having the most money has not given English football a divine right to monopolise the top tier of elite talent. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -40037,9 +40069,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -40085,7 +40117,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -40455,7 +40487,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -41166,9 +41198,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -41573,7 +41605,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-4",
       "homeName": "Uruguay",
@@ -42198,9 +42230,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -42616,7 +42648,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-7",
       "homeName": "New Zealand",
@@ -43339,9 +43371,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -43757,7 +43789,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-22",
       "rawTime": "12:00 UTC-5",
       "homeName": "Argentina",
@@ -44469,9 +44501,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -44888,7 +44920,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-22",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -45612,9 +45644,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -46030,7 +46062,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-4",
       "homeName": "Norway",
@@ -46741,9 +46773,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -47160,7 +47192,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-7",
       "homeName": "Jordan",
@@ -47871,9 +47903,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -48289,7 +48321,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-23",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -49003,9 +49035,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -49424,7 +49456,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-23",
       "rawTime": "16:00 UTC-4",
       "homeName": "England",
@@ -50157,9 +50189,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -50575,7 +50607,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-23",
       "rawTime": "19:00 UTC-4",
       "homeName": "Panama",
@@ -51288,9 +51320,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -51706,7 +51738,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-23",
       "rawTime": "20:00 UTC-6",
       "homeName": "Colombia",
@@ -52417,9 +52449,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -52835,7 +52867,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -53549,9 +53581,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -53967,7 +53999,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Bosnia & Herzegovina",
@@ -54680,9 +54712,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55099,7 +55131,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -55825,9 +55857,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -56243,7 +56275,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Morocco",
@@ -56957,9 +56989,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -57375,7 +57407,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "Czech Republic",
@@ -58089,9 +58121,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -58496,7 +58528,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "South Africa",
@@ -59112,9 +59144,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59508,7 +59540,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Curaçao",
@@ -60027,9 +60059,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 1 项，缺口 4 项。",
         "counts": {
@@ -60446,7 +60478,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Ecuador",
@@ -61158,9 +61190,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -61576,7 +61608,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Japan",
@@ -62306,9 +62338,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -62724,7 +62756,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Tunisia",
@@ -63447,9 +63479,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -63854,7 +63886,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Turkey",
@@ -64470,9 +64502,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -64888,7 +64920,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Paraguay",
@@ -65636,9 +65668,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -66054,7 +66086,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Norway",
@@ -66775,9 +66807,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -67193,7 +67225,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Senegal",
@@ -67907,9 +67939,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68314,7 +68346,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-26",
       "rawTime": "19:00 UTC-5",
       "homeName": "Cape Verde",
@@ -68932,9 +68964,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -69350,7 +69382,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-26",
       "rawTime": "18:00 UTC-6",
       "homeName": "Uruguay",
@@ -69561,7 +69593,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -69569,7 +69601,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -69808,8 +69840,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -69837,8 +69869,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 2,
+      "articleCount": 3,
       "articles": [
+        {
+          "title": "The 100 best male footballers 2026: what we learned from the data",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+          "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT"
+        },
         {
           "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
           "source": "www.theguardian.com",
@@ -69852,7 +69890,7 @@ window.MATCHES = [
           "pubDate": "Thu, 24 Dec 2026 08:05:55 GMT"
         }
       ],
-      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -69865,9 +69903,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "乌拉圭",
@@ -70060,7 +70098,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "The 100 best male footballers 2026: what we learned from the data",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+              "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT",
+              "description": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City at the end of 2027? Having the most money has not given English football a divine right to monopolise the top tier of elite talent. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -70075,9 +70123,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -70123,7 +70171,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -70493,7 +70541,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "Egypt",
@@ -71207,9 +71255,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -71625,7 +71673,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "New Zealand",
@@ -72348,9 +72396,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -72769,7 +72817,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Panama",
@@ -73502,9 +73550,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -73920,7 +73968,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Croatia",
@@ -74634,9 +74682,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -75052,7 +75100,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "Colombia",
@@ -75763,9 +75811,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -76181,7 +76229,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "DR Congo",
@@ -76894,9 +76942,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -77312,7 +77360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Algeria",
@@ -78026,9 +78074,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -78444,7 +78492,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Jordan",
@@ -79156,9 +79204,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79574,7 +79622,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-28",
       "rawTime": "12:00 UTC-7",
       "homeName": "South Africa",
@@ -80285,9 +80333,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -80703,7 +80751,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-29",
       "rawTime": "12:00 UTC-5",
       "homeName": "Brazil",
@@ -81449,9 +81497,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -81867,7 +81915,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-29",
       "rawTime": "16:30 UTC-4",
       "homeName": "Germany",
@@ -82579,9 +82627,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -82997,7 +83045,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-29",
       "rawTime": "19:00 UTC-6",
       "homeName": "Netherlands",
@@ -83718,9 +83766,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -84125,7 +84173,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-30",
       "rawTime": "12:00 UTC-5",
       "homeName": "Ivory Coast",
@@ -84741,9 +84789,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -85159,7 +85207,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-30",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -85880,9 +85928,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -86298,7 +86346,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-06-30",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -87012,9 +87060,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -87433,7 +87481,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-01",
       "rawTime": "12:00 UTC-4",
       "homeName": "England",
@@ -88168,9 +88216,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -88586,7 +88634,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-01",
       "rawTime": "13:00 UTC-7",
       "homeName": "Belgium",
@@ -89301,9 +89349,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -89719,7 +89767,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-01",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -90431,9 +90479,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -90849,7 +90897,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-02",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -91062,7 +91110,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -91070,7 +91118,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -91309,8 +91357,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -91338,8 +91386,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "The 100 best male footballers 2026: what we learned from the data",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+          "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT"
+        },
         {
           "title": "Harry Kane and the gamble that paid off to make him the best in the world",
           "source": "www.theguardian.com",
@@ -91347,7 +91401,7 @@ window.MATCHES = [
           "pubDate": "Thu, 24 Dec 2026 08:05:55 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -91360,9 +91414,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "西班牙",
@@ -91555,7 +91609,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "The 100 best male footballers 2026: what we learned from the data",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+              "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT",
+              "description": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City at the end of 2027? Having the most money has not given English football a divine right to monopolise the top tier of elite talent. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -91570,9 +91634,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -91618,7 +91682,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -91989,7 +92053,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-02",
       "rawTime": "19:00 UTC-4",
       "homeName": "Portugal",
@@ -92703,9 +92767,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -93121,7 +93185,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-02",
       "rawTime": "20:00 UTC-7",
       "homeName": "Switzerland",
@@ -93835,9 +93899,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -94253,7 +94317,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-03",
       "rawTime": "13:00 UTC-5",
       "homeName": "Australia",
@@ -95002,9 +95066,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -95409,7 +95473,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-03",
       "rawTime": "18:00 UTC-4",
       "homeName": "Argentina",
@@ -96026,9 +96090,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96444,7 +96508,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-03",
       "rawTime": "20:30 UTC-5",
       "homeName": "Colombia",
@@ -97158,9 +97222,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -97576,7 +97640,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-04",
       "rawTime": "12:00 UTC-5",
       "homeName": "Canada",
@@ -98291,9 +98355,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -98709,7 +98773,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-04",
       "rawTime": "17:00 UTC-4",
       "homeName": "Paraguay",
@@ -99433,9 +99497,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -99851,7 +99915,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-05",
       "rawTime": "16:00 UTC-4",
       "homeName": "Brazil",
@@ -100578,9 +100642,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100999,7 +101063,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-05",
       "rawTime": "18:00 UTC-6",
       "homeName": "Mexico",
@@ -101735,9 +101799,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -102154,7 +102218,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-06",
       "rawTime": "14:00 UTC-5",
       "homeName": "Portugal",
@@ -102366,7 +102430,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -102374,7 +102438,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -102613,8 +102677,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -102642,8 +102706,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "The 100 best male footballers 2026: what we learned from the data",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+          "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT"
+        },
         {
           "title": "Harry Kane and the gamble that paid off to make him the best in the world",
           "source": "www.theguardian.com",
@@ -102651,7 +102721,7 @@ window.MATCHES = [
           "pubDate": "Thu, 24 Dec 2026 08:05:55 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -102664,9 +102734,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "葡萄牙",
@@ -102859,7 +102929,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "The 100 best male footballers 2026: what we learned from the data",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+              "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT",
+              "description": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City at the end of 2027? Having the most money has not given English football a divine right to monopolise the top tier of elite talent. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -102874,9 +102954,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -102922,7 +103002,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -103293,7 +103373,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-06",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -104008,9 +104088,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -104426,7 +104506,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-07",
       "rawTime": "12:00 UTC-4",
       "homeName": "Argentina",
@@ -105141,9 +105221,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105559,7 +105639,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-07",
       "rawTime": "13:00 UTC-7",
       "homeName": "Switzerland",
@@ -106273,9 +106353,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -106691,7 +106771,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-09",
       "rawTime": "16:00 UTC-4",
       "homeName": "France",
@@ -107412,9 +107492,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -107830,7 +107910,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-10",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -108042,7 +108122,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -108050,7 +108130,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -108289,8 +108369,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -108318,8 +108398,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "The 100 best male footballers 2026: what we learned from the data",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+          "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT"
+        },
         {
           "title": "Harry Kane and the gamble that paid off to make him the best in the world",
           "source": "www.theguardian.com",
@@ -108327,7 +108413,7 @@ window.MATCHES = [
           "pubDate": "Thu, 24 Dec 2026 08:05:55 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -108340,9 +108426,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "西班牙",
@@ -108535,7 +108621,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "The 100 best male footballers 2026: what we learned from the data",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+              "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT",
+              "description": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City at the end of 2027? Having the most money has not given English football a divine right to monopolise the top tier of elite talent. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -108550,9 +108646,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -108598,7 +108694,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -108972,7 +109068,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-11",
       "rawTime": "17:00 UTC-4",
       "homeName": "Norway",
@@ -109705,9 +109801,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -110123,7 +110219,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-11",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -110839,9 +110935,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111257,7 +111353,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-14",
       "rawTime": "14:00 UTC-5",
       "homeName": "France",
@@ -111469,7 +111565,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -111477,7 +111573,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -111716,8 +111812,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -111745,8 +111841,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "The 100 best male footballers 2026: what we learned from the data",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+          "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT"
+        },
         {
           "title": "Harry Kane and the gamble that paid off to make him the best in the world",
           "source": "www.theguardian.com",
@@ -111754,7 +111856,7 @@ window.MATCHES = [
           "pubDate": "Thu, 24 Dec 2026 08:05:55 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -111767,9 +111869,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "法国",
@@ -111962,7 +112064,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "The 100 best male footballers 2026: what we learned from the data",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+              "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT",
+              "description": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City at the end of 2027? Having the most money has not given English football a divine right to monopolise the top tier of elite talent. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -111977,9 +112089,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -112025,7 +112137,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -112398,7 +112510,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-15",
       "rawTime": "15:00 UTC-4",
       "homeName": "England",
@@ -113134,9 +113246,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -113556,7 +113668,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-18",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -114288,9 +114400,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -114707,7 +114819,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-24T15:05:25.808Z",
+      "fetchedAt": "2026-12-24T15:36:50.118Z",
       "rawDate": "2026-07-19",
       "rawTime": "15:00 UTC-4",
       "homeName": "Spain",
@@ -114920,7 +115032,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       },
       {
         "name": "赔率市场",
@@ -114928,7 +115040,7 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "contribution": 0,
-        "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+        "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
       }
     ],
     "modelInputs": {
@@ -115167,8 +115279,8 @@ window.MATCHES = [
         "homeScore": 50,
         "awayScore": 50,
         "goalLift": 0,
-        "confidenceDelta": 0,
-        "evidence": "预计首发身价差折算 0 分。"
+        "confidenceDelta": -1,
+        "evidence": "已匹配阵容新闻但无法结构化解析，保守降低置信度。 预计首发身价差折算 0 分。"
       }
     },
     "marketSignals": {
@@ -115196,8 +115308,14 @@ window.MATCHES = [
       "status": "connected",
       "provider": "public-rss+gdelt-doc+google-news-rss",
       "weight": 0.08,
-      "articleCount": 1,
+      "articleCount": 2,
       "articles": [
+        {
+          "title": "The 100 best male footballers 2026: what we learned from the data",
+          "source": "www.theguardian.com",
+          "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+          "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT"
+        },
         {
           "title": "Harry Kane and the gamble that paid off to make him the best in the world",
           "source": "www.theguardian.com",
@@ -115205,7 +115323,7 @@ window.MATCHES = [
           "pubDate": "Thu, 24 Dec 2026 08:05:55 GMT"
         }
       ],
-      "note": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+      "note": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
     },
     "matchIntelligence": {
       "weather": {
@@ -115218,9 +115336,9 @@ window.MATCHES = [
         "provider": "API-Football",
         "fixtureDate": null,
         "lineup": {
-          "status": "projected",
-          "text": "未匹配到上一场首发记录或可解析的新闻预计首发；当前根据球队大名单、位置结构和球员估值生成预计首发，非官方确认。",
-          "source": "squad-projection",
+          "status": "news-unparsed",
+          "text": "已匹配到预计首发/阵容新闻，但正文抓取或 11 人名单解析未通过；当前暂用大名单预计首发，并保留新闻来源供复核。",
+          "source": "public-news-unparsed",
           "teams": [
             {
               "team": "西班牙",
@@ -115413,7 +115531,17 @@ window.MATCHES = [
               ]
             }
           ],
-          "articles": []
+          "articles": [
+            {
+              "title": "The 100 best male footballers 2026: what we learned from the data",
+              "source": "www.theguardian.com",
+              "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+              "pubDate": "Thu, 24 Dec 2026 08:05:56 GMT",
+              "description": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City at the end of 2027? Having the most money has not given English football a divine right to monopolise the top tier of elite talent. Continue reading...",
+              "bodyText": "",
+              "bodyError": ""
+            }
+          ]
         },
         "injuries": {
           "status": "missing",
@@ -115428,9 +115556,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-24T15:05:25.808Z",
+      "updatedAt": "2026-12-24T15:36:50.118Z",
       "dataQuality": {
-        "updatedAt": "2026-12-24T15:05:25.808Z",
+        "updatedAt": "2026-12-24T15:36:50.118Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -115476,7 +115604,7 @@ window.MATCHES = [
             "key": "lineup",
             "label": "预计首发",
             "status": "inferred",
-            "source": "squad-projection",
+            "source": "public-news-unparsed",
             "text": "未采集到上一场首发记录，当前为大名单、位置结构和球员估值推断。"
           },
           {
@@ -115551,7 +115679,7 @@ window.MATCHES = [
 ];
 
 window.ANALYSIS_BACKTEST = {
-  "updatedAt": "2026-12-24T15:05:25.808Z",
+  "updatedAt": "2026-12-24T15:36:50.118Z",
   "completedCount": 104,
   "outcomeHitRate": 56,
   "highConfidenceCount": 1,
@@ -123930,7 +124058,7 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": true,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 76,
+          "confidence": 75,
           "brier": 0.8702,
           "logLoss": 1.204,
           "marketOutcome": "",
