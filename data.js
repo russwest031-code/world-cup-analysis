@@ -1,8 +1,8 @@
 window.ANALYSIS_META = {
-  "updatedAt": "2026-12-25T14:54:40.544Z",
+  "updatedAt": "2026-12-25T15:09:27.390Z",
   "runDate": "2026-12-25",
-  "source": "openfootball-worldcup-json",
-  "externalFetchedAt": "2026-12-25T14:54:40.544Z",
+  "source": "cached-local-fallback",
+  "externalFetchedAt": null,
   "externalMatchCount": 104,
   "model": "six-factor-dixon-coles-v6",
   "modelVersion": "v3",
@@ -13,6 +13,7 @@ window.ANALYSIS_META = {
   "refreshCadence": "daily",
   "refreshTimeLocal": "15:00",
   "refreshTimeZone": "Asia/Shanghai",
+  "externalFetchError": "503 Backend.max_conn reached",
   "weatherSignals": "unavailable",
   "liveTeamNewsSignals": "connected",
   "teamData": "real-kaggle-results",
@@ -1060,9 +1061,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -1165,7 +1166,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -2051,9 +2052,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -3152,9 +3153,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -4250,9 +4251,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -5347,9 +5348,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6476,9 +6477,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6581,7 +6582,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -7574,9 +7575,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -8600,9 +8601,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -9604,9 +9605,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -10727,9 +10728,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11721,9 +11722,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -12819,9 +12820,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13824,9 +13825,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -14925,9 +14926,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -16031,9 +16032,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -17129,9 +17130,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -18236,9 +18237,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -19333,9 +19334,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20434,9 +20435,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20539,7 +20540,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": false,
@@ -21532,9 +21533,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -22632,9 +22633,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -23777,9 +23778,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -24877,9 +24878,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -25978,9 +25979,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27078,9 +27079,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27183,11 +27184,11 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": false,
-      "text": "模型正确预测了平局方向（平局概率42%），与实际结果一致。 判断正确的因素：攻防综合、出线动机、天气/场地、临场新闻。  南非场均射门15.5次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
+      "text": "模型正确预测了平局方向（平局概率43%），与实际结果一致。 判断正确的因素：攻防综合、出线动机、天气/场地、临场新闻。  南非场均射门15.5次。 比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。"
     }
   },
   {
@@ -28176,9 +28177,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -29276,9 +29277,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -30276,9 +30277,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -31409,9 +31410,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32508,9 +32509,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32613,7 +32614,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": false,
@@ -33640,9 +33641,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -33745,7 +33746,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -34631,9 +34632,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -35763,9 +35764,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -36797,9 +36798,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -37821,9 +37822,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -38967,9 +38968,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -40108,9 +40109,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -41237,9 +41238,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -42269,9 +42270,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -43401,9 +43402,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -44531,9 +44532,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -44645,7 +44646,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": true,
@@ -45674,9 +45675,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -46803,9 +46804,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -47933,9 +47934,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -49065,9 +49066,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -50243,9 +50244,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -51374,9 +51375,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -52503,9 +52504,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -53635,9 +53636,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -54766,9 +54767,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55927,9 +55928,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -56040,7 +56041,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -57059,9 +57060,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -57172,7 +57173,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": true,
@@ -58200,9 +58201,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59223,9 +59224,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59336,7 +59337,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": false,
@@ -60138,9 +60139,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 1 项，缺口 4 项。",
         "counts": {
@@ -61278,9 +61279,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -62426,9 +62427,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -63567,9 +63568,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -64590,9 +64591,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -65750,9 +65751,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -66889,9 +66890,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68021,9 +68022,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -69046,9 +69047,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -70189,9 +70190,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -71321,9 +71322,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -72453,9 +72454,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -73631,9 +73632,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -74763,9 +74764,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -75892,9 +75893,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -77023,9 +77024,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -78155,9 +78156,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79285,9 +79286,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79398,7 +79399,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": true,
@@ -80414,9 +80415,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -80527,7 +80528,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": true,
@@ -81593,9 +81594,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -82732,9 +82733,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -83871,9 +83872,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -83984,7 +83985,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -84894,9 +84895,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -86033,9 +86034,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -87174,9 +87175,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -88354,9 +88355,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -89487,9 +89488,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -90617,9 +90618,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -91756,9 +91757,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -92889,9 +92890,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -94021,9 +94022,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -95182,9 +95183,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96206,9 +96207,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96319,7 +96320,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": false,
@@ -97338,9 +97339,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -98471,9 +98472,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -98584,7 +98585,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": true,
@@ -99613,9 +99614,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100774,9 +100775,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100887,7 +100888,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 4 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -101961,9 +101962,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -103100,9 +103101,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -104234,9 +104235,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105367,9 +105368,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105480,7 +105481,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": true,
@@ -106499,9 +106500,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -107638,9 +107639,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -107751,7 +107752,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": true,
@@ -108776,9 +108777,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -109955,9 +109956,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111089,9 +111090,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111202,7 +111203,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "暂无可用赔率或专业球评信号。"
         }
       ],
       "marketCorrect": false,
@@ -112227,9 +112228,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -113408,9 +113409,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -113522,7 +113523,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 3 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -114586,9 +114587,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -115726,9 +115727,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-25T14:54:40.544Z",
+      "updatedAt": "2026-12-25T15:09:27.390Z",
       "dataQuality": {
-        "updatedAt": "2026-12-25T14:54:40.544Z",
+        "updatedAt": "2026-12-25T15:09:27.390Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -115839,7 +115840,7 @@ window.MATCHES = [
           "homeScore": 50,
           "awayScore": 50,
           "contribution": 0,
-          "evidence": "已匹配 2 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
+          "evidence": "已匹配 1 条公开球评/新闻信号，作为赛前信息面参考，不直接替代模型概率。"
         }
       ],
       "marketCorrect": false,
@@ -115849,7 +115850,7 @@ window.MATCHES = [
 ];
 
 window.ANALYSIS_BACKTEST = {
-  "updatedAt": "2026-12-25T14:54:40.544Z",
+  "updatedAt": "2026-12-25T15:09:27.390Z",
   "completedCount": 104,
   "outcomeHitRate": 58,
   "highConfidenceCount": 1,
