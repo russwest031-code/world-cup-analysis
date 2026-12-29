@@ -1,8 +1,8 @@
 window.ANALYSIS_META = {
-  "updatedAt": "2026-12-29T15:51:57.498Z",
+  "updatedAt": "2026-12-29T15:56:41.754Z",
   "runDate": "2026-12-29",
   "source": "openfootball-worldcup-json",
-  "externalFetchedAt": "2026-12-29T15:51:57.498Z",
+  "externalFetchedAt": "2026-12-29T15:56:41.754Z",
   "externalMatchCount": 104,
   "model": "six-factor-dixon-coles-v6",
   "modelVersion": "v3",
@@ -360,7 +360,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-11",
       "rawTime": "13:00 UTC-6",
       "homeName": "Mexico",
@@ -1066,9 +1066,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -1465,7 +1465,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-11",
       "rawTime": "20:00 UTC-6",
       "homeName": "South Korea",
@@ -2057,9 +2057,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -2467,7 +2467,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-12",
       "rawTime": "15:00 UTC-4",
       "homeName": "Canada",
@@ -3157,9 +3157,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -3406,8 +3406,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 5,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Folarin Balogun"
+        ],
         "lastStarters": null
       }
     },
@@ -3546,7 +3548,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 75,
+        "home": 70,
         "away": 64
       },
       {
@@ -3556,7 +3558,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 61,
+        "home": 56,
         "away": 53
       },
       {
@@ -3567,7 +3569,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-12",
       "rawTime": "18:00 UTC-7",
       "homeName": "USA",
@@ -3576,9 +3578,9 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      36,
+      35,
       43,
-      21
+      22
     ],
     "confidence": 66,
     "tag": "已完场",
@@ -3590,7 +3592,7 @@ window.MATCHES = [
       },
       {
         "score": "0-0",
-        "chance": 16
+        "chance": 17
       },
       {
         "score": "1-0",
@@ -3604,7 +3606,7 @@ window.MATCHES = [
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 36,
+        "chance": 37,
         "examples": [
           "1-1",
           "0-0"
@@ -3641,7 +3643,7 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 53,
+        "chance": 54,
         "examples": [
           "1-1",
           "0-0",
@@ -3650,7 +3652,7 @@ window.MATCHES = [
       },
       {
         "label": "低比分平局",
-        "chance": 36,
+        "chance": 37,
         "examples": [
           "1-1",
           "0-0"
@@ -3658,30 +3660,30 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 37,
-      "under25": 63,
-      "bttsYes": 51,
-      "bttsNo": 49,
-      "homeWinBy2Plus": 18,
+      "over25": 36,
+      "under25": 64,
+      "bttsYes": 50,
+      "bttsNo": 50,
+      "homeWinBy2Plus": 17,
       "awayWinBy2Plus": 8,
-      "lowScoreDraw": 36,
-      "expectedTotalGoals": 2.34,
+      "lowScoreDraw": 37,
+      "expectedTotalGoals": 2.29,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "双方进球均衡",
-      "upsetRisk": "低"
+      "upsetRisk": "中"
     },
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        36,
+        35,
         43,
-        21
+        22
       ],
       "market": null,
       "blended": [
-        36,
+        35,
         43,
-        21
+        22
       ],
       "blendWeight": 0,
       "drawGuardApplied": false,
@@ -3727,10 +3729,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 71,
+        "homeScore": 67,
         "awayScore": 66,
-        "contribution": 1.2,
-        "evidence": "美国 进攻75/防守76/中场61，综合71；巴拉圭 进攻64/防守80/中场53，综合66。"
+        "contribution": 0.24,
+        "evidence": "美国 进攻70/防守76/中场56，综合67；巴拉圭 进攻64/防守80/中场53，综合66。"
       },
       {
         "name": "近期状态",
@@ -3785,7 +3787,7 @@ window.MATCHES = [
       "teamStrength": {
         "homeRank": 17,
         "awayRank": 41,
-        "homeAverageMetric": 71.5,
+        "homeAverageMetric": 69,
         "awayAverageMetric": 63.8
       },
       "recentForm": {
@@ -3993,7 +3995,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 75,
+        "homeAttack": 70,
         "homeDefense": 76,
         "awayAttack": 64,
         "awayDefense": 80
@@ -4269,9 +4271,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -4340,11 +4342,11 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "美国属于均衡型，场均进球参考值 2.2，大胜倾向 60%。巴拉圭属于均衡型，场均进球参考值 0.6，大胜倾向 0%。",
-      "美国 进攻指数 75，巴拉圭 防守指数 80；巴拉圭 进攻指数 64，美国 防守指数 76。",
+      "美国 进攻指数 70，巴拉圭 防守指数 80；巴拉圭 进攻指数 64，美国 防守指数 76。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.41,
+      "home": 1.36,
       "away": 0.93
     },
     "analysisUpdated": "2026-12-29",
@@ -4679,7 +4681,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-13",
       "rawTime": "12:00 UTC-7",
       "homeName": "Qatar",
@@ -5366,9 +5368,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -5776,7 +5778,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-13",
       "rawTime": "18:00 UTC-4",
       "homeName": "Brazil",
@@ -6479,9 +6481,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -6889,7 +6891,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-4",
       "homeName": "Haiti",
@@ -7585,9 +7587,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -7984,7 +7986,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-13",
       "rawTime": "21:00 UTC-7",
       "homeName": "Australia",
@@ -8626,9 +8628,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -9025,7 +9027,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-14",
       "rawTime": "12:00 UTC-5",
       "homeName": "Germany",
@@ -9621,9 +9623,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -10031,7 +10033,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-14",
       "rawTime": "15:00 UTC-5",
       "homeName": "Netherlands",
@@ -10719,9 +10721,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -11118,7 +11120,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-14",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ivory Coast",
@@ -11713,9 +11715,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -12124,7 +12126,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-14",
       "rawTime": "20:00 UTC-6",
       "homeName": "Sweden",
@@ -12820,9 +12822,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -13220,7 +13222,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -13841,9 +13843,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -14251,7 +14253,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-15",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -14951,9 +14953,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -15361,7 +15363,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-4",
       "homeName": "Saudi Arabia",
@@ -16063,9 +16065,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -16473,7 +16475,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-15",
       "rawTime": "18:00 UTC-7",
       "homeName": "Iran",
@@ -17161,9 +17163,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -17571,7 +17573,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-16",
       "rawTime": "15:00 UTC-4",
       "homeName": "France",
@@ -18268,9 +18270,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -18678,7 +18680,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-16",
       "rawTime": "18:00 UTC-4",
       "homeName": "Iraq",
@@ -19366,9 +19368,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -19776,7 +19778,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-16",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -20502,9 +20504,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -20912,7 +20914,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-16",
       "rawTime": "21:00 UTC-7",
       "homeName": "Austria",
@@ -21600,9 +21602,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -22010,7 +22012,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-17",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -22701,9 +22703,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -23114,7 +23116,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-17",
       "rawTime": "15:00 UTC-5",
       "homeName": "England",
@@ -23823,9 +23825,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -24233,7 +24235,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-17",
       "rawTime": "19:00 UTC-4",
       "homeName": "Ghana",
@@ -24923,9 +24925,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -25334,7 +25336,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-17",
       "rawTime": "20:00 UTC-6",
       "homeName": "Uzbekistan",
@@ -26024,9 +26026,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -26434,7 +26436,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-4",
       "homeName": "Czech Republic",
@@ -27124,9 +27126,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -27534,7 +27536,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-18",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -28222,9 +28224,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -28632,7 +28634,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-18",
       "rawTime": "15:00 UTC-7",
       "homeName": "Canada",
@@ -29322,9 +29324,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -29721,7 +29723,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-18",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -30329,9 +30331,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -30579,8 +30581,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 5,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Folarin Balogun"
+        ],
         "lastStarters": null
       }
     },
@@ -30719,7 +30723,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 75,
+        "home": 70,
         "away": 65
       },
       {
@@ -30729,7 +30733,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 61,
+        "home": 56,
         "away": 56
       },
       {
@@ -30740,7 +30744,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-19",
       "rawTime": "12:00 UTC-7",
       "homeName": "USA",
@@ -30749,35 +30753,35 @@ window.MATCHES = [
     "modelVersion": "v3",
     "modelVersionLabel": "第三版模型",
     "probabilities": [
-      36,
-      42,
-      22
+      37,
+      40,
+      23
     ],
-    "confidence": 65,
+    "confidence": 62,
     "tag": "已完场",
     "summary": "外部数据源显示本场已完场，最终比分 2-0。模型保留赛前结构化判断，用于复盘双方实力、比赛动机、节奏和比分分布是否与结果接近。",
     "scoreOdds": [
       {
         "score": "1-1",
-        "chance": 20
+        "chance": 19
       },
       {
         "score": "0-0",
-        "chance": 13
-      },
-      {
-        "score": "2-2",
-        "chance": 8
+        "chance": 12
       },
       {
         "score": "2-1",
+        "chance": 8
+      },
+      {
+        "score": "1-0",
         "chance": 7
       }
     ],
     "scoreBands": [
       {
         "label": "低比分平局",
-        "chance": 33,
+        "chance": 32,
         "examples": [
           "1-1",
           "0-0"
@@ -30785,7 +30789,7 @@ window.MATCHES = [
       },
       {
         "label": "主队小胜",
-        "chance": 20,
+        "chance": 22,
         "examples": [
           "2-1",
           "1-0",
@@ -30814,7 +30818,7 @@ window.MATCHES = [
       },
       {
         "label": "客队不败低比分",
-        "chance": 49,
+        "chance": 48,
         "examples": [
           "1-1",
           "0-0",
@@ -30823,7 +30827,7 @@ window.MATCHES = [
       },
       {
         "label": "主队胜出覆盖",
-        "chance": 36,
+        "chance": 37,
         "examples": [
           "2-1",
           "1-0",
@@ -30834,12 +30838,12 @@ window.MATCHES = [
     "expandedMarkets": {
       "over25": 45,
       "under25": 55,
-      "bttsYes": 58,
-      "bttsNo": 42,
+      "bttsYes": 57,
+      "bttsNo": 43,
       "homeWinBy2Plus": 20,
-      "awayWinBy2Plus": 9,
-      "lowScoreDraw": 33,
-      "expectedTotalGoals": 2.7,
+      "awayWinBy2Plus": 10,
+      "lowScoreDraw": 32,
+      "expectedTotalGoals": 2.65,
       "totalGoalsLean": "大小球均衡",
       "bttsLean": "双方进球",
       "upsetRisk": "中"
@@ -30847,21 +30851,21 @@ window.MATCHES = [
     "marketCalibration": {
       "status": "no-match",
       "modelOnly": [
-        46,
-        32,
-        22
+        37,
+        40,
+        23
       ],
       "market": null,
       "blended": [
-        36,
-        42,
-        22
+        37,
+        40,
+        23
       ],
       "blendWeight": 0,
-      "drawGuardApplied": true,
-      "drawGuardReason": "低总进球 + 平局概率接近热门方向，模型将平局作为主方向保护。",
+      "drawGuardApplied": false,
+      "drawGuardReason": null,
       "deltas": null,
-      "summary": "暂无可用市场概率，模型未进行赔率校准。已触发低进球僵局保护。"
+      "summary": "暂无可用市场概率，模型未进行赔率校准。"
     },
     "motivation": {
       "phase": "group",
@@ -30901,10 +30905,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 71,
+        "homeScore": 67,
         "awayScore": 68,
-        "contribution": 0.72,
-        "evidence": "美国 进攻75/防守76/中场61，综合71；澳大利亚 进攻65/防守83/中场56，综合68。"
+        "contribution": -0.24,
+        "evidence": "美国 进攻70/防守76/中场56，综合67；澳大利亚 进攻65/防守83/中场56，综合68。"
       },
       {
         "name": "近期状态",
@@ -30959,7 +30963,7 @@ window.MATCHES = [
       "teamStrength": {
         "homeRank": 17,
         "awayRank": 27,
-        "homeAverageMetric": 71.5,
+        "homeAverageMetric": 69,
         "awayAverageMetric": 67.5
       },
       "recentForm": {
@@ -31167,7 +31171,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 75,
+        "homeAttack": 70,
         "homeDefense": 76,
         "awayAttack": 65,
         "awayDefense": 83
@@ -31477,9 +31481,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -31548,12 +31552,12 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "美国属于均衡型，场均进球参考值 2.2，大胜倾向 60%。澳大利亚属于防守控制型，场均进球参考值 0.75，大胜倾向 25%。",
-      "美国 进攻指数 75，澳大利亚 防守指数 83；澳大利亚 进攻指数 65，美国 防守指数 76。",
+      "美国 进攻指数 70，澳大利亚 防守指数 83；澳大利亚 进攻指数 65，美国 防守指数 76。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
-      "home": 1.62,
-      "away": 1.08
+      "home": 1.56,
+      "away": 1.09
     },
     "analysisUpdated": "2026-12-29",
     "matchAutopsy": {
@@ -31888,7 +31892,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-19",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -32585,9 +32589,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -32995,7 +32999,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:30 UTC-4",
       "homeName": "Brazil",
@@ -33701,9 +33705,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -34100,7 +34104,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-19",
       "rawTime": "20:00 UTC-7",
       "homeName": "Turkey",
@@ -34692,9 +34696,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -35102,7 +35106,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-20",
       "rawTime": "12:00 UTC-5",
       "homeName": "Netherlands",
@@ -35824,9 +35828,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -36231,7 +36235,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-20",
       "rawTime": "16:00 UTC-4",
       "homeName": "Germany",
@@ -36849,9 +36853,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -37256,7 +37260,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-20",
       "rawTime": "19:00 UTC-5",
       "homeName": "Ecuador",
@@ -37873,9 +37877,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -38291,7 +38295,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-20",
       "rawTime": "22:00 UTC-6",
       "homeName": "Tunisia",
@@ -39000,9 +39004,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -39418,7 +39422,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-4",
       "homeName": "Spain",
@@ -40163,9 +40167,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -40581,7 +40585,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-21",
       "rawTime": "12:00 UTC-7",
       "homeName": "Belgium",
@@ -41292,9 +41296,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -41699,7 +41703,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-4",
       "homeName": "Uruguay",
@@ -42324,9 +42328,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -42742,7 +42746,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-21",
       "rawTime": "18:00 UTC-7",
       "homeName": "New Zealand",
@@ -43465,9 +43469,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -43883,7 +43887,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-22",
       "rawTime": "12:00 UTC-5",
       "homeName": "Argentina",
@@ -44630,9 +44634,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -45049,7 +45053,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-22",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -45773,9 +45777,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -46191,7 +46195,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-4",
       "homeName": "Norway",
@@ -46902,9 +46906,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -47321,7 +47325,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-22",
       "rawTime": "20:00 UTC-7",
       "homeName": "Jordan",
@@ -48032,9 +48036,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -48450,7 +48454,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-23",
       "rawTime": "12:00 UTC-5",
       "homeName": "Portugal",
@@ -49164,9 +49168,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -49585,7 +49589,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-23",
       "rawTime": "16:00 UTC-4",
       "homeName": "England",
@@ -50318,9 +50322,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -50736,7 +50740,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-23",
       "rawTime": "19:00 UTC-4",
       "homeName": "Panama",
@@ -51449,9 +51453,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -51867,7 +51871,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-23",
       "rawTime": "20:00 UTC-6",
       "homeName": "Colombia",
@@ -52578,9 +52582,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -52996,7 +53000,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Switzerland",
@@ -53710,9 +53714,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -54128,7 +54132,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-24",
       "rawTime": "12:00 UTC-7",
       "homeName": "Bosnia & Herzegovina",
@@ -54841,9 +54845,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -55260,7 +55264,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Scotland",
@@ -55992,9 +55996,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -56410,7 +56414,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-24",
       "rawTime": "18:00 UTC-4",
       "homeName": "Morocco",
@@ -57124,9 +57128,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -57542,7 +57546,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "Czech Republic",
@@ -58271,9 +58275,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -58678,7 +58682,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-24",
       "rawTime": "19:00 UTC-6",
       "homeName": "South Africa",
@@ -59294,9 +59298,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -59690,7 +59694,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Curaçao",
@@ -60209,9 +60213,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 1 项，缺口 4 项。",
         "counts": {
@@ -60628,7 +60632,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-25",
       "rawTime": "16:00 UTC-4",
       "homeName": "Ecuador",
@@ -61340,9 +61344,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -61758,7 +61762,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Japan",
@@ -62478,9 +62482,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -62896,7 +62900,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-25",
       "rawTime": "18:00 UTC-5",
       "homeName": "Tunisia",
@@ -63610,9 +63614,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -63988,8 +63992,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 5,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Folarin Balogun"
+        ],
         "lastStarters": null
       }
     },
@@ -63997,7 +64003,7 @@ window.MATCHES = [
       {
         "label": "进攻",
         "home": 71,
-        "away": 75
+        "away": 70
       },
       {
         "label": "防守",
@@ -64007,7 +64013,7 @@ window.MATCHES = [
       {
         "label": "中场",
         "home": 58,
-        "away": 61
+        "away": 56
       },
       {
         "label": "近期状态",
@@ -64017,7 +64023,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Turkey",
@@ -64109,16 +64115,16 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 46,
-      "under25": 54,
-      "bttsYes": 56,
-      "bttsNo": 44,
+      "over25": 45,
+      "under25": 55,
+      "bttsYes": 55,
+      "bttsNo": 45,
       "homeWinBy2Plus": 16,
-      "awayWinBy2Plus": 15,
+      "awayWinBy2Plus": 14,
       "lowScoreDraw": 28,
-      "expectedTotalGoals": 2.6,
+      "expectedTotalGoals": 2.55,
       "totalGoalsLean": "大小球均衡",
-      "bttsLean": "双方进球",
+      "bttsLean": "双方进球均衡",
       "upsetRisk": "高"
     },
     "marketCalibration": {
@@ -64187,9 +64193,9 @@ window.MATCHES = [
         "name": "攻防综合",
         "weight": 24,
         "homeScore": 69,
-        "awayScore": 71,
-        "contribution": -0.48,
-        "evidence": "土耳其 进攻71/防守79/中场58，综合69；美国 进攻75/防守76/中场61，综合71。"
+        "awayScore": 67,
+        "contribution": 0.48,
+        "evidence": "土耳其 进攻71/防守79/中场58，综合69；美国 进攻70/防守76/中场56，综合67。"
       },
       {
         "name": "近期状态",
@@ -64245,7 +64251,7 @@ window.MATCHES = [
         "homeRank": 22,
         "awayRank": 17,
         "homeAverageMetric": 72.5,
-        "awayAverageMetric": 71.5
+        "awayAverageMetric": 69
       },
       "recentForm": {
         "home": {
@@ -64454,7 +64460,7 @@ window.MATCHES = [
       "attackDefense": {
         "homeAttack": 71,
         "homeDefense": 79,
-        "awayAttack": 75,
+        "awayAttack": 70,
         "awayDefense": 76
       },
       "motivation": {
@@ -64648,9 +64654,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -64719,7 +64725,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "土耳其属于均衡型，场均进球参考值 1，大胜倾向 0%。美国属于均衡型，场均进球参考值 2.2，大胜倾向 60%。",
-      "土耳其 进攻指数 71，美国 防守指数 76；美国 进攻指数 75，土耳其 防守指数 79。",
+      "土耳其 进攻指数 71，美国 防守指数 76；美国 进攻指数 70，土耳其 防守指数 79。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -65066,7 +65072,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-25",
       "rawTime": "19:00 UTC-7",
       "homeName": "Paraguay",
@@ -65823,9 +65829,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -66241,7 +66247,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Norway",
@@ -66962,9 +66968,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -67380,7 +67386,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-26",
       "rawTime": "15:00 UTC-4",
       "homeName": "Senegal",
@@ -68094,9 +68100,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -68501,7 +68507,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-26",
       "rawTime": "19:00 UTC-5",
       "homeName": "Cape Verde",
@@ -69128,9 +69134,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -69546,7 +69552,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-26",
       "rawTime": "18:00 UTC-6",
       "homeName": "Uruguay",
@@ -70287,9 +70293,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -70705,7 +70711,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "Egypt",
@@ -71428,9 +71434,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -71846,7 +71852,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-26",
       "rawTime": "20:00 UTC-7",
       "homeName": "New Zealand",
@@ -72560,9 +72566,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -72981,7 +72987,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Panama",
@@ -73714,9 +73720,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -74132,7 +74138,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-27",
       "rawTime": "17:00 UTC-4",
       "homeName": "Croatia",
@@ -74846,9 +74852,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -75264,7 +75270,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "Colombia",
@@ -75975,9 +75981,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -76393,7 +76399,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-27",
       "rawTime": "19:30 UTC-4",
       "homeName": "DR Congo",
@@ -77106,9 +77112,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -77524,7 +77530,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Algeria",
@@ -78238,9 +78244,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -78656,7 +78662,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-27",
       "rawTime": "21:00 UTC-5",
       "homeName": "Jordan",
@@ -79403,9 +79409,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -79821,7 +79827,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-28",
       "rawTime": "12:00 UTC-7",
       "homeName": "South Africa",
@@ -80532,9 +80538,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -80950,7 +80956,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-29",
       "rawTime": "12:00 UTC-5",
       "homeName": "Brazil",
@@ -81680,9 +81686,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -82098,7 +82104,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-29",
       "rawTime": "16:30 UTC-4",
       "homeName": "Germany",
@@ -82810,9 +82816,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -83228,7 +83234,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-29",
       "rawTime": "19:00 UTC-6",
       "homeName": "Netherlands",
@@ -83940,9 +83946,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -84347,7 +84353,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-30",
       "rawTime": "12:00 UTC-5",
       "homeName": "Ivory Coast",
@@ -84963,9 +84969,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -85381,7 +85387,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-30",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -86108,9 +86114,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -86526,7 +86532,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-06-30",
       "rawTime": "19:00 UTC-6",
       "homeName": "Mexico",
@@ -87255,9 +87261,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -87676,7 +87682,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-01",
       "rawTime": "12:00 UTC-4",
       "homeName": "England",
@@ -88411,9 +88417,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -88829,7 +88835,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-01",
       "rawTime": "13:00 UTC-7",
       "homeName": "Belgium",
@@ -89544,9 +89550,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -89801,8 +89807,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 5,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Folarin Balogun"
+        ],
         "lastStarters": null
       }
     },
@@ -89941,7 +89949,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 75,
+        "home": 70,
         "away": 65
       },
       {
@@ -89951,7 +89959,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 61,
+        "home": 56,
         "away": 48
       },
       {
@@ -89962,7 +89970,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-01",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -90055,14 +90063,14 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 36,
-      "under25": 64,
+      "over25": 35,
+      "under25": 65,
       "bttsYes": 44,
       "bttsNo": 56,
-      "homeWinBy2Plus": 28,
+      "homeWinBy2Plus": 26,
       "awayWinBy2Plus": 4,
-      "lowScoreDraw": 35,
-      "expectedTotalGoals": 2.34,
+      "lowScoreDraw": 37,
+      "expectedTotalGoals": 2.29,
       "totalGoalsLean": "小于2.5球",
       "bttsLean": "至少一方零封",
       "upsetRisk": "低"
@@ -90132,10 +90140,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 71,
+        "homeScore": 67,
         "awayScore": 64,
-        "contribution": 1.68,
-        "evidence": "美国 进攻75/防守76/中场61，综合71；波黑 进攻65/防守78/中场48，综合64。"
+        "contribution": 0.72,
+        "evidence": "美国 进攻70/防守76/中场56，综合67；波黑 进攻65/防守78/中场48，综合64。"
       },
       {
         "name": "近期状态",
@@ -90190,7 +90198,7 @@ window.MATCHES = [
       "teamStrength": {
         "homeRank": 17,
         "awayRank": 64,
-        "homeAverageMetric": 71.5,
+        "homeAverageMetric": 69,
         "awayAverageMetric": 58.3
       },
       "recentForm": {
@@ -90398,7 +90406,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 75,
+        "homeAttack": 70,
         "homeDefense": 76,
         "awayAttack": 65,
         "awayDefense": 78
@@ -90689,9 +90697,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -90760,7 +90768,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "美国属于均衡型，场均进球参考值 2.2，大胜倾向 60%。波黑属于均衡型，场均进球参考值 1.25，大胜倾向 25%。",
-      "美国 进攻指数 75，波黑 防守指数 78；波黑 进攻指数 65，美国 防守指数 76。",
+      "美国 进攻指数 70，波黑 防守指数 78；波黑 进攻指数 65，美国 防守指数 76。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -91107,7 +91115,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-02",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -91844,9 +91852,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -92263,7 +92271,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-02",
       "rawTime": "19:00 UTC-4",
       "homeName": "Portugal",
@@ -92977,9 +92985,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -93395,7 +93403,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-02",
       "rawTime": "20:00 UTC-7",
       "homeName": "Switzerland",
@@ -94109,9 +94117,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -94527,7 +94535,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-03",
       "rawTime": "13:00 UTC-5",
       "homeName": "Australia",
@@ -95285,9 +95293,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -95692,7 +95700,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-03",
       "rawTime": "18:00 UTC-4",
       "homeName": "Argentina",
@@ -96344,9 +96352,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -96762,7 +96770,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-03",
       "rawTime": "20:30 UTC-5",
       "homeName": "Colombia",
@@ -97476,9 +97484,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -97894,7 +97902,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-04",
       "rawTime": "12:00 UTC-5",
       "homeName": "Canada",
@@ -98609,9 +98617,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -99027,7 +99035,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-04",
       "rawTime": "17:00 UTC-4",
       "homeName": "Paraguay",
@@ -99751,9 +99759,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -100169,7 +100177,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-05",
       "rawTime": "16:00 UTC-4",
       "homeName": "Brazil",
@@ -100896,9 +100904,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -101317,7 +101325,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-05",
       "rawTime": "18:00 UTC-6",
       "homeName": "Mexico",
@@ -102063,9 +102071,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -102482,7 +102490,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-06",
       "rawTime": "14:00 UTC-5",
       "homeName": "Portugal",
@@ -103218,9 +103226,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -103476,8 +103484,10 @@ window.MATCHES = [
         "starterCount": 0,
         "starCount": 5,
         "avgAge": 26.1,
-        "injuryPenalty": 0,
-        "injuredPlayers": [],
+        "injuryPenalty": -5,
+        "injuredPlayers": [
+          "Folarin Balogun"
+        ],
         "lastStarters": null
       }
     },
@@ -103616,7 +103626,7 @@ window.MATCHES = [
     "metrics": [
       {
         "label": "进攻",
-        "home": 75,
+        "home": 70,
         "away": 81
       },
       {
@@ -103626,7 +103636,7 @@ window.MATCHES = [
       },
       {
         "label": "中场",
-        "home": 61,
+        "home": 56,
         "away": 68
       },
       {
@@ -103637,7 +103647,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-06",
       "rawTime": "17:00 UTC-7",
       "homeName": "USA",
@@ -103730,17 +103740,17 @@ window.MATCHES = [
       }
     ],
     "expandedMarkets": {
-      "over25": 59,
-      "under25": 41,
-      "bttsYes": 68,
-      "bttsNo": 32,
-      "homeWinBy2Plus": 15,
-      "awayWinBy2Plus": 18,
-      "lowScoreDraw": 24,
-      "expectedTotalGoals": 3.27,
+      "over25": 58,
+      "under25": 42,
+      "bttsYes": 67,
+      "bttsNo": 33,
+      "homeWinBy2Plus": 14,
+      "awayWinBy2Plus": 19,
+      "lowScoreDraw": 25,
+      "expectedTotalGoals": 3.22,
       "totalGoalsLean": "大于2.5球",
       "bttsLean": "双方进球",
-      "upsetRisk": "高"
+      "upsetRisk": "中"
     },
     "marketCalibration": {
       "status": "connected",
@@ -103807,10 +103817,10 @@ window.MATCHES = [
       {
         "name": "攻防综合",
         "weight": 24,
-        "homeScore": 71,
+        "homeScore": 67,
         "awayScore": 78,
-        "contribution": -1.68,
-        "evidence": "美国 进攻75/防守76/中场61，综合71；比利时 进攻81/防守86/中场68，综合78。"
+        "contribution": -2.64,
+        "evidence": "美国 进攻70/防守76/中场56，综合67；比利时 进攻81/防守86/中场68，综合78。"
       },
       {
         "name": "近期状态",
@@ -103865,7 +103875,7 @@ window.MATCHES = [
       "teamStrength": {
         "homeRank": 17,
         "awayRank": 9,
-        "homeAverageMetric": 71.5,
+        "homeAverageMetric": 69,
         "awayAverageMetric": 77.3
       },
       "recentForm": {
@@ -104073,7 +104083,7 @@ window.MATCHES = [
         ]
       },
       "attackDefense": {
-        "homeAttack": 75,
+        "homeAttack": 70,
         "homeDefense": 76,
         "awayAttack": 81,
         "awayDefense": 86
@@ -104367,9 +104377,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -104438,7 +104448,7 @@ window.MATCHES = [
     "insights": [
       "比赛已经结束，本场动机因子用于复盘模型判断与真实结果的偏差。",
       "美国属于均衡型，场均进球参考值 2.2，大胜倾向 60%。比利时属于主动压迫型，场均进球参考值 2.17，大胜倾向 33%。",
-      "美国 进攻指数 75，比利时 防守指数 86；比利时 进攻指数 81，美国 防守指数 76。",
+      "美国 进攻指数 70，比利时 防守指数 86；比利时 进攻指数 81，美国 防守指数 76。",
       "已完场比赛可用于校验模型偏差，后续刷新会继续保留真实比分。"
     ],
     "expectedGoals": {
@@ -104785,7 +104795,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-07",
       "rawTime": "12:00 UTC-4",
       "homeName": "Argentina",
@@ -105544,9 +105554,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -105962,7 +105972,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-07",
       "rawTime": "13:00 UTC-7",
       "homeName": "Switzerland",
@@ -106676,9 +106686,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -107094,7 +107104,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-09",
       "rawTime": "16:00 UTC-4",
       "homeName": "France",
@@ -107815,9 +107825,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -108233,7 +108243,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-10",
       "rawTime": "12:00 UTC-7",
       "homeName": "Spain",
@@ -108969,9 +108979,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -109391,7 +109401,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-11",
       "rawTime": "17:00 UTC-4",
       "homeName": "Norway",
@@ -110124,9 +110134,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -110542,7 +110552,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-11",
       "rawTime": "20:00 UTC-5",
       "homeName": "Argentina",
@@ -111293,9 +111303,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -111711,7 +111721,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-14",
       "rawTime": "14:00 UTC-5",
       "homeName": "France",
@@ -112447,9 +112457,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -112868,7 +112878,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-15",
       "rawTime": "15:00 UTC-4",
       "homeName": "England",
@@ -113639,9 +113649,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -114061,7 +114071,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-18",
       "rawTime": "17:00 UTC-4",
       "homeName": "France",
@@ -114793,9 +114803,9 @@ window.MATCHES = [
           "articles": []
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -115212,7 +115222,7 @@ window.MATCHES = [
     ],
     "sourceInfo": {
       "provider": "openfootball/worldcup.json",
-      "fetchedAt": "2026-12-29T15:51:57.498Z",
+      "fetchedAt": "2026-12-29T15:56:41.754Z",
       "rawDate": "2026-07-19",
       "rawTime": "15:00 UTC-4",
       "homeName": "Spain",
@@ -115980,9 +115990,9 @@ window.MATCHES = [
           ]
         }
       },
-      "updatedAt": "2026-12-29T15:51:57.498Z",
+      "updatedAt": "2026-12-29T15:56:41.754Z",
       "dataQuality": {
-        "updatedAt": "2026-12-29T15:51:57.498Z",
+        "updatedAt": "2026-12-29T15:56:41.754Z",
         "policy": "daily-verified-or-report-gap",
         "summary": "真实采集 2 项，模型推断 2 项，缺口 3 项。",
         "counts": {
@@ -116103,7 +116113,7 @@ window.MATCHES = [
 ];
 
 window.ANALYSIS_BACKTEST = {
-  "updatedAt": "2026-12-29T15:51:57.498Z",
+  "updatedAt": "2026-12-29T15:56:41.754Z",
   "completedCount": 104,
   "outcomeHitRate": 57,
   "highConfidenceCount": 1,
@@ -116111,7 +116121,7 @@ window.ANALYSIS_BACKTEST = {
   "topScoreCoverage": 41,
   "scoreBandCoverage": 66,
   "scoreScenarioCoverage": 85,
-  "averageBrier": 0.5264,
+  "averageBrier": 0.5263,
   "averageLogLoss": 0.8773,
   "drawRecall": 21,
   "lockedPredictionCount": 72,
@@ -122794,8 +122804,8 @@ window.ANALYSIS_BACKTEST = {
       "topScoreCoverage": 50,
       "scoreBandCoverage": 66,
       "scoreScenarioCoverage": 81,
-      "averageBrier": 0.5677,
-      "averageLogLoss": 0.917,
+      "averageBrier": 0.5675,
+      "averageLogLoss": 0.9171,
       "lockedCount": 0,
       "rows": [
         {
@@ -123080,20 +123090,20 @@ window.ANALYSIS_BACKTEST = {
           "topScoreHit": false,
           "scoreBandHit": true,
           "scoreScenarioHit": true,
-          "confidence": 65,
-          "brier": 0.6344,
-          "logLoss": 1.0217,
+          "confidence": 62,
+          "brier": 0.6098,
+          "logLoss": 0.9943,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            36,
-            42,
-            22
+            37,
+            40,
+            23
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 33,
+              "chance": 32,
               "examples": [
                 "1-1",
                 "0-0"
@@ -123101,7 +123111,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队小胜",
-              "chance": 20,
+              "chance": 22,
               "examples": [
                 "2-1",
                 "1-0",
@@ -123130,7 +123140,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队不败低比分",
-              "chance": 49,
+              "chance": 48,
               "examples": [
                 "1-1",
                 "0-0",
@@ -123139,7 +123149,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "主队胜出覆盖",
-              "chance": 36,
+              "chance": 37,
               "examples": [
                 "2-1",
                 "1-0",
@@ -125272,19 +125282,19 @@ window.ANALYSIS_BACKTEST = {
           "scoreBandHit": false,
           "scoreScenarioHit": false,
           "confidence": 66,
-          "brier": 0.6386,
-          "logLoss": 1.0217,
+          "brier": 0.6558,
+          "logLoss": 1.0498,
           "marketOutcome": "",
           "marketHit": null,
           "probabilities": [
-            36,
+            35,
             43,
-            21
+            22
           ],
           "scoreBands": [
             {
               "label": "低比分平局",
-              "chance": 36,
+              "chance": 37,
               "examples": [
                 "1-1",
                 "0-0"
@@ -125321,7 +125331,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "客队不败低比分",
-              "chance": 53,
+              "chance": 54,
               "examples": [
                 "1-1",
                 "0-0",
@@ -125330,7 +125340,7 @@ window.ANALYSIS_BACKTEST = {
             },
             {
               "label": "低比分平局",
-              "chance": 36,
+              "chance": 37,
               "examples": [
                 "1-1",
                 "0-0"
@@ -125647,15 +125657,15 @@ window.ANALYSIS_BACKTEST = {
   "confidenceBuckets": [
     {
       "label": "低信心",
-      "count": 19,
-      "hitRate": 47,
-      "averageBrier": 0.6231
+      "count": 20,
+      "hitRate": 45,
+      "averageBrier": 0.6224
     },
     {
       "label": "中信心",
-      "count": 84,
+      "count": 83,
       "hitRate": 60,
-      "averageBrier": 0.4967
+      "averageBrier": 0.4953
     },
     {
       "label": "高信心",
